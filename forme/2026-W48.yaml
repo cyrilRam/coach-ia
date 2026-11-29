@@ -153,6 +153,30 @@ suivi_quotidien:
       frissons) ; au moindre doute, tu rentres. Demain lundi : repos, assimilation. Rien modifié sur Intervals.
     ressenti_cyril:
 
+  - date: '2026-11-29'
+    moment: soir
+    realise:
+      - {nom: "Sortie longue Z2 + 6 sprints", duree_min: 303, tss: 246, np_w: 218, fc_moy: 148, fc_max: 177, d_plus_m: 2424, decouplage_pct: 9.8, ef: 1.47}
+    charge: {ctl: 71.6, atl: 93.2, tsb: -21.6, heures_semaine: 14.1, heures_prevues: 12.0}
+    ecarts: >
+      Conforme pour l'essentiel : 5h03 pour 5h prévues, FC moy 148, FC max 177, seulement 6 min
+      au-dessus de 164 bpm (FC toujours aux commandes), découplage 9,8 % (sous 10 %, avec 2424 m de
+      D+). Sprints faits : 5 x 10 s à environ 778 W (cible 620-868 W) et un 6e plus court à 470 W.
+      Point à surveiller : 63 min en Z3 de puissance (234-281 W) dans les cols, avec la FC restée
+      en Z2 ; acceptable ici, mais la Z2 stricte reste le cadre. Semaine à 14,1 h pour 12 h
+      prévues au rythme du bloc, soit +28 % sur la moyenne W45-W47 (11,05 h, plafond 14,4 h) :
+      sous la limite de 30 %, mais il ne reste aucune marge. TSB -21,6, au-dessus de -25 ; 246 TSS
+      en une journée après 124 TSS hier : fatigue attendue en fin de semaine choc.
+    demain: "Lundi, repos vélo : renfo B3 posture et haut du corps 30 min, pas de jambes"
+    consigne: >
+      C'est maintenant que l'assimilation commence : lundi aucun vélo, renfo posture seulement,
+      léger (RPE facile), sans jambes. Mardi (vélotaf Z2, FC <= 164) se décide au réveil : FC repos
+      < 58, VFC >= 42, aucun symptôme, jambes correctes. Ce soir : repas riche en glucides et
+      protéines, coucher tôt, 8h visées (la nuit dernière n'a fait que 7h06). Observer FC repos
+      et sommeil lundi matin : une FC repos qui monte de 5 bpm ou un score de sommeil sous 70
+      sont les signaux à ne pas ignorer après 14 h de selle. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
