@@ -24,10 +24,10 @@ mesures:
 
 # saisie manuelle
 ressenti:
-  global:
-  jambes:
-  motivation:
-  sommeil:
+  global: Surement mes meilleurs sensations sur le vélo. j'ai reussi les 2 seances de V02 max sans trop de difficulté même si j'ai senti que j'i bien travaillé car ca a fait mal. Le lendemain de la sortie V02 du samedi j'ai fait 5h avec 5h a 200W et 148 bpm et meme 3h a plus de 210W avec 148bpm
+  jambes: Des stats sur la sortie de dimanche avec ce niveau de cardio que je n'ai jamais atteint. J'ai l'impression de ne plus forcer a 210/220W.
+  motivation: Enorme
+  sommeil: Mes meilleurs nuits cette semaine
   seances_manquees: []
   imprevus:
   notes:
@@ -294,6 +294,130 @@ suivi_quotidien:
       Clairement je crois que 230 W n'est plus mon plafond de Z2. »
 
 analyse_coach:
-  maj:
-  synthese:
-  decision:
+  maj: '2026-11-29'
+  synthese: >
+    BILAN W48 (23-29/11), S1 DU BLOC 3 PMA, RÉUSSIE : LES DEUX SÉANCES CLÉS
+    DANS LA CIBLE, LA MEILLEURE SORTIE LONGUE DE LA SAISON, ET UNE SANTÉ QUI
+    TIENT SOUS LA CHARGE. 14,1 h (13,25 h vélo, ~0,85 h renfo), 655 TSS, 326 km,
+    5895 m D+, 8 séances. Prévu : 12 h vélo + 1h10 renfo. W47 : 10,6 h, 461 TSS.
+    CTL 67,4 -> 71,6 (+4,2), Ramp Rate 4,2 (plafond 7), ATL 93,2 (plus haut de
+    la saison, record précédent 90,7 le 01/11), TSB -21,6 dimanche soir, au-dessus
+    de -25 et attendu le soir d'une sortie longue au lendemain d'une VO2max.
+
+    SANTÉ, AUCUN VETO TOUCHÉ. Sommeil 8,1 h de moyenne, scores 86, 78, 78, 90,
+    63, 92, 82 (moyenne 81, contre 79 en W47) ; une seule nuit sous 70 (63 le
+    27, lendemain de VO2max), suivie de 92. VFC 54, 47, 53, 70, 47, 65, 56
+    (moyenne 56,0, identique à la W47) ; les deux creux à 47 ont une cause
+    connue (coupures de mesure et lever 6h15 le 24, lendemain de VO2max le 27)
+    et remontent en 24 h. FC repos 54, 55, 50, 52, 55, 52, 53 (moyenne 53,0
+    contre 54,3 en W47), la plus basse des dernières semaines alors que la
+    charge monte de 42 %. Aucun symptôme signalé. Le schéma est celui d'un
+    organisme qui encaisse : creux aigu le lendemain de chaque séance dure,
+    rebond le surlendemain, pas de dérive de fond.
+
+    SÉANCES CLÉS.
+    Jeudi 26, VO2max 3x(10x40/20) : 28 répétitions détectées sur 30, 23 x 38 s à
+    368 W et 5 x 27 s à 373 W, soit 119-120 % pour une cible de 115-120 % : haut
+    de la fourchette, sans chute en fin de série. 15 min de FC en Z6, FC max
+    198 : le stimulus cardiaque recherché est atteint. 2h02 pour 1h30 prévue,
+    avec 15 min de Z3-Z4 hors répétitions (les « roues de pro »).
+    Samedi 28, VO2max 4x4' en col : 4 x 3'44 détectées à 340 W (110 %), cible
+    335-350 W, exactement l'allure demandée pour un 4x4' tenu jusqu'au bout.
+    Le nombre de répétitions a été respecté sur les deux séances : c'est la
+    leçon n° 5 du bloc 2 appliquée. Ajouts hors prescription : 2 sprints à
+    564 W, un 11 s à 472 W, 1'47 à 300 W, et 2h10 pour 1h50.
+    Dimanche 29, sortie longue 5h Z2 + sprints : 5h03, 2424 m D+, 246 TSS,
+    moyenne 199 W, NP 218 W, FC moyenne 148, FC max 177, 1 à 7 °C. Sprints :
+    5 x 10 s à 778 W (cible 620-868 W) et un 6e à 470 W. Seulement 6 min de FC
+    au-dessus de 164.
+
+    MARQUEUR AÉROBIE, CE QUE CYRIL RESSENT EST VISIBLE DANS LES CHIFFRES. Sur
+    les trois sorties longues de 5h du bloc 2 : 24/10 190 W pour 151 bpm (EF
+    1,45), 31/10 204 W pour 155 bpm (EF 1,39), 07/11 194 W pour 153 bpm (EF
+    1,37). Dimanche : 199 W pour 148 bpm (EF 1,47), et rapport puissance/FC en
+    Z2 de 1,45 sur 156 min, le meilleur des 90 derniers jours. À puissance
+    proche du record de 5h, la FC moyenne est 5 à 7 bpm plus basse, au
+    lendemain d'une VO2max. Trois réserves pour lire ce chiffre juste : le
+    froid (7 °C de moyenne) abaisse un peu la FC ; une fatigue aiguë peut aussi
+    la comprimer (mais la FC max à 196-198 sur les VO2max dit que le moteur
+    monte encore normalement) ; le découplage de 9,8 % dit que la seconde
+    moitié a dérivé. Les « 3 h à 210 W pour 148 bpm » de Cyril sont donc la
+    première partie de la sortie ; les deux dernières heures ont coûté plus
+    cher, ce qui est normal en cols, au froid et au lendemain d'une séance
+    clé. Pas une dérive pathologique : parcours et conditions en cause, et
+    aucun autre signal.
+
+    LA QUESTION DU PLAFOND Z2 À 230 W. Les zones viennent du FTP déclaré (310 W,
+    Z2 jusqu'à 75 % = 233 W) et `zones.yaml` appartient à Cyril : rien n'est
+    modifié ici. La Z2 de ce bloc est commandée par la FC (≤ 164), pas par les
+    watts, avec un garde-fou à 240 W fixé au bilan du bloc 2. Si 240 W sortent
+    à 150 bpm, c'est de la Z2 physiologique ; la vraie zone grise reste
+    au-delà de 250 W ou au-dessus de 164 bpm. Dimanche : 63 min à 234-281 W en
+    puissance, mais FC restée en Z2 ; acceptable. Monter le plafond en watts
+    ne servirait à rien dans ce bloc : la Z2 est là pour accumuler du volume
+    sans coût, et chaque watt de plus sur 5h se paie sur la VO2max suivante. Le
+    test 3' + 12' du 02-03/01 tranchera : si le FTP monte, la Z2 montera avec.
+
+    POLARISATION, LE SEUL POINT À CORRIGER, ENCORE. FC sur la semaine : 90 % en
+    Z1-Z2, 3 % en Z3, 7 % en Z4 et au-dessus, une bonne répartition sur le
+    papier. Mais le jour facile ne l'a pas été : lundi 23, « Z2 souple de
+    reprise » prescrite 90 min sans bosse appuyée, réalisée 1h35 à NP 225 W,
+    avec 27 min à 236 W, 4'42 à 306 W, 1'47 à 358 W et une FC max de 203, soit
+    la FC max de Cyril, un jour de récupération. Vélotafs du mardi en
+    revanche exemplaires (FC moyenne 138 et 124, quasi tout en Z1). Z3 en
+    puissance : 112 min sur la semaine (78 en W47), dont 23 lundi et 63
+    dimanche. En S2 et surtout en S3 (3 VO2max), ce lundi-là coûterait une
+    séance clé.
+
+    CONTRAINTES. Séances dures 2 (jeudi, samedi), sous le maximum de 3. Jours
+    durs consécutifs : aucun. Repos : mercredi et vendredi sans vélo, conforme
+    au bloc. Volume 14,1 h pour un plafond de 14,4 h (+30 % sur la moyenne
+    W45-W47 de 11,05 h) : tenu, mais sans aucune marge, et 1h15 de vélo de plus
+    que prévu (prolongations des deux VO2max et du lundi). Renfo : lundi
+    34 min (force bas du corps), samedi soir 16 min, rien vendredi ; deux
+    séances, minimum tenu, mais 50 min pour 70 prévues. Vélotaf mardi fait,
+    mercredi au repos comme le bloc le prévoit. Compliance : 5 séances vélo
+    sur 5 et 2 renfos sur 2 (un raccourci).
+
+    RESSENTI. Cyril parle de ses meilleures sensations sur le vélo, de ses
+    meilleures nuits, d'une motivation énorme et de jambes qui ne forcent
+    plus à 210-220 W ; les deux VO2max ont fait mal mais sont passées. Ressenti
+    et chiffres de santé disent la même chose. C'est précisément le contexte
+    où il faut rester lucide : ATL record, 246 TSS dimanche par 1 °C au
+    départ, et la semaine choc dans 8 jours. Les 24-72 h qui suivent une très
+    grosse journée au froid sont la fenêtre où une infection s'installe sans
+    prévenir : les matins de lundi et mardi comptent.
+
+    DONNÉES DATÉES. FTP 310 W déclaré le 12/09 et `puissance_record` du 12/09 :
+    plus de deux mois. Les 340 W tenus sur 4 x 3'44 (110 %) et les 368 W sur
+    40 s sont cohérents avec 310 W. Le FTP glissant estimé par Intervals
+    (279 W) vient de l'absence d'effort maximal de 20 à 60 min depuis
+    septembre, pas d'une baisse : il ne sert pas de base. Aucune proposition
+    de nouveau FTP avant le test du 02-03/01. `build_profile.py` à relancer
+    pour rafraîchir les records.
+  decision: >
+    W49 = S2 du bloc 3 telle que validée (30/11-06/12, auto-école jeudi) :
+    lundi repos vélo (renfo posture 30 min, léger), mardi et mercredi vélotaf
+    Z2 + renfo force mercredi soir, jeudi repos, vendredi VO2max 4x5' variées,
+    samedi sortie longue 5h avec 2x6x1' sur fatigue, dimanche 2h Z2 souple.
+    12h40 de vélo + 1h10 de renfo, plafond à +30 % sur W46-W48 (11,7 h) =
+    15,3 h : marge réelle cette fois. On ne réduit rien : la santé suit, la
+    charge est absorbée.
+    Trois conditions, sans négociation :
+    1. Le jour facile est facile. Lundi aucun vélo. Mardi, mercredi et
+       dimanche : FC ≤ 164 qui commande, 240 W au plus dans les bosses, aucune
+       bosse appuyée, aucun effort au-dessus de 250 W. Dimanche 2h, 2h30
+       maximum, plat. Les séances prescrites gardent leur durée prescrite :
+       pas de prolongation de 30 min sur les VO2max.
+    2. Mardi matin décide du vélotaf : FC repos < 58, VFC ≥ 42, aucun symptôme
+       (nez, gorge, courbatures, frissons). Veto du bloc inchangé : FC repos
+       ≥ 58, VFC < 42 ou sommeil < 70 deux matins de suite, ou un symptôme ->
+       repos et on en parle.
+    3. Vendredi, on vise le haut : 40 s à 357-372 W, 1 min à 304-316 W qui
+       reste haute, arrêt si la 4e répétition ne tient pas 320 W. Samedi, les
+       2x6x1' (341-357 W) sautent en premier au moindre signal ; la sortie
+       reste alors 5h en Z2.
+    Récupération : 8h de sommeil visées chaque nuit (7h06 dans la nuit de
+    samedi), 60-90 g de glucides par heure sur la sortie longue, repas riche
+    en glucides et protéines dimanche soir. Plafond Z2 en watts : maintenu,
+    réexaminé après le test du 02-03/01. Rien modifié sur Intervals.
