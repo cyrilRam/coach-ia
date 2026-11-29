@@ -289,7 +289,9 @@ suivi_quotidien:
       et sommeil lundi matin : une FC repos qui monte de 5 bpm ou un score de sommeil
       sous 70
       sont les signaux à ne pas ignorer après 14 h de selle. Rien modifié sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      « Une folie : 5h à 200 W et j'ai fait 3h à 210 W avec une FC moyenne à 148, je n'ai jamais eu ça.
+      Clairement je crois que 230 W n'est plus mon plafond de Z2. »
 
 analyse_coach:
   maj:
