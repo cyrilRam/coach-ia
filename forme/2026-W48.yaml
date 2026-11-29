@@ -132,6 +132,27 @@ suivi_quotidien:
     ressenti_cyril: >
       Super nuits cette semaine (9h27 jeudi, 9h02 cette nuit) : se dit bien en train d'assimiler la charge.
 
+  - date: '2026-11-29'
+    moment: matin
+    nuit: {sommeil_h: 7.1, score: 82, vfc_ms: 56, vfc_moy7: 54.9, fc_repos: 53, fc_repos_moy7: 53.3}
+    charge: {ctl: 71.3, atl: 91.4, tsb: -20.1}
+    seance_prevue: "Jour 7 du bloc 3 : sortie longue 5h Z2 + 6 sprints de 10 s (Z2 stricte 62-75 % FTP = 192-233 W, FC <= 164 ; sprints 200-280 % = 620-868 W)"
+    verdict: vert
+    consigne: >
+      Aucun seuil de veto touché : nuit de 7h06 (≥ 7h, score 82), FC repos 53 (< 58), VFC 56 ms
+      (+2 % vs moyenne 7 jours 54,9, bien au-dessus de 42). La nuit est plus courte que les 9h
+      de ces derniers jours mais reste correcte. Charge : TSB -20,1 après la VO2max d'hier (124 TSS,
+      2h10, découplage 15 % sur une séance d'intervalles en relief, pas lisible comme dérive ;
+      117 TSS jeudi, 126 TSS hier avec le renfo). Fatigue attendue au lendemain d'une séance clé,
+      au-dessus du seuil de -25 qui ne concerne de toute façon que les séances dures. Séance
+      maintenue : c'est de l'endurance, donc Z2 stricte du début à la fin, FC <= 164 qui commande,
+      cols montés au train, aucune Z3 grise, 60-90 g de glucides par heure dès la première heure.
+      Les 6 sprints (après 1h) ne se font que si les jambes répondent ; ordre de coupe : les
+      sprints d'abord, puis la durée. Si les jambes sont lourdes à 1h, tu retires les sprints sans
+      état d'âme. Seule condition non vérifiable d'ici : aucun symptôme (nez, gorge, courbatures,
+      frissons) ; au moindre doute, tu rentres. Demain lundi : repos, assimilation. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
