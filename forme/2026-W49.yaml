@@ -1,0 +1,63 @@
+# Une semaine = un fichier. Nommage en semaines ISO.
+# Section "mesures" : generee par scripts/weekly.py, ne pas editer a la main.
+# Section "ressenti" : saisie manuelle, l'agent n'y ecrit jamais.
+# Section "analyse_coach" : analyse hebdomadaire formulee par l'IA et conservee.
+
+semaine: 2026-W49
+du: 2026-11-30
+au: 2026-12-06
+
+mesures:
+  maj: '2026-11-30'
+  ctl_fin: 69.9
+  atl_fin: 80.8
+  tsb_fin: -10.9
+  ramp_rate: 2.1675873
+  charge_totale: 0
+  heures: 0.0
+  distance_km: 0
+  denivele_m: 0
+  seances: 0
+  sommeil_moyen_h: 9.0
+  hrv_moyenne: 57.0
+  fc_repos_moyenne: 54.0
+
+# saisie manuelle
+ressenti:
+  global:
+  jambes:
+  motivation:
+  sommeil:
+  seances_manquees: []
+  imprevus:
+  notes:
+
+adaptations: []
+
+suivi_quotidien:
+  - date: '2026-11-30'
+    moment: matin
+    nuit: {sommeil_h: 8.98, score: 78, vfc_ms: 57, vfc_moy7: 56.0, fc_repos: 54, fc_repos_moy7: 53.0}
+    charge: {ctl: 69.9, atl: 80.8, tsb: -10.9}
+    seance_prevue: "Jour 8 du bloc 3 (S2 lundi) : repos vélo, renfo B3 posture et haut du corps 30 min, pas de jambes"
+    verdict: vert
+    consigne: >
+      Aucun seuil de veto touché après la grosse journée d'hier (246 TSS, 5h au froid) : nuit de
+      8h59 (score 78, > 70), FC repos 54 (< 58, +1 vs moyenne 7 jours 53,0), VFC 57 ms (+2 %
+      vs 56,0, bien au-dessus de 42). Pas de creux de VFC ni de FC repos qui monte : le schéma
+      est celui d'un organisme qui encaisse. TSB -10,9 (-21,6 hier soir), ATL 80,8 en baisse.
+      Charge des 3 derniers jours : 124 TSS samedi, 246 TSS dimanche, rien hier hors renfo.
+      Séance maintenue : renfo posture 30 min, haut du corps, RPE facile, aucun vélo, aucune
+      jambe. C'est LE jour d'assimilation : on ne rajoute rien (pas de sortie « pour se
+      dégourdir »). Les 24-72 h après une très grosse journée au froid sont la fenêtre où une
+      infection s'installe : on surveille FC repos, sommeil, et le moindre symptôme (nez, gorge,
+      courbatures, frissons) = repos et tu me le dis ici. Mardi (vélotaf Z2, FC <= 164, 240 W
+      au plus dans les bosses, aucune bosse appuyée) se décide au réveil : FC repos < 58,
+      VFC >= 42, aucun symptôme. Repas riche en glucides et protéines, coucher tôt. Rien modifié
+      sur Intervals.
+    ressenti_cyril:
+
+analyse_coach:
+  maj:
+  synthese:
+  decision:
