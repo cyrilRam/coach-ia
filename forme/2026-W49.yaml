@@ -57,6 +57,25 @@ suivi_quotidien:
       sur Intervals.
     ressenti_cyril:
 
+  - date: '2026-12-01'
+    moment: matin
+    nuit: {sommeil_h: 8.06, score: 93, vfc_ms: 64, vfc_moy7: 56.4, fc_repos: 52, fc_repos_moy7: 52.9}
+    charge: {ctl: 69.5, atl: 77.3, tsb: -7.8}
+    seance_prevue: "Jour 9 du bloc 3 (S2 mardi) : vélotaf A/R Z2 130 min, 60-72 % FTP (186-223 W), FC <= 164"
+    verdict: vert
+    consigne: >
+      Nuit de 8h04 avec un score de 93, FC repos 52 (sous la moyenne 7 jours de 52,9, loin du
+      seuil de 58), VFC 64 ms (+13 % vs 56,4, bien au-dessus de 42) : aucun veto touché, le
+      lendemain de la grosse journée de dimanche (246 TSS) est digéré. TSB -7,8, ATL 77,3 en
+      baisse. Séance maintenue, strictement en Z2 : le trajet aller est déjà fait (VT 07h10,
+      1h11, 54 TSS, FC moy 143, 252 m D+, 9 °C). Pic FC à 175 dans une bosse, au-dessus du
+      plafond de 164 : pour le retour, Raidars assis, souple, FC <= 164, 240 W au plus, aucune
+      bosse appuyée, pas de Z3 grise. Demain mercredi : vélotaf Z2 + renfo force bas du corps
+      40 min le soir, supprimé si les jambes sont lourdes, pour garder la VO2max de vendredi
+      fraîche. Symptôme (nez, gorge, courbatures, frissons) = repos et tu me le dis ici. Rien
+      modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
