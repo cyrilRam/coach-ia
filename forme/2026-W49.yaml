@@ -77,6 +77,25 @@ suivi_quotidien:
     ressenti_cyril: >
       "Je me sens tellement en forme en ce moment" (message du 2026-12-01, matin).
 
+  - date: '2026-12-02'
+    moment: matin
+    nuit: {sommeil_h: 8.1, score: 83, vfc_ms: 67, vfc_moy7: 58.9, fc_repos: 52, fc_repos_moy7: 52.4}
+    charge: {ctl: 69.7, atl: 77.0, tsb: -7.3}
+    seance_prevue: "Jour 10 du bloc 3 (S2 mercredi) : vélotaf A/R Z2 130 min, 60-72 % FTP (186-223 W), FC <= 164 + renfo B3 force bas du corps 40 min le soir (supprimé si jambes lourdes)"
+    verdict: vert
+    consigne: >
+      Nuit de 8h06 avec un score de 83 (> 70), FC repos 52 (moyenne 7 jours 52,4, loin du seuil
+      de 58), VFC 67 ms (+14 % vs 58,9, bien au-dessus de 42) : aucun veto touché, les signaux
+      sont les meilleurs de la semaine. TSB -7,3, ATL 77,0 en baisse. Charge des 3 derniers jours :
+      3 TSS lundi (renfo), 82 TSS hier (deux vélotafs), 49 TSS ce matin. Séance maintenue : l'aller
+      est fait (VT 07h21, 1h12, 49 TSS, FC moy 147, 6 °C, 251 m D+) mais le pic de FC à 181 dépasse
+      de loin le plafond de 164 : pour le retour, Raidars assis, FC <= 164, 240 W au plus, aucune
+      bosse appuyée, pas de Z3 grise. Renfo B3 ce soir si les jambes sont légères après le retour,
+      sinon on le coupe sans remplacement : la VO2max de vendredi (séance clé) passe avant.
+      Symptôme (nez, gorge, courbatures, frissons) = repos et tu me le dis ici. Rien modifié sur
+      Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
