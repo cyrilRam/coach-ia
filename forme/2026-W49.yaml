@@ -94,7 +94,9 @@ suivi_quotidien:
       sinon on le coupe sans remplacement : la VO2max de vendredi (séance clé) passe avant.
       Symptôme (nez, gorge, courbatures, frissons) = repos et tu me le dis ici. Rien modifié sur
       Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      "Plus difficile ce matin le VT, il faisait tellement froid, 3 degrés en bord de mer"
+      (message du 2026-12-02, matin).
 
 analyse_coach:
   maj:
