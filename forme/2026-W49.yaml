@@ -97,6 +97,29 @@ suivi_quotidien:
       "En ce moment c'est une folie mes stats de santé alors que je force pas mal quand même"
       (message du 2026-12-03, matin).
 
+  - date: '2026-12-04'
+    moment: matin
+    nuit: {sommeil_h: 8.92, score: 87, vfc_ms: 46, vfc_moy7: 61.0, fc_repos: 56, fc_repos_moy7: 52.6}
+    charge: {ctl: 69.2, atl: 72.7, tsb: -3.5}
+    seance_prevue: "Jour 12 du bloc 3 (S2 vendredi) : VO2max 4x5' variées (3 x [40 s à 357-372 W + 1 min à 304-316 W]), 80 min, arrêt si la 4e répétition ne tient pas 320 W"
+    verdict: orange
+    consigne: >
+      Nuit de 8h55 (score 87) mais FC repos 56 (+5 vs hier, +3,4 vs moyenne 7 jours 52,6) et VFC 46 ms
+      (-25 % vs 61,0, -35 % vs hier), la première vraie dégradation depuis le début du bloc. Aucun veto
+      n'est touché (FC repos < 58, VFC > 42, sommeil > 70, TSB -3,5), et le schéma colle à ce que tu
+      présentes chez toi : FC repos qui monte et VFC qui baisse après un jour sans vélo (hier,
+      auto-école). Un creux isolé se lit comme tel, mais c'est exactement le contexte de l'« illusion du
+      tout va bien » (« stats de santé en folie » hier) : on ne force pas le haut de la fourchette
+      ce matin. Séance maintenue, adaptée : échauffement complet de 25 min, puis les 3 premières
+      répétitions à 357-362 W (bas de fourchette) ; la 4e seulement si les trois premières passent sans
+      perte, sans prolongation. Si les jambes sont plates ou la FC anormalement haute dès
+      l'échauffement, ou le moindre symptôme (nez, gorge, courbatures, frissons) : Z1 45 min ou repos,
+      sans discussion. Demain, la sortie longue se décide au réveil : FC repos >= 58, VFC < 42 ou
+      score < 70 -> pas de 2x6x1', et si la FC repos reste >= 56 avec une VFC < 50, Z2 stricte 5h
+      sans série. Ce soir : repas riche en glucides et protéines, coucher tôt. Rien modifié sur
+      Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
