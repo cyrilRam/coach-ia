@@ -102,7 +102,7 @@ suivi_quotidien:
     nuit: {sommeil_h: 8.92, score: 87, vfc_ms: 46, vfc_moy7: 61.0, fc_repos: 56, fc_repos_moy7: 52.6}
     charge: {ctl: 69.2, atl: 72.7, tsb: -3.5}
     seance_prevue: "Jour 12 du bloc 3 (S2 vendredi) : VO2max 4x5' variées (3 x [40 s à 357-372 W + 1 min à 304-316 W]), 80 min, arrêt si la 4e répétition ne tient pas 320 W"
-    verdict: orange
+    verdict: vert
     consigne: >
       Nuit de 8h55 (score 87) mais FC repos 56 (+5 vs hier, +3,4 vs moyenne 7 jours 52,6) et VFC 46 ms
       (-25 % vs 61,0, -35 % vs hier), la première vraie dégradation depuis le début du bloc. Aucun veto
@@ -118,7 +118,17 @@ suivi_quotidien:
       score < 70 -> pas de 2x6x1', et si la FC repos reste >= 56 avec une VFC < 50, Z2 stricte 5h
       sans série. Ce soir : repas riche en glucides et protéines, coucher tôt. Rien modifié sur
       Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      "Je pense c'est lié à la journée de la veille. La séance d'auto-école m'a beaucoup stressé et
+      j'étais crevé le reste de l'après-midi. Le soir resto, rentré à 22h : stress plus soirée pas
+      reposante comme d'habitude" (message du 2026-12-04, matin).
+    revision_matin: >
+      Cause connue (stress auto-école, fatigue de l'après-midi, retour à 22h) : creux isolé de
+      VFC et FC repos, pas de signal de maladie. Verdict orange -> vert. Séance maintenue : après
+      les 25 min d'échauffement, si les jambes répondent, 40 s à 357-372 W (haut autorisé dès la
+      2e série si la 1re est facile), 4e répétition permise, arrêt si elle ne tient pas 320 W.
+      Jambes plates, FC anormalement haute à l'échauffement ou symptôme : Z1 45 min. Demain,
+      sortie longue décidée au réveil sur les mêmes seuils.
 
 analyse_coach:
   maj:
