@@ -132,6 +132,30 @@ suivi_quotidien:
       Jambes plates, FC anormalement haute à l'échauffement ou symptôme : Z1 45 min. Demain,
       sortie longue décidée au réveil sur les mêmes seuils.
 
+  - date: '2026-12-05'
+    moment: matin
+    nuit: {sommeil_h: 8.03, score: 71, vfc_ms: 50, vfc_moy7: 58.7, fc_repos: 56, fc_repos_moy7: 53.3}
+    charge: {ctl: 73.9, atl: 98.4, tsb: -24.5}
+    seance_prevue: "Jour 13 du bloc 3 (S2 samedi) : sortie longue 5h, Z2 stricte 2h30 puis 2 séries de 6 x 1' à 110-115 % FTP (série retirée au moindre signal), Z2 jusqu'à la fin"
+    verdict: orange
+    consigne: >
+      Aucun veto touché : FC repos 56 (< 58), VFC 50 (> 42), score 71 (> 70, de justesse), nuit de
+      8h02. Mais ce n'est pas un matin vert : FC repos à 56 pour le 2e matin de suite (+3 vs moyenne
+      7 jours 53,3), VFC 50 (-15 % vs 58,7) qui ne remonte qu'à moitié, score de sommeil passé de 87
+      à 71. Hier la VO2max est partie à 5 blocs alors que 4 était le plafond, avec un découplage de 22 %
+      (séance d'intervalles, pas un veto en soi, mais un coût de plus). Le creux d'hier avait une cause
+      (stress auto-école, soirée tardive) ; ce matin, la nuit n'a pas fini de le résorber. Les séries
+      de 1' sautent (ordre de coupe du bloc) : sortie longue 5h en Z2 stricte, FC <= 164, 60-75 % FTP,
+      aucune bosse appuyée, rien de gris, 60-90 g de glucides par heure. Les 5h de volume restent :
+      c'est de la caisse, pas de la casse. Départ : si FC au repos anormalement haute, jambes plates ou
+      moindre symptôme (nez, gorge, courbatures, frissons), tu raccourcis à 3h Z2 ou tu rentres, et tu me
+      le dis ici. Donnée à vérifier : Intervals affiche 242 de charge sur aujourd'hui (ATL 98,4, TSB
+      -24,5) alors qu'aucune activité n'est enregistrée ce matin ; ces valeurs ne sont pas fiables, la
+      décision ne s'appuie pas dessus. Demain dimanche : Z2 2h souple, décidé au réveil sur les mêmes
+      seuils (FC repos >= 58, VFC < 42 ou score < 70 deux matins = repos). Ce soir : repas riche en
+      glucides et protéines, coucher tôt. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
