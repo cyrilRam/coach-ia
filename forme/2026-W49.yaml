@@ -154,7 +154,17 @@ suivi_quotidien:
       décision ne s'appuie pas dessus. Demain dimanche : Z2 2h souple, décidé au réveil sur les mêmes
       seuils (FC repos >= 58, VFC < 42 ou score < 70 deux matins = repos). Ce soir : repas riche en
       glucides et protéines, coucher tôt. Rien modifié sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      "J'ai fait la séance prévue avec 4 blocs au lieu de 2, les jambes sont vraiment bonnes. Dernier
+      bloc après 3h avec aucune chute de puissance. Pour les data de la nuit, mon capteur a je pense
+      perdu un peu la connexion, plus je me suis levé tôt. L'objectif est vraiment de se faire mal
+      pendant le bloc de 3 semaines. Après j'aurai une bonne récup pour clôturer cette année"
+      (message du 2026-12-05, 12h45). Nuit : courbe VFC de la montre avec des trous, statut
+      « Équilibrée », 50 ms de moyenne.
+    seance_realisee: >
+      "4 x 6 x 1min 370/380W" : 4h31 de selle, 2503 m D+, 106 km, 242 TSS, 228 W normalisés, FC moy
+      147 / max 188, découplage 9,2 % (< 10 %). 4 séries de 6 x 1' au lieu de 2 prescrites
+      (le nombre prescrit est un plafond) ; la zone orange du matin n'a pas été suivie.
 
 analyse_coach:
   maj:
