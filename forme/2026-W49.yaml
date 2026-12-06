@@ -185,7 +185,16 @@ suivi_quotidien:
       -> la VO2max saute ou se décale, on en parle ici. Si FC repos 56-57 une 4e fois avec VFC < 50,
       série ou répétitions retirées (ordre de coupe du bloc). Aujourd'hui : repas riche en glucides et
       protéines, coucher tôt. Rien modifié sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      "C'est fait 175W normalisé. Par contre au réveil j'avais un peu mal à la gorge. J'ai eu un peu
+      froid cette nuit et j'ai mis un t shirt et ça allait mieux ce matin mais je sens quand même. Je
+      me suis super couvert ce matin et j'ai vraiment pas forcé" (message du 2026-12-06, après la sortie).
+    revision_apres_sortie: >
+      Sortie faite dans la consigne (175 W normalisés, 55-65 % FTP). Mais mal de gorge au réveil,
+      encore présent : symptôme = veto ferme (seuils validés le 22/11), conjugué à FC repos 57 en
+      hausse 3 matins de suite après 242 TSS et un froid dimanche dernier. Verdict orange -> rouge :
+      plus de vélo aujourd'hui. Lundi, VO2max 3x(13x30/15) suspendue tant que la gorge n'est pas
+      nette ; repos ou Z1 courte seulement si tout est parti au réveil. Décision avec Cyril ici.
 
 analyse_coach:
   maj:
