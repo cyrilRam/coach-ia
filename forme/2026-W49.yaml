@@ -8,26 +8,26 @@ du: 2026-11-30
 au: 2026-12-06
 
 mesures:
-  maj: '2026-11-30'
-  ctl_fin: 69.9
-  atl_fin: 80.8
-  tsb_fin: -10.9
-  ramp_rate: 2.1675873
-  charge_totale: 0
-  heures: 0.0
-  distance_km: 0
-  denivele_m: 0
-  seances: 0
-  sommeil_moyen_h: 9.0
-  hrv_moyenne: 57.0
-  fc_repos_moyenne: 54.0
+  maj: '2026-12-06'
+  ctl_fin: 73.3
+  atl_fin: 91.7
+  tsb_fin: -18.4
+  ramp_rate: 1.7206879
+  charge_totale: 571
+  heures: 13.1
+  distance_km: 303
+  denivele_m: 4704
+  seances: 8
+  sommeil_moyen_h: 8.7
+  hrv_moyenne: 58.4
+  fc_repos_moyenne: 53.9
 
 # saisie manuelle
 ressenti:
-  global:
-  jambes:
-  motivation:
-  sommeil:
+  global: Super sensations toute la semaine avec des W surpassés sur toutes les séances. Seul pb le réveil avec un peu mal a la gorge. La seance du matin m'a fait du bien au jambe et ce soir plus de sensation a la gorge juste le nez qui coule un peu. J'ai du attraper froid dans la nuit ou le samedi sur le velo
+  jambes: super
+  motivation: super mais un peu deg du reveil du dimanche.
+  sommeil: mes meilleurs scores sur une semaine je pense
   seances_manquees: []
   imprevus:
   notes:
@@ -197,6 +197,124 @@ suivi_quotidien:
       nette ; repos ou Z1 courte seulement si tout est parti au réveil. Décision avec Cyril ici.
 
 analyse_coach:
-  maj:
-  synthese:
-  decision:
+  maj: '2026-12-06'
+  synthese: >
+    BILAN W49 (30/11-06/12), S2 DU BLOC 3 PMA : LA MEILLEURE SEMAINE DE
+    PUISSANCE DE LA SAISON, QUI SE TERMINE PAR UN VETO SANTÉ. 13,1 h (12h39
+    de vélo pour 12h40 prévues, 26 min de renfo pour 70), 571 TSS, 303 km,
+    4704 m D+, 8 séances. W48 : 14,1 h, 655 TSS. CTL 71,6 -> 73,3 (+1,7),
+    Ramp Rate 1,7 (plafond 7). ATL 98,4 samedi soir, nouveau record de la
+    saison (93,2 le 29/11), TSB -24,4 samedi soir puis -18,4 dimanche soir :
+    au-dessus de -25, conforme au creux attendu après une sortie longue.
+
+    SANTÉ, DEUX SEMAINES EN UNE. Du lundi au jeudi, les meilleurs chiffres
+    de la saison : scores de sommeil 78, 93, 83, 89, VFC 57, 64, 67, 71, FC
+    repos 53, 52, 52, 51. À partir de vendredi, une cassure nette : VFC 46,
+    50, 54 (-20 à -35 % sous la moyenne 7 jours), FC repos 56, 56, 57 (+3 à
+    +4 bpm, 1 bpm sous le veto), score 87, 71, 80. Sur la semaine : 8,7 h de
+    sommeil, score moyen 83 (81 en W48), VFC 58,4, FC repos 53,9. Le creux de
+    vendredi avait une cause (stress de l'auto-école, retour à 22h) ; celui
+    de samedi et dimanche n'en a plus : il a été prolongé par la charge du
+    samedi. Dimanche au réveil, mal de gorge, puis nez qui coule le soir.
+    Le symptôme touche le veto du bloc (nez, gorge) : c'est le premier veto
+    santé du bloc 3, et il tombe la veille de la semaine choc.
+
+    SÉANCES CLÉS, LE MOTEUR EST LÀ.
+    Vendredi 04, VO2max 5x5' variées : cinq blocs de 5 min à 334-343 W de
+    moyenne, pour une cible moyenne d'environ 332 W (3 x 40 s à 357-372 W +
+    1 min à 304-316 W). Haut de la fourchette sur chaque bloc, 12 min de FC
+    au-dessus de 188, FC max 196 : le stimulus VO2max est pleinement atteint.
+    Mais cinq blocs pour quatre prescrits, le matin d'une VFC à 46.
+    Samedi 05, sortie longue 4h31, 2503 m D+, 242 TSS, NP 228 W, FC moyenne
+    147, découplage 9,2 %. 21 répétitions de 59 s détectées à 361 W de
+    moyenne (116 % du FTP, cible 341-357 W), 24 réalisées selon Cyril, la
+    dernière série après 3h sans perte de puissance. C'est une vraie
+    performance : 360 W tenus en fin de sortie longue, au lendemain d'une
+    VO2max, disent que la capacité aérobie a franchi un cap depuis le bloc 2.
+    Mais le matin était orange et la consigne retirait les séries (ordre de
+    coupe du bloc) : il en a été fait 24 pour 0 autorisée et 12 prescrites
+    au mieux, au-dessus de la cible, soit le double de la charge
+    d'intensité de la séance et 27 min de FC au-dessus de 171.
+    Dimanche 06, récupération 1h36 à NP 171 W, FC max 164, 95 min en Z1 :
+    exactement ce qui était demandé en intensité (20 min de plus en durée,
+    sans conséquence à ce niveau).
+
+    L'ILLUSION DU TOUT VA BIEN, EN DIRECT. Mercredi : « tellement en forme ».
+    Jeudi : « une folie mes stats de santé alors que je force ». Vendredi
+    VFC en chute, 5 blocs au lieu de 4. Samedi matin orange, 24 répétitions
+    au lieu de 0. Dimanche, mal de gorge. Le lien n'est pas prouvé (froid de
+    la nuit, sortie de 4h31 à 11 °C, contact extérieur possible), mais le
+    schéma est celui décrit dans les règles du dossier : des jambes
+    excellentes et des sensations qui masquent un système nerveux et
+    immunitaire déjà sollicités. Les jambes ne sont pas le bon capteur ; la
+    FC repos et la VFC l'étaient, et elles l'ont dit trois matins de suite.
+    Le plafond de répétitions n'est pas une limite physique de Cyril : il
+    est là pour laisser de la marge à l'immunité pendant le bloc.
+
+    POLARISATION, CORRIGÉE. Le point à reprendre de la W48 est réglé : jour
+    de récupération dimanche irréprochable, vélotafs du soir tout en Z1 (FC
+    moyenne 117 et 123). Les vélotafs du matin, par 6-9 °C, ont deux pics
+    au-dessus de 164 (175 mardi, 181 mercredi, 1 à 2 min en Z4) : mineur,
+    probablement le froid et une bosse, mais la règle reste la FC <= 164.
+    FC sur la semaine : 89 % en Z1-Z2, 3 % en Z3, 8 % en Z4 et au-dessus. Z3
+    en puissance : 52 min (112 en W48). Distribution très bonne : les seuls
+    écarts de la semaine sont des excès sur les séances dures, pas de zone
+    grise sur les jours faciles.
+
+    CONTRAINTES. Séances dures : 2 (vendredi, samedi), consécutives, dans
+    le plafond de 2 jours de suite. Repos : lundi sans vélo et jeudi
+    (auto-école), conforme. Vélotaf mardi et mercredi réalisés. Volume vélo
+    au minute près (759 min pour 760). Renfo : 26 min lundi seulement ; la
+    force bas du corps de mercredi soir n'a pas été faite (décision juste vu
+    la VO2max du vendredi), 26 min pour 70 prévues. Compliance : 7 sorties
+    sur 7, 1 renfo sur 2, et deux séances clés au-delà de leur plafond.
+
+    RESSENTI. Cyril décrit des sensations exceptionnelles, des watts
+    au-dessus des cibles sur toutes les séances, ses meilleurs scores de
+    sommeil, des jambes « super » et une motivation intacte mais « un peu
+    deg » du réveil de dimanche. Il attribue le mal de gorge au froid de la
+    nuit ou au vélo de samedi. Le ressenti dit vrai sur les jambes et sur le
+    sommeil du début de semaine ; il ne voyait pas la fin de semaine.
+
+    DONNÉES DATÉES. FTP 310 W déclaré le 12/09, `puissance_record` du 12/09 :
+    plus de deux mois. 361 W sur 24 x 1' après 3h et 334-343 W sur 5 x 5'
+    variées restent cohérents avec 310 W et ne justifient pas à eux seuls une
+    proposition ; le test 3' + 12' des 02-03/01 tranchera. La nuit du 04-05
+    a une VFC partielle (capteur décroché selon Cyril) : 50 ms est une valeur
+    basse fiable dans sa tendance, pas dans son chiffre exact.
+  decision: >
+    W50 = S3 du bloc 3, semaine choc, sous veto santé. Le choc n'est pas
+    annulé d'office, il est conditionné. Rien ne se rattrape : une séance
+    qui saute ne se reporte ni en S4 ni pendant les fêtes.
+    1. Lundi 07 : repos complet. La VO2max 3x(13x30/15) est supprimée, pas
+       décalée. Pas de vélo, pas de renfo. Coucher tôt, hydratation, repas
+       complets.
+    2. Mardi 08 et mercredi 09, vélotaf seulement si au réveil : aucun
+       symptôme (gorge, nez, courbatures, frissons), FC repos < 58 et VFC
+       >= 42. Alors Z1 stricte, FC <= 150 (plus bas que la Z2 habituelle),
+       aucune bosse appuyée, bien couvert. Sinon, autre moyen de transport,
+       sans remplacement. Pas de renfo jambes mercredi soir.
+    3. Jeudi 10 : repos (auto-école), renfo posture si tout va bien. C'est
+       le point de bascule.
+    4. Si jeudi matin : 48h sans aucun symptôme, FC repos <= 55 et VFC >= 52,
+       le choc reprend en version réduite : vendredi VO2max 4x5' variées
+       (format S2, pas 5x5'), quatre répétitions comme plafond absolu ;
+       samedi sortie longue 5h en Z2 stricte, avec le 4x4' sur fatigue
+       uniquement si le samedi matin est vert ; dimanche Z2 souple 1h30,
+       FC <= 150, sans sprints. Le bloc finira alors à 5 VO2max sur 7 :
+       c'est suffisant pour le gain recherché.
+    5. Si un symptôme persiste mercredi soir, ou à la moindre fièvre, toux,
+       douleur thoracique ou courbature : le choc est annulé. Reste de la
+       semaine en repos puis Z1-Z2 courte (1h-1h30) une fois 48h sans
+       symptôme, et la S4 d'assimilation se déroule comme prévu. Fièvre ou
+       symptôme sous le cou = aucun vélo jusqu'à disparition.
+    6. Sur tout le reste du bloc, l'orange est un ordre et le plafond est un
+       plafond : matin orange = la coupe prévue est appliquée avant le
+       départ, pas pendant la sortie. Un excès sur un matin vert se discute ;
+       sur un matin orange, il n'a plus lieu d'être.
+    La surcompensation de ce bloc est déjà en banque (vendredi et samedi en
+    sont la preuve). Perdre trois jours maintenant coûte peu ; perdre dix
+    jours au lit en coûterait l'essentiel avant les fêtes. Chaque matin de
+    la semaine se décide au réveil, par le suivi quotidien. Rien modifié sur
+    Intervals : la semaine choc reste planifiée telle quelle et sera ajustée
+    jour par jour avec Cyril.
