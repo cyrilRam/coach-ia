@@ -166,6 +166,27 @@ suivi_quotidien:
       147 / max 188, découplage 9,2 % (< 10 %). 4 séries de 6 x 1' au lieu de 2 prescrites
       (le nombre prescrit est un plafond) ; la zone orange du matin n'a pas été suivie.
 
+  - date: '2026-12-06'
+    moment: matin
+    nuit: {sommeil_h: 9.4, score: 80, vfc_ms: 54, vfc_moy7: 58.7, fc_repos: 57, fc_repos_moy7: 53.3}
+    charge: {ctl: 74.2, atl: 96.5, tsb: -22.3}
+    seance_prevue: "Jour 14 du bloc 3 (S2 dimanche) : Z2 souple 2h (60-70 % FTP, FC <= 164), veille de la semaine choc"
+    verdict: orange
+    consigne: >
+      Aucun veto touché : FC repos 57 (< 58), VFC 54 (> 42, -8 % vs 58,7), nuit de 9h24 avec un score de 80,
+      TSB -22,3 (> -25). Mais la FC repos monte pour le 3e matin de suite (56, 56, 57 contre 51-53 en
+      début de semaine, +4 vs moyenne 7 jours 53,3) et reste à 1 bpm du veto, au lendemain de 242 TSS
+      (4h31, 4 séries de 6 x 1' au lieu de 2). Le sommeil long et correct dit que tu récupères, la FC
+      repos dit que le système nerveux n'a pas fini. C'est le jour d'assimilation avant le choc : on
+      ne cherche rien. Séance adaptée : 2h devient 1h à 1h15 de Z1/Z2 très souple, 55-65 % FTP
+      (170-200 W), FC <= 150, plat, aucun sprint, aucune bosse appuyée, ou repos complet si les jambes
+      sont lourdes ou au moindre symptôme (nez, gorge, courbatures, frissons). Pas de rallonge à 2h30.
+      Demain lundi, VO2max 3x(13x30/15) : décidée au réveil. FC repos >= 58, VFC < 42 ou score < 70
+      -> la VO2max saute ou se décale, on en parle ici. Si FC repos 56-57 une 4e fois avec VFC < 50,
+      série ou répétitions retirées (ordre de coupe du bloc). Aujourd'hui : repas riche en glucides et
+      protéines, coucher tôt. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
