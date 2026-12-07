@@ -1,0 +1,65 @@
+# Une semaine = un fichier. Nommage en semaines ISO.
+# Section "mesures" : generee par scripts/weekly.py, ne pas editer a la main.
+# Section "ressenti" : saisie manuelle, l'agent n'y ecrit jamais.
+# Section "analyse_coach" : analyse hebdomadaire formulee par l'IA et conservee.
+
+semaine: 2026-W50
+du: 2026-12-07
+au: 2026-12-13
+
+mesures:
+  maj: '2026-12-07'
+  ctl_fin: 73.7
+  atl_fin: 91.5
+  tsb_fin: -17.7
+  ramp_rate: 3.7977448
+  charge_totale: 0
+  heures: 0.0
+  distance_km: 0
+  denivele_m: 0
+  seances: 0
+  sommeil_moyen_h: 8.1
+  hrv_moyenne: 63.0
+  fc_repos_moyenne: 58.0
+
+# saisie manuelle
+ressenti:
+  global:
+  jambes:
+  motivation:
+  sommeil:
+  seances_manquees: []
+  imprevus:
+  notes:
+
+adaptations: []
+
+suivi_quotidien:
+  - date: '2026-12-07'
+    moment: matin
+    nuit: {sommeil_h: 8.05, score: 59, vfc_ms: 63, vfc_moy7: 59.3, fc_repos: 58, fc_repos_moy7: 54.4}
+    charge: {ctl: 73.7, atl: 91.5, tsb: -17.7}
+    seance_prevue: "Jour 15 du bloc 3 (S3 lundi) : VO2max 3x(13x30/15), déjà supprimée au bilan W49 (veto symptôme du 06/12)"
+    verdict: rouge
+    consigne: >
+      Gorge nette, mais nez bouché toute la nuit : le symptôme est toujours là, le veto
+      tient. FC repos 58, au seuil pour le premier matin (56, 56, 56 avant, +3,6 vs moyenne
+      7 jours 54,4), score de sommeil 59 sous 70, deux valeurs expliquées par le nez bouché
+      (réveils, respiration par la bouche). La VFC à 63 ms (+6 % vs 59,3) et l'absence de
+      fatigue vont dans le sens d'un petit rhume que l'organisme gère, la lecture de Cyril
+      est plausible. Aujourd'hui : repos complet, ni vélo ni renfo, température prise.
+      Mardi : vélotaf annulé par Cyril en prévention, validé. Mercredi : vélotaf Z1 (FC
+      <= 150) seulement si le nez est dégagé au réveil, FC repos < 58 et VFC >= 42 ; FC
+      repos >= 58 demain = deuxième matin, veto franc. Jeudi reste le point de bascule pour
+      vendredi et samedi (48h sans symptôme, FC repos <= 55, VFC >= 52). Rien modifié sur
+      Intervals.
+    ressenti_cyril: >
+      "Je me sens pas fatigué et même plutôt bien. Aucun mal de gorge mais juste j'ai eu le
+      nez bouché toute la nuit d'où mon score de sommeil faible. FC qui a augmenté logique
+      mais pas bcp et la VFC est très bonne. Pour moi c'est signe que c'est juste un petit
+      rhume. En prévention j'annule le VT demain" (message du 2026-12-07, matin).
+
+analyse_coach:
+  maj:
+  synthese:
+  decision:
