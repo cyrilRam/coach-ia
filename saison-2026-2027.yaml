@@ -147,6 +147,7 @@ blocs:
     test: "Test 1 terrain 3 min + 12 min le samedi 02/01 ou dimanche 03/01, frais apres deux semaines legeres, pour calibrer les zones Sweet Spot / Seuil"
     volume_cible_h: [10, 14]
     rythme: "Cycle 3:1 -> S1 11h (test), S2 13h, S3 14h, S4 assimilation 10h. Entretien PMA court le jeudi tous les 7 a 10 jours. Samedi sweet spot en col (2x30' ou 3x20')"
+    semaine_type: "Validee par Cyril le 08/12/2026, semaine de base a partir du bloc 4 : lundi seance dure 2h max (pause dej, frais apres le repos du dimanche), mardi et mercredi velotaf Z2, jeudi seance dure 2h max (pause dej), vendredi repos, samedi sortie longue 5-6h avec les series cles (fraiche apres le repos du vendredi), dimanche repos ou sortie recup optionnelle s'il fait beau et que Cyril en a envie (1h-1h30, plat, Z1, FC < 148, 65 % FTP max, aucune bosse appuyee ; elle ne compte comme jour de repos que si contraintes.yaml le prevoit). 3 seances dures espacees de 48 a 72h. Renfo jambes le soir d'un jour dur, jamais la veille d'une seance cle. L'ancienne semaine (jeudi dur, vendredi repos, samedi dur, dimanche long sur fatigue) reste un outil ponctuel : semaines choc et week-ends B du bloc 5."
 
   - id: bloc-05
     nom: Seuil Z4 & Over-Unders
