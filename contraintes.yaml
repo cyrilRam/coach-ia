@@ -10,6 +10,7 @@ contexte:
 
 semaine:
   jours_repos_min: 2
+  repos_actif: "Decide par Cyril le 08/12/2026 : une sortie recup compte comme jour de repos si elle reste en Z1 stricte (1h30 max, plat, FC < 148, 65 % FTP max, aucune bosse appuyee), optionnelle, selon la meteo et l'envie. Au moins un jour de repos par semaine reste sans velo."
   jours_repos_preferes: [lundi,vendredi]        # ex: [lundi, vendredi]
   velo_taf:
     jours: [mardi,mercredi]                     # ex: [mardi, mercredi]
