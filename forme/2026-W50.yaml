@@ -59,6 +59,27 @@ suivi_quotidien:
       mais pas bcp et la VFC est très bonne. Pour moi c'est signe que c'est juste un petit
       rhume. En prévention j'annule le VT demain" (message du 2026-12-07, matin).
 
+  - date: '2026-12-08'
+    moment: matin
+    nuit: {sommeil_h: 9.62, score: 78, vfc_ms: 58, vfc_moy7: 58.4, fc_repos: 55, fc_repos_moy7: 54.7}
+    charge: {ctl: 69.9, atl: 68.9, tsb: 1.0}
+    seance_prevue: "Jour 16 du bloc 3 (S3 mardi) : vélotaf A/R Z2 130 min, annulé par Cyril (télétravail, prévention rhume)"
+    verdict: orange
+    consigne: >
+      Nuit de 9h37 (score 78), FC repos 55 (57 hier après synchronisation complète, pas 58 :
+      le seuil n'a jamais été touché), VFC 58 ms, pile sur la moyenne 7 jours de 58,4 : tous
+      les chiffres sont revenus dans la normale. Gorge nette depuis hier, nez qui se débouche,
+      aucune fatigue. Le symptôme résiduel garde le verdict en orange, rien de plus.
+      Aujourd'hui : télétravail, pas de vélo, comme décidé ; une marche dehors bien couvert
+      si l'envie est là. Mercredi : vélotaf Z1 (FC <= 150, aucune bosse appuyée) si le nez
+      est dégagé au réveil, FC repos < 58, VFC >= 42 ; sinon autre transport. Jeudi décide
+      vendredi et samedi : nez dégagé depuis mercredi matin, FC repos <= 55, VFC >= 52. Rien
+      modifié sur Intervals.
+    ressenti_cyril: >
+      "Encore une très longue nuit et les stats de santé reviennent à la normale. Je reste
+      en télétravail mardi. Plus de mal de gorge et le nez qui commence à se déboucher.
+      Surtout je ne me sens pas fatigué" (message du 2026-12-08, matin).
+
 analyse_coach:
   maj:
   synthese:
