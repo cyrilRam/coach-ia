@@ -100,7 +100,14 @@ suivi_quotidien:
       deuxième fois, veto franc sur vendredi et samedi, pas de VO2. Pour garder vendredi/samedi :
       nez dégagé, FC repos <= 55, VFC >= 52. Dis-moi comment tu sens la gorge et le nez. Rien
       modifié sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      "Je pense que ces stats sont vraiment liées aux deux derniers jours où j'ai vraiment rien
+      fait et je me suis super reposé. Siestes, beaucoup de sommeil et aucune activité, ce à
+      quoi mon corps n'est pas forcément habitué d'où la hausse des stats. Ce matin je sors tout
+      ce qui me reste nez et gorge et je respire beaucoup mieux. Première nuit sans gêne à
+      respirer. Ce matin sur le vélo il faisait très froid mais j'étais super couvert donc pas
+      froid du tout. FC un peu haute au début puis après tout s'est régulé et super jambes sur
+      les montées de la fin" (message du 2026-12-09, matin).
 
 analyse_coach:
   maj:
