@@ -80,6 +80,28 @@ suivi_quotidien:
       en télétravail mardi. Plus de mal de gorge et le nez qui commence à se déboucher.
       Surtout je ne me sens pas fatigué" (message du 2026-12-08, matin).
 
+  - date: '2026-12-09'
+    moment: matin
+    nuit: {sommeil_h: 7.3, score: 69, vfc_ms: 43, vfc_moy7: 55.0, fc_repos: 58, fc_repos_moy7: 55.6}
+    charge: {ctl: 69.7, atl: 68.0, tsb: 1.8}
+    seance_prevue: "Jour 17 du bloc 3 (S3 mercredi) : vélotaf A/R Z2 130 min, ramené à Z1 (FC <= 150, aucune bosse appuyée) sous condition : nez dégagé, FC repos < 58, VFC >= 42. Vélotaf A/R déjà fait à 07h21 (71 min, 62 TSS, FC moy 154, max 172, 253 m D+)."
+    verdict: orange
+    consigne: >
+      Nuit complète (synchronisée 09h00) et trois voyants qui se dégradent en même temps :
+      FC repos 58 (+2,4 vs moyenne 7 jours 55,6, au seuil), VFC 43 ms (-22 % vs 55,0, à 1 ms
+      du plancher de 42), score 69 (< 70) après 7h18 seulement. Aucun veto n'est franchi, car
+      chacun est un premier matin (55 / 58 / 78 hier), mais le cumul après deux jours de repos
+      et une gorge de dimanche impose la prudence. Chez toi la FC repos remonte et la VFC baisse
+      après plusieurs jours sans selle, ce qui peut tout expliquer, donc pas de rouge. Le
+      vélotaf est fait : la condition « FC repos < 58 » n'était pas remplie et il est sorti au-dessus
+      du cadre Z1 (FC moy 154, max 172). Rien de grave en soi, mais c'est le dernier effort du
+      jour : plus de vélo, pas de renfo, repas du soir tôt, coucher tôt. Jeudi (auto-école, pas
+      de vélo) est le matin de vérité : si FC repos >= 58, VFC < 42 ou score < 70 une
+      deuxième fois, veto franc sur vendredi et samedi, pas de VO2. Pour garder vendredi/samedi :
+      nez dégagé, FC repos <= 55, VFC >= 52. Dis-moi comment tu sens la gorge et le nez. Rien
+      modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
