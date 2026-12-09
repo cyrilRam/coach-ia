@@ -84,7 +84,7 @@ suivi_quotidien:
     moment: matin
     nuit: {sommeil_h: 7.3, score: 69, vfc_ms: 43, vfc_moy7: 55.0, fc_repos: 58, fc_repos_moy7: 55.6}
     charge: {ctl: 69.7, atl: 68.0, tsb: 1.8}
-    seance_prevue: "Jour 17 du bloc 3 (S3 mercredi) : vélotaf A/R Z2 130 min, ramené à Z1 (FC <= 150, aucune bosse appuyée) sous condition : nez dégagé, FC repos < 58, VFC >= 42. Vélotaf A/R déjà fait à 07h21 (71 min, 62 TSS, FC moy 154, max 172, 253 m D+)."
+    seance_prevue: "Jour 17 du bloc 3 (S3 mercredi) : vélotaf A/R Z2 130 min, ramené à Z1 (FC <= 150, aucune bosse appuyée) sous condition : nez dégagé, FC repos < 58, VFC >= 42. Aller fait à 07h21 (71 min, 62 TSS, FC moy 154, max 172, 253 m D+) ; retour prévu ce soir (précision de Cyril, 09/12 matin)."
     verdict: orange
     consigne: >
       Nuit complète (synchronisée 09h00) et trois voyants qui se dégradent en même temps :
@@ -93,9 +93,9 @@ suivi_quotidien:
       chacun est un premier matin (55 / 58 / 78 hier), mais le cumul après deux jours de repos
       et une gorge de dimanche impose la prudence. Chez toi la FC repos remonte et la VFC baisse
       après plusieurs jours sans selle, ce qui peut tout expliquer, donc pas de rouge. Le
-      vélotaf est fait : la condition « FC repos < 58 » n'était pas remplie et il est sorti au-dessus
-      du cadre Z1 (FC moy 154, max 172). Rien de grave en soi, mais c'est le dernier effort du
-      jour : plus de vélo, pas de renfo, repas du soir tôt, coucher tôt. Jeudi (auto-école, pas
+      vélotaf aller est fait : la condition « FC repos < 58 » n'était pas remplie et il est sorti au-dessus
+      du cadre Z1 (FC moy 154, max 172). Rien de grave en soi, mais le retour de ce soir est le
+      dernier effort du jour : Z1 stricte (FC <= 150), pas de renfo, repas du soir tôt, coucher tôt. Jeudi (auto-école, pas
       de vélo) est le matin de vérité : si FC repos >= 58, VFC < 42 ou score < 70 une
       deuxième fois, veto franc sur vendredi et samedi, pas de VO2. Pour garder vendredi/samedi :
       nez dégagé, FC repos <= 55, VFC >= 52. Dis-moi comment tu sens la gorge et le nez. Rien
