@@ -109,6 +109,28 @@ suivi_quotidien:
       froid du tout. FC un peu haute au début puis après tout s'est régulé et super jambes sur
       les montées de la fin" (message du 2026-12-09, matin).
 
+  - date: '2026-12-10'
+    moment: matin
+    nuit: {sommeil_h: 8.3, score: 77, vfc_ms: 48, vfc_moy7: 51.7, fc_repos: 56, fc_repos_moy7: 56.3}
+    charge: {ctl: 69.0, atl: 63.3, tsb: 5.7}
+    seance_prevue: "Jour 18 du bloc 3 (S3 jeudi) : renfo B3 posture & haut du corps, 30 min, pas de jambes (auto-école, pas de vélo). Hier : VT retour fait à 17h31 (66 min, 38 TSS, FC moy 133, max 170)."
+    verdict: vert
+    consigne: >
+      Nuit synchronisée à 09h03 : 8h18, score 77, FC repos 56, VFC 48 ms. Aucun veto franchi,
+      et chaque voyant s'est amélioré par rapport à hier (58 / 43 / 69) : c'est le deuxième
+      matin consécutif sans veto, pas un deuxième matin de veto. La séance du jour tient :
+      renfo posture, haut du corps, sans aller à l'échec, à sauter si le nez ou la gorge
+      reviennent. En revanche les conditions que tu avais posées pour garder vendredi et samedi
+      ne sont pas encore remplies ce matin : FC repos 56 pour <= 55, VFC 48 pour >= 52 (moyenne
+      7 jours de VFC à 51,7, FC repos à 56,3 contre 52-53 en novembre). Tu m'as expliqué que ça
+      remonte après les jours de repos, c'est plausible, mais on ne garde pas la séance VO2max
+      sur une hypothèse : tout se joue sur ton ressenti ce soir et sur les chiffres de demain
+      matin. Vendredi VO2max 5x5' maintenue si nez et gorge dégagés, FC repos <= 55, VFC >= 52,
+      et là je te pousserai à aller chercher le haut de la fourchette. Sinon vendredi passe en
+      repos ou Z1 courte, et la sortie longue de samedi se décide à part, sans les 4x4'.
+      Ce soir : repas pas tardif, coucher tôt, pas de renfo jambes. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
