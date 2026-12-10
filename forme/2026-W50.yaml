@@ -114,7 +114,7 @@ suivi_quotidien:
     nuit: {sommeil_h: 8.3, score: 77, vfc_ms: 48, vfc_moy7: 51.7, fc_repos: 56, fc_repos_moy7: 56.3}
     charge: {ctl: 69.0, atl: 63.3, tsb: 5.7}
     seance_prevue: "Jour 18 du bloc 3 (S3 jeudi) : renfo B3 posture & haut du corps, 30 min, pas de jambes (auto-école, pas de vélo). Hier : VT retour fait à 17h31 (66 min, 38 TSS, FC moy 133, max 170)."
-    verdict: vert
+    verdict: orange
     consigne: >
       Nuit synchronisée à 09h03 : 8h18, score 77, FC repos 56, VFC 48 ms. Aucun veto franchi,
       et chaque voyant s'est amélioré par rapport à hier (58 / 43 / 69) : c'est le deuxième
@@ -134,11 +134,20 @@ suivi_quotidien:
       vallonné et froid, donc pas un signal). Sortie essentiellement Z1-Z2, rien de grave, mais
       elle ne remplace pas les chiffres de demain : la FC repos et la VFC de vendredi matin
       restent le juge. Deuxième sortie de suite avec FC haute au départ : à surveiller.
+      Mise à jour 10h : Cyril décrit un nez qui coule au froid et des bronches qui se « vident »
+      pendant l'effort. Le nez qui coule est un symptôme (veto santé du bloc), l'atteinte
+      bronchique est pire qu'un nez seul. Verdict repassé en orange : plus de vélo aujourd'hui,
+      la condition « nez dégagé » pour vendredi n'est pas remplie à ce stade. Vendredi : VO2max
+      seulement si au réveil nez dégagé sans exposition au froid, aucune toux ni gêne dans la
+      poitrine, FC repos <= 55, VFC >= 52 ; sinon repos ou Z1 courte en intérieur ou temps doux,
+      sans intensité. Samedi décidé vendredi matin. Rien modifié sur Intervals.
     ressenti_cyril: >
       "Je suis allé rouler 1h ce matin, je sens que j'en avais besoin pour que les stats de
       santé remontent et surtout pour préparer les séances qui arrivent. Faire des intensités
       après du repos sans avoir grimpé un peu avant, j'ai plus de mal. Super couvert, FC un
       peu haute au début mais après ça allait mieux" (message du 2026-12-10, matin).
+      Précision de Cyril (10h) : "c'est aussi le reste de rhume, dès que je pars avec le froid je
+      sens le nez qui coule un peu mais j'ai l'impression que ça me vide les bronches aussi".
 
 analyse_coach:
   maj:
