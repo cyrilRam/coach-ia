@@ -185,6 +185,10 @@ suivi_quotidien:
       25 min Z1-Z2 ; arrêt si FC +5 bpm à puissance égale après la première répétition, toux,
       gêne poitrine ou nez qui coule franchement. Les 4x4' de samedi restent hors programme.
       Rien modifié sur Intervals.
+      Précision (Cyril) : la sortie longue est dimanche 13 et non samedi 12 (le fichier de bloc
+      et Intervals la placent le samedi, jour 20). Samedi = repos, la sortie longue se décide
+      dimanche matin sur les chiffres de la nuit (FC repos <= 55, VFC >= 50, aucun symptôme),
+      Z2 strict, sans 4x4'. Rien modifié sur Intervals ni sur le fichier de bloc.
     ressenti_cyril: >
       "Je pense c'est à cause du stress de la conduite d'hier, on va faire la séance et je vois
       après la première série" ; "la S4 y a plus rien car je suis à Paris donc on prend le risque" ;
