@@ -189,11 +189,21 @@ suivi_quotidien:
       et Intervals la placent le samedi, jour 20). Samedi = repos, la sortie longue se décide
       dimanche matin sur les chiffres de la nuit (FC repos <= 55, VFC >= 50, aucun symptôme),
       Z2 strict, sans 4x4'. Rien modifié sur Intervals ni sur le fichier de bloc.
+      Mise à jour 3 (après la séance) : VO2max faite à 12h09, 5 répétitions au lieu des 3
+      prescrites en orange (116 min, 111 TSS, FC moy 148, max 198, 236 W normalisés, découplage
+      -3,7 % : aucune dérive). Cyril se sent « moins bien que les autres semaines » sur ce type
+      de séance. Aucun signal de maladie dans les chiffres de séance, mais le dépassement du
+      plafond d'un matin orange est noté. Assimilation : coucher tôt ce soir, samedi repos complet
+      (ni vélo ni renfo), sortie longue de dimanche décidée au réveil (FC repos <= 55, VFC >= 50,
+      aucun symptôme, Z2 strict). FC repos >= 58 deux matins de suite ou symptôme : repos.
     ressenti_cyril: >
       "Je pense c'est à cause du stress de la conduite d'hier, on va faire la séance et je vois
       après la première série" ; "la S4 y a plus rien car je suis à Paris donc on prend le risque" ;
       "C'était pas les bronches hier, je me suis mal exprimé, c'était plutôt le nez"
-      (messages du 2026-12-11, matin).
+      (messages du 2026-12-11, matin). Après la séance : "Séance faite sans trop de difficulté
+      mais j'ai quand même senti que j'étais moins bien que les autres semaines sur ce type de
+      séances, j'ai quand même fait les 5 séries mais vraiment parce que je sais que c'est la
+      dernière semaine d'intensité avant les fêtes. Je prends le risque" (message du 2026-12-11).
 
 analyse_coach:
   maj:
