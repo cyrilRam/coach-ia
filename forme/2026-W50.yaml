@@ -154,7 +154,7 @@ suivi_quotidien:
     nuit: {sommeil_h: 9.05, score: 75, vfc_ms: 45, vfc_moy7: 51.7, fc_repos: 58, fc_repos_moy7: 56.3}
     charge: {ctl: 70.7, atl: 73.5, tsb: -2.7}
     seance_prevue: "Jour 19 du bloc 3 (S3 vendredi) : VO2max 5x5' variees (3x(40s 115-120 % + 1' 98-102 %)), 85 min, sous conditions posées hier : nez dégagé sans exposition au froid, aucune toux ni gêne dans la poitrine, FC repos <= 55, VFC >= 52."
-    verdict: rouge
+    verdict: orange
     consigne: >
       Nuit complète (synchronisée 09h03) : 9h03, score 75, mais FC repos 58 (+1,7 vs moyenne
       7 jours 56,3, contre 54,2 en novembre) et VFC 45 ms (-13 % vs 51,7). Les deux conditions
@@ -177,9 +177,19 @@ suivi_quotidien:
       Aujourd'hui Z1 <= 45 min FC <= 130 si besoin, sinon repos. Demain : si FC repos <= 55, VFC
       >= 50 et nez dégagé 24h, VO2 raccourcie (3 répétitions, sans 4x4') envisageable à la place de la
       sortie longue. Rien modifié sur Intervals.
+      Mise à jour 2 (Cyril) : la gêne dans la poitrine d'hier était une mauvaise formulation, c'était le
+      nez seul qui coulait au froid. Sans l'atteinte bronchique, verdict repassé en orange
+      (FC repos 58 et VFC 45 ne remplissent toujours pas les conditions posées). VO2 réduite :
+      3 répétitions de 5' au lieu de 5, cibles basses (115 % / 98 %), conditions de départ : pas de nez
+      qui coule au repos, ni toux ni gêne dans la poitrine, intérieur ou temps doux. Échauffement
+      25 min Z1-Z2 ; arrêt si FC +5 bpm à puissance égale après la première répétition, toux,
+      gêne poitrine ou nez qui coule franchement. Les 4x4' de samedi restent hors programme.
+      Rien modifié sur Intervals.
     ressenti_cyril: >
       "Je pense c'est à cause du stress de la conduite d'hier, on va faire la séance et je vois
-      après la première série" (message du 2026-12-11, matin).
+      après la première série" ; "la S4 y a plus rien car je suis à Paris donc on prend le risque" ;
+      "C'était pas les bronches hier, je me suis mal exprimé, c'était plutôt le nez"
+      (messages du 2026-12-11, matin).
 
 analyse_coach:
   maj:
