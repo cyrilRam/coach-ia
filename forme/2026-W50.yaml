@@ -205,6 +205,29 @@ suivi_quotidien:
       séances, j'ai quand même fait les 5 séries mais vraiment parce que je sais que c'est la
       dernière semaine d'intensité avant les fêtes. Je prends le risque" (message du 2026-12-11).
 
+  - date: '2026-12-12'
+    moment: matin
+    nuit: {sommeil_h: 7.67, score: 59, vfc_ms: 41, vfc_moy7: 50.3, fc_repos: 60, fc_repos_moy7: 57.1}
+    charge: {ctl: 71.4, atl: 76.9, tsb: -5.5}
+    seance_prevue: "Repos complet (samedi = repos, décision de Cyril le 11/12 ; la sortie longue est dimanche 13, fichier de bloc jour 20 non appliqué)"
+    verdict: rouge
+    consigne: >
+      Nuit de 7h40, score 59 (< 70), FC repos 60 (58 hier : deuxième matin de suite à >= 58,
+      seuil de veto franchi) et VFC 41 ms (< 42, premier matin). Données écrites à 07h42, donc
+      probablement la nuit complète, mais à reconfirmer à la prochaine synchronisation. Ce
+      n'est plus un creux isolé : FC repos 56, 58, 56, 58, 60 en cinq jours malgré 8 à 9h de lit,
+      VFC qui décroche depuis lundi (63, 58, 43, 48, 45, 41), après une VO2max à cinq répétitions
+      faite hier alors que le verdict plafonnait à trois, un nez qui coule au froid, et ton propre
+      « moins bien que les autres semaines ». C'est le schéma qu'on surveille : un rhume qui ne
+      finit pas ou un surmenage masqué, avec une motivation qui masque le signal. Veto ferme.
+      Aujourd'hui : repos complet, ni vélo ni renfo, température à prendre, couvert, hydratation,
+      coucher tôt. Dimanche : la sortie longue de 5h est suspendue, pas maintenue sous condition.
+      Elle ne repart que si FC repos <= 55, VFC >= 50, score >= 70 ET aucun symptôme ; dans ce cas
+      Z2 strict (FC <= 164 qui commande, 60-75 % FTP), 2h30 à 3h maximum, aucune série. Sinon repos
+      ou Z1 courte. Si FC repos >= 58 demain ou fièvre/toux : 48h de repos franc, la semaine
+      d'intensité est faite, c'est maintenant qu'on assimile. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
