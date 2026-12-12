@@ -226,7 +226,15 @@ suivi_quotidien:
       Z2 strict (FC <= 164 qui commande, 60-75 % FTP), 2h30 à 3h maximum, aucune série. Sinon repos
       ou Z1 courte. Si FC repos >= 58 demain ou fièvre/toux : 48h de repos franc, la semaine
       d'intensité est faite, c'est maintenant qu'on assimile. Rien modifié sur Intervals.
-    ressenti_cyril:
+      Réponse de Cyril : le stress explique la nuit. Lu comme tel pour le score de sommeil et
+      une part de la VFC (cause connue, la nuit coupée n'est pas une infection), mais la FC
+      repos 58 de vendredi précédait cette nuit et le stress est lui-même une charge : verdict
+      maintenu, il ne change rien à aujourd'hui (repos prévu). Dimanche se décide sur les
+      chiffres de la nuit, mêmes conditions. Rien modifié sur Intervals.
+    ressenti_cyril: >
+      "La nuit est à cause du stress. J'étais très stressé hier, beaucoup de boulot, et cette
+      nuit je n'ai pas arrêté de penser à la leçon de conduite, car elle est importante pour
+      fixer mon nombre d'heures" (message du 2026-12-12, matin).
 
 analyse_coach:
   maj:
