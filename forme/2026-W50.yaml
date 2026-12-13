@@ -21,13 +21,20 @@ mesures:
   sommeil_moyen_h: 8.2
   hrv_moyenne: 48.9
   fc_repos_moyenne: 57.6
-
-# saisie manuelle
 ressenti:
-  global: Pire semaine depuis le debut de la prepa. Malade. Repos complet jusqu'a mardi inclus puis j'ai quand meme suivi le programme malgré des stats de santé pas bonne et tes vetos. J'ai reussi quand meme toutes les seances. J'ai fait ca car malgres que les jambes etaient pas incroyables ca repondait et je me sentais pas epuisé. Je l'ai fait surtout car j'enchaine sur 2 semaines de repos et transition donc j'ai pris le paris de forcer et je pense que ca sera utile. Les stats de santé sont aussi influencer je pense par min niveau de stress hors vélo. La conduite me fatigue et me stress bcp et j'ai eu bcp de travail aussi
+  global: Pire semaine depuis le debut de la prepa. Malade. Repos complet 
+    jusqu'a mardi inclus puis j'ai quand meme suivi le programme malgré des 
+    stats de santé pas bonne et tes vetos. J'ai reussi quand meme toutes les 
+    seances. J'ai fait ca car malgres que les jambes etaient pas incroyables ca 
+    repondait et je me sentais pas epuisé. Je l'ai fait surtout car j'enchaine 
+    sur 2 semaines de repos et transition donc j'ai pris le paris de forcer et 
+    je pense que ca sera utile. Les stats de santé sont aussi influencer je 
+    pense par min niveau de stress hors vélo. La conduite me fatigue et me 
+    stress bcp et j'ai eu bcp de travail aussi
   jambes: Les moins bonnes que j'ai eu mais les seances passent quand meme
   motivation: Malgré tout ce qui ne ve pas je suis quand meme motivé
-  sommeil: Le moins bon avec la maladie et le stres mais je ne me sens pas fatigué pas non plus
+  sommeil: Le moins bon avec la maladie et le stres mais je ne me sens pas 
+    fatigué pas non plus
   seances_manquees: []
   imprevus:
   notes:
@@ -485,7 +492,8 @@ analyse_coach:
     W51 = première semaine de la période assimilation-fetes (14-27/12,
     hors bloc). Le bloc 3 est clos au 13/12 à la demande de Cyril : les 15
     jours qui suivent sont du repos et de l'assimilation. Elle commence
-    sous veto (FC repos >= 58 trois matins de suite). Ce n'est plus une semaine allégée, c'est
+    sous veto (FC repos >= 58 trois matins de suite). Ce n'est plus une semaine allégée,
+    c'est
     une semaine de récupération stricte. La transition de deux semaines
     que Cyril a mise dans son pari commence maintenant, pas après une
     dernière sortie.
@@ -496,11 +504,17 @@ analyse_coach:
        (plus bas que la Z2), aucune bosse appuyée, bien couvert. Sinon
        autre moyen de transport, sans remplacement. Pas de renfo force bas
        du corps mercredi soir.
-    3. Jeudi 17 au dimanche 20, Paris (course à pied uniquement, pas de
-       home trainer) : aucune séance de vélo. Footing optionnel de 30-40 min en Z1,
-       uniquement après deux matins de suite à FC repos <= 56 et VFC >= 50,
-       sans aucun symptôme. Sinon marche. Aucune intensité, aucun fractionné.
-       Renfo posture ou gainage 30 min autorisé, sans jambes.
+    3. Plan de Cyril du 13/12 pour la fin de semaine, avec conditions.
+       Jeudi 17 (auto-école, départ à Paris) : pas de vélo, renfo posture
+       30 min sans jambes. Vendredi 18 : home trainer 2h en Z2 basse, FC
+       <= 145 qui commande, 60-70 % FTP au plus, ventilateur, si aucun
+       symptôme, FC repos <= 56 et VFC >= 50 ; 1h en Z1 (FC <= 135) si une
+       seule des deux valeurs tient ; repos sinon. Samedi 19 : footing
+       45-60 min, plat, FC <= 150, mêmes conditions, sinon marche ; arrêt à
+       45 min si les mollets ou les tendons tirent (première course depuis
+       le 19/11). Dimanche 20 : repos, renfo gainage et mobilité 30 min sans
+       jambes. W52 (Paris, sans vélo) : plan dans saison-2026-2027.yaml >
+       assimilation-fetes.
     4. Veto absolu : fièvre, toux, mal de gorge, courbatures, frissons ou
        FC repos >= 60 -> aucune activité jusqu'à 48h sans symptôme.
     5. Critère de sortie de l'assimilation, à vérifier dimanche 20 pour
