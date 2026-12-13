@@ -8,26 +8,26 @@ du: 2026-12-07
 au: 2026-12-13
 
 mesures:
-  maj: '2026-12-07'
-  ctl_fin: 73.7
-  atl_fin: 91.5
-  tsb_fin: -17.7
-  ramp_rate: 3.7977448
-  charge_totale: 0
-  heures: 0.0
-  distance_km: 0
-  denivele_m: 0
-  seances: 0
-  sommeil_moyen_h: 8.1
-  hrv_moyenne: 63.0
-  fc_repos_moyenne: 58.0
+  maj: '2026-12-13'
+  ctl_fin: 74.8
+  atl_fin: 95.0
+  tsb_fin: -20.2
+  ramp_rate: 1.4306717
+  charge_totale: 561
+  heures: 12.5
+  distance_km: 285
+  denivele_m: 5515
+  seances: 7
+  sommeil_moyen_h: 8.2
+  hrv_moyenne: 48.9
+  fc_repos_moyenne: 57.6
 
 # saisie manuelle
 ressenti:
-  global:
-  jambes:
-  motivation:
-  sommeil:
+  global: Pire semaine depuis le debut de la prepa. Malade. Repos complet jusqu'a mardi inclus puis j'ai quand meme suivi le programme malgré des stats de santé pas bonne et tes vetos. J'ai reussi quand meme toutes les seances. J'ai fait ca car malgres que les jambes etaient pas incroyables ca repondait et je me sentais pas epuisé. Je l'ai fait surtout car j'enchaine sur 2 semaines de repos et transition donc j'ai pris le paris de forcer et je pense que ca sera utile. Les stats de santé sont aussi influencer je pense par min niveau de stress hors vélo. La conduite me fatigue et me stress bcp et j'ai eu bcp de travail aussi
+  jambes: Les moins bonnes que j'ai eu mais les seances passent quand meme
+  motivation: Malgré tout ce qui ne ve pas je suis quand meme motivé
+  sommeil: Le moins bon avec la maladie et le stres mais je ne me sens pas fatigué pas non plus
   seances_manquees: []
   imprevus:
   notes:
@@ -37,208 +37,474 @@ adaptations: []
 suivi_quotidien:
   - date: '2026-12-07'
     moment: matin
-    nuit: {sommeil_h: 8.05, score: 59, vfc_ms: 63, vfc_moy7: 59.3, fc_repos: 58, fc_repos_moy7: 54.4}
+    nuit: {sommeil_h: 8.05, score: 59, vfc_ms: 63, vfc_moy7: 59.3, fc_repos: 58, 
+        fc_repos_moy7: 54.4}
     charge: {ctl: 73.7, atl: 91.5, tsb: -17.7}
-    seance_prevue: "Jour 15 du bloc 3 (S3 lundi) : VO2max 3x(13x30/15), déjà supprimée au bilan W49 (veto symptôme du 06/12)"
+    seance_prevue: "Jour 15 du bloc 3 (S3 lundi) : VO2max 3x(13x30/15), déjà supprimée
+      au bilan W49 (veto symptôme du 06/12)"
     verdict: rouge
     consigne: >
-      Gorge nette, mais nez bouché toute la nuit : le symptôme est toujours là, le veto
-      tient. FC repos 58, au seuil pour le premier matin (56, 56, 56 avant, +3,6 vs moyenne
-      7 jours 54,4), score de sommeil 59 sous 70, deux valeurs expliquées par le nez bouché
-      (réveils, respiration par la bouche). La VFC à 63 ms (+6 % vs 59,3) et l'absence de
-      fatigue vont dans le sens d'un petit rhume que l'organisme gère, la lecture de Cyril
+      Gorge nette, mais nez bouché toute la nuit : le symptôme est toujours là, le
+      veto
+      tient. FC repos 58, au seuil pour le premier matin (56, 56, 56 avant, +3,6 vs
+      moyenne
+      7 jours 54,4), score de sommeil 59 sous 70, deux valeurs expliquées par le nez
+      bouché
+      (réveils, respiration par la bouche). La VFC à 63 ms (+6 % vs 59,3) et l'absence
+      de
+      fatigue vont dans le sens d'un petit rhume que l'organisme gère, la lecture
+      de Cyril
       est plausible. Aujourd'hui : repos complet, ni vélo ni renfo, température prise.
-      Mardi : vélotaf annulé par Cyril en prévention, validé. Mercredi : vélotaf Z1 (FC
-      <= 150) seulement si le nez est dégagé au réveil, FC repos < 58 et VFC >= 42 ; FC
-      repos >= 58 demain = deuxième matin, veto franc. Jeudi reste le point de bascule pour
-      vendredi et samedi (48h sans symptôme, FC repos <= 55, VFC >= 52). Rien modifié sur
+      Mardi : vélotaf annulé par Cyril en prévention, validé. Mercredi : vélotaf Z1
+      (FC
+      <= 150) seulement si le nez est dégagé au réveil, FC repos < 58 et VFC >= 42
+      ; FC
+      repos >= 58 demain = deuxième matin, veto franc. Jeudi reste le point de bascule
+      pour
+      vendredi et samedi (48h sans symptôme, FC repos <= 55, VFC >= 52). Rien modifié
+      sur
       Intervals.
     ressenti_cyril: >
-      "Je me sens pas fatigué et même plutôt bien. Aucun mal de gorge mais juste j'ai eu le
-      nez bouché toute la nuit d'où mon score de sommeil faible. FC qui a augmenté logique
-      mais pas bcp et la VFC est très bonne. Pour moi c'est signe que c'est juste un petit
+      "Je me sens pas fatigué et même plutôt bien. Aucun mal de gorge mais juste j'ai
+      eu le
+      nez bouché toute la nuit d'où mon score de sommeil faible. FC qui a augmenté
+      logique
+      mais pas bcp et la VFC est très bonne. Pour moi c'est signe que c'est juste
+      un petit
       rhume. En prévention j'annule le VT demain" (message du 2026-12-07, matin).
 
   - date: '2026-12-08'
     moment: matin
-    nuit: {sommeil_h: 9.62, score: 78, vfc_ms: 58, vfc_moy7: 58.4, fc_repos: 55, fc_repos_moy7: 54.7}
+    nuit: {sommeil_h: 9.62, score: 78, vfc_ms: 58, vfc_moy7: 58.4, fc_repos: 55, 
+        fc_repos_moy7: 54.7}
     charge: {ctl: 69.9, atl: 68.9, tsb: 1.0}
-    seance_prevue: "Jour 16 du bloc 3 (S3 mardi) : vélotaf A/R Z2 130 min, annulé par Cyril (télétravail, prévention rhume)"
+    seance_prevue: "Jour 16 du bloc 3 (S3 mardi) : vélotaf A/R Z2 130 min, annulé
+      par Cyril (télétravail, prévention rhume)"
     verdict: orange
     consigne: >
-      Nuit de 9h37 (score 78), FC repos 55 (57 hier après synchronisation complète, pas 58 :
-      le seuil n'a jamais été touché), VFC 58 ms, pile sur la moyenne 7 jours de 58,4 : tous
-      les chiffres sont revenus dans la normale. Gorge nette depuis hier, nez qui se débouche,
+      Nuit de 9h37 (score 78), FC repos 55 (57 hier après synchronisation complète,
+      pas 58 :
+      le seuil n'a jamais été touché), VFC 58 ms, pile sur la moyenne 7 jours de 58,4
+      : tous
+      les chiffres sont revenus dans la normale. Gorge nette depuis hier, nez qui
+      se débouche,
       aucune fatigue. Le symptôme résiduel garde le verdict en orange, rien de plus.
-      Aujourd'hui : télétravail, pas de vélo, comme décidé ; une marche dehors bien couvert
-      si l'envie est là. Mercredi : vélotaf Z1 (FC <= 150, aucune bosse appuyée) si le nez
-      est dégagé au réveil, FC repos < 58, VFC >= 42 ; sinon autre transport. Jeudi décide
-      vendredi et samedi : nez dégagé depuis mercredi matin, FC repos <= 55, VFC >= 52. Rien
+      Aujourd'hui : télétravail, pas de vélo, comme décidé ; une marche dehors bien
+      couvert
+      si l'envie est là. Mercredi : vélotaf Z1 (FC <= 150, aucune bosse appuyée) si
+      le nez
+      est dégagé au réveil, FC repos < 58, VFC >= 42 ; sinon autre transport. Jeudi
+      décide
+      vendredi et samedi : nez dégagé depuis mercredi matin, FC repos <= 55, VFC >=
+      52. Rien
       modifié sur Intervals.
     ressenti_cyril: >
-      "Encore une très longue nuit et les stats de santé reviennent à la normale. Je reste
+      "Encore une très longue nuit et les stats de santé reviennent à la normale.
+      Je reste
       en télétravail mardi. Plus de mal de gorge et le nez qui commence à se déboucher.
       Surtout je ne me sens pas fatigué" (message du 2026-12-08, matin).
 
   - date: '2026-12-09'
     moment: matin
-    nuit: {sommeil_h: 7.3, score: 69, vfc_ms: 43, vfc_moy7: 55.0, fc_repos: 58, fc_repos_moy7: 55.6}
+    nuit: {sommeil_h: 7.3, score: 69, vfc_ms: 43, vfc_moy7: 55.0, fc_repos: 58, 
+        fc_repos_moy7: 55.6}
     charge: {ctl: 69.7, atl: 68.0, tsb: 1.8}
-    seance_prevue: "Jour 17 du bloc 3 (S3 mercredi) : vélotaf A/R Z2 130 min, ramené à Z1 (FC <= 150, aucune bosse appuyée) sous condition : nez dégagé, FC repos < 58, VFC >= 42. Aller fait à 07h21 (71 min, 62 TSS, FC moy 154, max 172, 253 m D+) ; retour prévu ce soir (précision de Cyril, 09/12 matin)."
+    seance_prevue: "Jour 17 du bloc 3 (S3 mercredi) : vélotaf A/R Z2 130 min, ramené
+      à Z1 (FC <= 150, aucune bosse appuyée) sous condition : nez dégagé, FC repos
+      < 58, VFC >= 42. Aller fait à 07h21 (71 min, 62 TSS, FC moy 154, max 172, 253
+      m D+) ; retour prévu ce soir (précision de Cyril, 09/12 matin)."
     verdict: orange
     consigne: >
-      Nuit complète (synchronisée 09h00) et trois voyants qui se dégradent en même temps :
-      FC repos 58 (+2,4 vs moyenne 7 jours 55,6, au seuil), VFC 43 ms (-22 % vs 55,0, à 1 ms
-      du plancher de 42), score 69 (< 70) après 7h18 seulement. Aucun veto n'est franchi, car
-      chacun est un premier matin (55 / 58 / 78 hier), mais le cumul après deux jours de repos
-      et une gorge de dimanche impose la prudence. Chez toi la FC repos remonte et la VFC baisse
-      après plusieurs jours sans selle, ce qui peut tout expliquer, donc pas de rouge. Le
-      vélotaf aller est fait : la condition « FC repos < 58 » n'était pas remplie et il est sorti au-dessus
-      du cadre Z1 (FC moy 154, max 172). Rien de grave en soi, mais le retour de ce soir est le
-      dernier effort du jour : Z1 stricte (FC <= 150), pas de renfo, repas du soir tôt, coucher tôt. Jeudi (auto-école, pas
-      de vélo) est le matin de vérité : si FC repos >= 58, VFC < 42 ou score < 70 une
-      deuxième fois, veto franc sur vendredi et samedi, pas de VO2. Pour garder vendredi/samedi :
-      nez dégagé, FC repos <= 55, VFC >= 52. Dis-moi comment tu sens la gorge et le nez. Rien
+      Nuit complète (synchronisée 09h00) et trois voyants qui se dégradent en même
+      temps :
+      FC repos 58 (+2,4 vs moyenne 7 jours 55,6, au seuil), VFC 43 ms (-22 % vs 55,0,
+      à 1 ms
+      du plancher de 42), score 69 (< 70) après 7h18 seulement. Aucun veto n'est franchi,
+      car
+      chacun est un premier matin (55 / 58 / 78 hier), mais le cumul après deux jours
+      de repos
+      et une gorge de dimanche impose la prudence. Chez toi la FC repos remonte et
+      la VFC baisse
+      après plusieurs jours sans selle, ce qui peut tout expliquer, donc pas de rouge.
+      Le
+      vélotaf aller est fait : la condition « FC repos < 58 » n'était pas remplie
+      et il est sorti au-dessus
+      du cadre Z1 (FC moy 154, max 172). Rien de grave en soi, mais le retour de ce
+      soir est le
+      dernier effort du jour : Z1 stricte (FC <= 150), pas de renfo, repas du soir
+      tôt, coucher tôt. Jeudi (auto-école, pas
+      de vélo) est le matin de vérité : si FC repos >= 58, VFC < 42 ou score < 70
+      une
+      deuxième fois, veto franc sur vendredi et samedi, pas de VO2. Pour garder vendredi/samedi
+      :
+      nez dégagé, FC repos <= 55, VFC >= 52. Dis-moi comment tu sens la gorge et le
+      nez. Rien
       modifié sur Intervals.
     ressenti_cyril: >
-      "Je pense que ces stats sont vraiment liées aux deux derniers jours où j'ai vraiment rien
-      fait et je me suis super reposé. Siestes, beaucoup de sommeil et aucune activité, ce à
-      quoi mon corps n'est pas forcément habitué d'où la hausse des stats. Ce matin je sors tout
-      ce qui me reste nez et gorge et je respire beaucoup mieux. Première nuit sans gêne à
-      respirer. Ce matin sur le vélo il faisait très froid mais j'étais super couvert donc pas
-      froid du tout. FC un peu haute au début puis après tout s'est régulé et super jambes sur
+      "Je pense que ces stats sont vraiment liées aux deux derniers jours où j'ai
+      vraiment rien
+      fait et je me suis super reposé. Siestes, beaucoup de sommeil et aucune activité,
+      ce à
+      quoi mon corps n'est pas forcément habitué d'où la hausse des stats. Ce matin
+      je sors tout
+      ce qui me reste nez et gorge et je respire beaucoup mieux. Première nuit sans
+      gêne à
+      respirer. Ce matin sur le vélo il faisait très froid mais j'étais super couvert
+      donc pas
+      froid du tout. FC un peu haute au début puis après tout s'est régulé et super
+      jambes sur
       les montées de la fin" (message du 2026-12-09, matin).
 
   - date: '2026-12-10'
     moment: matin
-    nuit: {sommeil_h: 8.3, score: 77, vfc_ms: 48, vfc_moy7: 51.7, fc_repos: 56, fc_repos_moy7: 56.3}
+    nuit: {sommeil_h: 8.3, score: 77, vfc_ms: 48, vfc_moy7: 51.7, fc_repos: 56, 
+        fc_repos_moy7: 56.3}
     charge: {ctl: 69.0, atl: 63.3, tsb: 5.7}
-    seance_prevue: "Jour 18 du bloc 3 (S3 jeudi) : renfo B3 posture & haut du corps, 30 min, pas de jambes (auto-école, pas de vélo). Hier : VT retour fait à 17h31 (66 min, 38 TSS, FC moy 133, max 170)."
+    seance_prevue: "Jour 18 du bloc 3 (S3 jeudi) : renfo B3 posture & haut du corps,
+      30 min, pas de jambes (auto-école, pas de vélo). Hier : VT retour fait à 17h31
+      (66 min, 38 TSS, FC moy 133, max 170)."
     verdict: orange
     consigne: >
-      Nuit synchronisée à 09h03 : 8h18, score 77, FC repos 56, VFC 48 ms. Aucun veto franchi,
-      et chaque voyant s'est amélioré par rapport à hier (58 / 43 / 69) : c'est le deuxième
-      matin consécutif sans veto, pas un deuxième matin de veto. La séance du jour tient :
-      renfo posture, haut du corps, sans aller à l'échec, à sauter si le nez ou la gorge
-      reviennent. En revanche les conditions que tu avais posées pour garder vendredi et samedi
-      ne sont pas encore remplies ce matin : FC repos 56 pour <= 55, VFC 48 pour >= 52 (moyenne
-      7 jours de VFC à 51,7, FC repos à 56,3 contre 52-53 en novembre). Tu m'as expliqué que ça
-      remonte après les jours de repos, c'est plausible, mais on ne garde pas la séance VO2max
-      sur une hypothèse : tout se joue sur ton ressenti ce soir et sur les chiffres de demain
-      matin. Vendredi VO2max 5x5' maintenue si nez et gorge dégagés, FC repos <= 55, VFC >= 52,
-      et là je te pousserai à aller chercher le haut de la fourchette. Sinon vendredi passe en
-      repos ou Z1 courte, et la sortie longue de samedi se décide à part, sans les 4x4'.
-      Ce soir : repas pas tardif, coucher tôt, pas de renfo jambes. Rien modifié sur Intervals.
-      Mise à jour 09h45 : Cyril est sorti rouler à 08h10 (80 min, 634 m D+, 48 TSS, FC moy 143,
-      max 167, 187 W normalisés, 6 min en Z3-Z4 et quelques sprints, découplage 29,8 % sur parcours
-      vallonné et froid, donc pas un signal). Sortie essentiellement Z1-Z2, rien de grave, mais
-      elle ne remplace pas les chiffres de demain : la FC repos et la VFC de vendredi matin
+      Nuit synchronisée à 09h03 : 8h18, score 77, FC repos 56, VFC 48 ms. Aucun veto
+      franchi,
+      et chaque voyant s'est amélioré par rapport à hier (58 / 43 / 69) : c'est le
+      deuxième
+      matin consécutif sans veto, pas un deuxième matin de veto. La séance du jour
+      tient :
+      renfo posture, haut du corps, sans aller à l'échec, à sauter si le nez ou la
+      gorge
+      reviennent. En revanche les conditions que tu avais posées pour garder vendredi
+      et samedi
+      ne sont pas encore remplies ce matin : FC repos 56 pour <= 55, VFC 48 pour >=
+      52 (moyenne
+      7 jours de VFC à 51,7, FC repos à 56,3 contre 52-53 en novembre). Tu m'as expliqué
+      que ça
+      remonte après les jours de repos, c'est plausible, mais on ne garde pas la séance
+      VO2max
+      sur une hypothèse : tout se joue sur ton ressenti ce soir et sur les chiffres
+      de demain
+      matin. Vendredi VO2max 5x5' maintenue si nez et gorge dégagés, FC repos <= 55,
+      VFC >= 52,
+      et là je te pousserai à aller chercher le haut de la fourchette. Sinon vendredi
+      passe en
+      repos ou Z1 courte, et la sortie longue de samedi se décide à part, sans les
+      4x4'.
+      Ce soir : repas pas tardif, coucher tôt, pas de renfo jambes. Rien modifié sur
+      Intervals.
+      Mise à jour 09h45 : Cyril est sorti rouler à 08h10 (80 min, 634 m D+, 48 TSS,
+      FC moy 143,
+      max 167, 187 W normalisés, 6 min en Z3-Z4 et quelques sprints, découplage 29,8
+      % sur parcours
+      vallonné et froid, donc pas un signal). Sortie essentiellement Z1-Z2, rien de
+      grave, mais
+      elle ne remplace pas les chiffres de demain : la FC repos et la VFC de vendredi
+      matin
       restent le juge. Deuxième sortie de suite avec FC haute au départ : à surveiller.
-      Mise à jour 10h : Cyril décrit un nez qui coule au froid et des bronches qui se « vident »
+      Mise à jour 10h : Cyril décrit un nez qui coule au froid et des bronches qui
+      se « vident »
       pendant l'effort. Le nez qui coule est un symptôme (veto santé du bloc), l'atteinte
-      bronchique est pire qu'un nez seul. Verdict repassé en orange : plus de vélo aujourd'hui,
-      la condition « nez dégagé » pour vendredi n'est pas remplie à ce stade. Vendredi : VO2max
-      seulement si au réveil nez dégagé sans exposition au froid, aucune toux ni gêne dans la
-      poitrine, FC repos <= 55, VFC >= 52 ; sinon repos ou Z1 courte en intérieur ou temps doux,
+      bronchique est pire qu'un nez seul. Verdict repassé en orange : plus de vélo
+      aujourd'hui,
+      la condition « nez dégagé » pour vendredi n'est pas remplie à ce stade. Vendredi
+      : VO2max
+      seulement si au réveil nez dégagé sans exposition au froid, aucune toux ni gêne
+      dans la
+      poitrine, FC repos <= 55, VFC >= 52 ; sinon repos ou Z1 courte en intérieur
+      ou temps doux,
       sans intensité. Samedi décidé vendredi matin. Rien modifié sur Intervals.
     ressenti_cyril: >
-      "Je suis allé rouler 1h ce matin, je sens que j'en avais besoin pour que les stats de
-      santé remontent et surtout pour préparer les séances qui arrivent. Faire des intensités
-      après du repos sans avoir grimpé un peu avant, j'ai plus de mal. Super couvert, FC un
+      "Je suis allé rouler 1h ce matin, je sens que j'en avais besoin pour que les
+      stats de
+      santé remontent et surtout pour préparer les séances qui arrivent. Faire des
+      intensités
+      après du repos sans avoir grimpé un peu avant, j'ai plus de mal. Super couvert,
+      FC un
       peu haute au début mais après ça allait mieux" (message du 2026-12-10, matin).
-      Précision de Cyril (10h) : "c'est aussi le reste de rhume, dès que je pars avec le froid je
-      sens le nez qui coule un peu mais j'ai l'impression que ça me vide les bronches aussi".
+      Précision de Cyril (10h) : "c'est aussi le reste de rhume, dès que je pars avec
+      le froid je
+      sens le nez qui coule un peu mais j'ai l'impression que ça me vide les bronches
+      aussi".
 
   - date: '2026-12-11'
     moment: matin
-    nuit: {sommeil_h: 9.05, score: 75, vfc_ms: 45, vfc_moy7: 51.7, fc_repos: 58, fc_repos_moy7: 56.3}
+    nuit: {sommeil_h: 9.05, score: 75, vfc_ms: 45, vfc_moy7: 51.7, fc_repos: 58, 
+        fc_repos_moy7: 56.3}
     charge: {ctl: 70.7, atl: 73.5, tsb: -2.7}
-    seance_prevue: "Jour 19 du bloc 3 (S3 vendredi) : VO2max 5x5' variees (3x(40s 115-120 % + 1' 98-102 %)), 85 min, sous conditions posées hier : nez dégagé sans exposition au froid, aucune toux ni gêne dans la poitrine, FC repos <= 55, VFC >= 52."
+    seance_prevue: "Jour 19 du bloc 3 (S3 vendredi) : VO2max 5x5' variees (3x(40s
+      115-120 % + 1' 98-102 %)), 85 min, sous conditions posées hier : nez dégagé
+      sans exposition au froid, aucune toux ni gêne dans la poitrine, FC repos <=
+      55, VFC >= 52."
     verdict: orange
     consigne: >
-      Nuit complète (synchronisée 09h03) : 9h03, score 75, mais FC repos 58 (+1,7 vs moyenne
-      7 jours 56,3, contre 54,2 en novembre) et VFC 45 ms (-13 % vs 51,7). Les deux conditions
-      chiffrées que tu avais posées pour la VO2max ne sont pas remplies (FC repos <= 55, VFC >= 52),
-      et la condition « nez dégagé » est douteuse après hier : nez qui coule au froid et bronches
-      qui se vident à l'effort. Aucun veto chiffré n'est franchi seul (58 après 56, pas deux matins de
-      suite ; VFC > 42 ; sommeil > 70), mais la FC repos remonte (56, 58, 56, 58) malgré 9h de lit,
-      la VFC reste basse, et il y a un symptôme respiratoire sur deux jours : c'est le schéma d'un
-      rhume qui n'est pas fini ou d'un surmenage masqué, pas un creux post-séance. Les séances
-      d'hier (sortie de 80 min à FC haute au départ, VT) ont déjà consommé de la marge sans que
-      les chiffres remontent. Aujourd'hui : pas de VO2max, la séance est supprimée, pas déplacée
-      (rien sur Intervals). Repos complet ou Z1 courte de 45 min max, FC <= 130, uniquement si
-      temps doux et nez dégagé, sans aucun effort appuyé. Température à prendre ce matin. Ce
-      soir, coucher tôt. Samedi (sortie longue 5h + 4x4') se décide demain matin : maintenue en
-      Z2 stricte seulement si FC repos <= 55, VFC >= 50, aucun symptôme ; sinon repos. Les 4x4'
+      Nuit complète (synchronisée 09h03) : 9h03, score 75, mais FC repos 58 (+1,7
+      vs moyenne
+      7 jours 56,3, contre 54,2 en novembre) et VFC 45 ms (-13 % vs 51,7). Les deux
+      conditions
+      chiffrées que tu avais posées pour la VO2max ne sont pas remplies (FC repos
+      <= 55, VFC >= 52),
+      et la condition « nez dégagé » est douteuse après hier : nez qui coule au froid
+      et bronches
+      qui se vident à l'effort. Aucun veto chiffré n'est franchi seul (58 après 56,
+      pas deux matins de
+      suite ; VFC > 42 ; sommeil > 70), mais la FC repos remonte (56, 58, 56, 58)
+      malgré 9h de lit,
+      la VFC reste basse, et il y a un symptôme respiratoire sur deux jours : c'est
+      le schéma d'un
+      rhume qui n'est pas fini ou d'un surmenage masqué, pas un creux post-séance.
+      Les séances
+      d'hier (sortie de 80 min à FC haute au départ, VT) ont déjà consommé de la marge
+      sans que
+      les chiffres remontent. Aujourd'hui : pas de VO2max, la séance est supprimée,
+      pas déplacée
+      (rien sur Intervals). Repos complet ou Z1 courte de 45 min max, FC <= 130, uniquement
+      si
+      temps doux et nez dégagé, sans aucun effort appuyé. Température à prendre ce
+      matin. Ce
+      soir, coucher tôt. Samedi (sortie longue 5h + 4x4') se décide demain matin :
+      maintenue en
+      Z2 stricte seulement si FC repos <= 55, VFC >= 50, aucun symptôme ; sinon repos.
+      Les 4x4'
       ne sont de toute façon pas au programme tant que le nez n'est pas net 48h.
-      Mise à jour (réponse de Cyril) : le stress de la conduite explique peut-être une partie de
-      la VFC, pas la FC repos 58 ni le nez/les bronches. Veto maintenu, pas de « on voit après la
-      première série » (une première répétition passe presque toujours quand on est motivé).
-      Aujourd'hui Z1 <= 45 min FC <= 130 si besoin, sinon repos. Demain : si FC repos <= 55, VFC
-      >= 50 et nez dégagé 24h, VO2 raccourcie (3 répétitions, sans 4x4') envisageable à la place de la
+      Mise à jour (réponse de Cyril) : le stress de la conduite explique peut-être
+      une partie de
+      la VFC, pas la FC repos 58 ni le nez/les bronches. Veto maintenu, pas de « on
+      voit après la
+      première série » (une première répétition passe presque toujours quand on est
+      motivé).
+      Aujourd'hui Z1 <= 45 min FC <= 130 si besoin, sinon repos. Demain : si FC repos
+      <= 55, VFC
+      >= 50 et nez dégagé 24h, VO2 raccourcie (3 répétitions, sans 4x4') envisageable
+      à la place de la
       sortie longue. Rien modifié sur Intervals.
-      Mise à jour 2 (Cyril) : la gêne dans la poitrine d'hier était une mauvaise formulation, c'était le
-      nez seul qui coulait au froid. Sans l'atteinte bronchique, verdict repassé en orange
-      (FC repos 58 et VFC 45 ne remplissent toujours pas les conditions posées). VO2 réduite :
-      3 répétitions de 5' au lieu de 5, cibles basses (115 % / 98 %), conditions de départ : pas de nez
-      qui coule au repos, ni toux ni gêne dans la poitrine, intérieur ou temps doux. Échauffement
-      25 min Z1-Z2 ; arrêt si FC +5 bpm à puissance égale après la première répétition, toux,
-      gêne poitrine ou nez qui coule franchement. Les 4x4' de samedi restent hors programme.
+      Mise à jour 2 (Cyril) : la gêne dans la poitrine d'hier était une mauvaise formulation,
+      c'était le
+      nez seul qui coulait au froid. Sans l'atteinte bronchique, verdict repassé en
+      orange
+      (FC repos 58 et VFC 45 ne remplissent toujours pas les conditions posées). VO2
+      réduite :
+      3 répétitions de 5' au lieu de 5, cibles basses (115 % / 98 %), conditions de
+      départ : pas de nez
+      qui coule au repos, ni toux ni gêne dans la poitrine, intérieur ou temps doux.
+      Échauffement
+      25 min Z1-Z2 ; arrêt si FC +5 bpm à puissance égale après la première répétition,
+      toux,
+      gêne poitrine ou nez qui coule franchement. Les 4x4' de samedi restent hors
+      programme.
       Rien modifié sur Intervals.
-      Précision (Cyril) : la sortie longue est dimanche 13 et non samedi 12 (le fichier de bloc
-      et Intervals la placent le samedi, jour 20). Samedi = repos, la sortie longue se décide
-      dimanche matin sur les chiffres de la nuit (FC repos <= 55, VFC >= 50, aucun symptôme),
+      Précision (Cyril) : la sortie longue est dimanche 13 et non samedi 12 (le fichier
+      de bloc
+      et Intervals la placent le samedi, jour 20). Samedi = repos, la sortie longue
+      se décide
+      dimanche matin sur les chiffres de la nuit (FC repos <= 55, VFC >= 50, aucun
+      symptôme),
       Z2 strict, sans 4x4'. Rien modifié sur Intervals ni sur le fichier de bloc.
-      Mise à jour 3 (après la séance) : VO2max faite à 12h09, 5 répétitions au lieu des 3
-      prescrites en orange (116 min, 111 TSS, FC moy 148, max 198, 236 W normalisés, découplage
-      -3,7 % : aucune dérive). Cyril se sent « moins bien que les autres semaines » sur ce type
-      de séance. Aucun signal de maladie dans les chiffres de séance, mais le dépassement du
-      plafond d'un matin orange est noté. Assimilation : coucher tôt ce soir, samedi repos complet
-      (ni vélo ni renfo), sortie longue de dimanche décidée au réveil (FC repos <= 55, VFC >= 50,
-      aucun symptôme, Z2 strict). FC repos >= 58 deux matins de suite ou symptôme : repos.
+      Mise à jour 3 (après la séance) : VO2max faite à 12h09, 5 répétitions au lieu
+      des 3
+      prescrites en orange (116 min, 111 TSS, FC moy 148, max 198, 236 W normalisés,
+      découplage
+      -3,7 % : aucune dérive). Cyril se sent « moins bien que les autres semaines
+      » sur ce type
+      de séance. Aucun signal de maladie dans les chiffres de séance, mais le dépassement
+      du
+      plafond d'un matin orange est noté. Assimilation : coucher tôt ce soir, samedi
+      repos complet
+      (ni vélo ni renfo), sortie longue de dimanche décidée au réveil (FC repos <=
+      55, VFC >= 50,
+      aucun symptôme, Z2 strict). FC repos >= 58 deux matins de suite ou symptôme
+      : repos.
     ressenti_cyril: >
-      "Je pense c'est à cause du stress de la conduite d'hier, on va faire la séance et je vois
-      après la première série" ; "la S4 y a plus rien car je suis à Paris donc on prend le risque" ;
+      "Je pense c'est à cause du stress de la conduite d'hier, on va faire la séance
+      et je vois
+      après la première série" ; "la S4 y a plus rien car je suis à Paris donc on
+      prend le risque" ;
       "C'était pas les bronches hier, je me suis mal exprimé, c'était plutôt le nez"
-      (messages du 2026-12-11, matin). Après la séance : "Séance faite sans trop de difficulté
-      mais j'ai quand même senti que j'étais moins bien que les autres semaines sur ce type de
-      séances, j'ai quand même fait les 5 séries mais vraiment parce que je sais que c'est la
-      dernière semaine d'intensité avant les fêtes. Je prends le risque" (message du 2026-12-11).
+      (messages du 2026-12-11, matin). Après la séance : "Séance faite sans trop de
+      difficulté
+      mais j'ai quand même senti que j'étais moins bien que les autres semaines sur
+      ce type de
+      séances, j'ai quand même fait les 5 séries mais vraiment parce que je sais que
+      c'est la
+      dernière semaine d'intensité avant les fêtes. Je prends le risque" (message
+      du 2026-12-11).
 
   - date: '2026-12-12'
     moment: matin
-    nuit: {sommeil_h: 7.67, score: 59, vfc_ms: 41, vfc_moy7: 50.3, fc_repos: 60, fc_repos_moy7: 57.1}
+    nuit: {sommeil_h: 7.67, score: 59, vfc_ms: 41, vfc_moy7: 50.3, fc_repos: 60, 
+        fc_repos_moy7: 57.1}
     charge: {ctl: 71.4, atl: 76.9, tsb: -5.5}
-    seance_prevue: "Repos complet (samedi = repos, décision de Cyril le 11/12 ; la sortie longue est dimanche 13, fichier de bloc jour 20 non appliqué)"
+    seance_prevue: "Repos complet (samedi = repos, décision de Cyril le 11/12 ; la
+      sortie longue est dimanche 13, fichier de bloc jour 20 non appliqué)"
     verdict: rouge
     consigne: >
-      Nuit de 7h40, score 59 (< 70), FC repos 60 (58 hier : deuxième matin de suite à >= 58,
-      seuil de veto franchi) et VFC 41 ms (< 42, premier matin). Données écrites à 07h42, donc
-      probablement la nuit complète, mais à reconfirmer à la prochaine synchronisation. Ce
-      n'est plus un creux isolé : FC repos 56, 58, 56, 58, 60 en cinq jours malgré 8 à 9h de lit,
-      VFC qui décroche depuis lundi (63, 58, 43, 48, 45, 41), après une VO2max à cinq répétitions
-      faite hier alors que le verdict plafonnait à trois, un nez qui coule au froid, et ton propre
-      « moins bien que les autres semaines ». C'est le schéma qu'on surveille : un rhume qui ne
-      finit pas ou un surmenage masqué, avec une motivation qui masque le signal. Veto ferme.
-      Aujourd'hui : repos complet, ni vélo ni renfo, température à prendre, couvert, hydratation,
-      coucher tôt. Dimanche : la sortie longue de 5h est suspendue, pas maintenue sous condition.
-      Elle ne repart que si FC repos <= 55, VFC >= 50, score >= 70 ET aucun symptôme ; dans ce cas
-      Z2 strict (FC <= 164 qui commande, 60-75 % FTP), 2h30 à 3h maximum, aucune série. Sinon repos
-      ou Z1 courte. Si FC repos >= 58 demain ou fièvre/toux : 48h de repos franc, la semaine
+      Nuit de 7h40, score 59 (< 70), FC repos 60 (58 hier : deuxième matin de suite
+      à >= 58,
+      seuil de veto franchi) et VFC 41 ms (< 42, premier matin). Données écrites à
+      07h42, donc
+      probablement la nuit complète, mais à reconfirmer à la prochaine synchronisation.
+      Ce
+      n'est plus un creux isolé : FC repos 56, 58, 56, 58, 60 en cinq jours malgré
+      8 à 9h de lit,
+      VFC qui décroche depuis lundi (63, 58, 43, 48, 45, 41), après une VO2max à cinq
+      répétitions
+      faite hier alors que le verdict plafonnait à trois, un nez qui coule au froid,
+      et ton propre
+      « moins bien que les autres semaines ». C'est le schéma qu'on surveille : un
+      rhume qui ne
+      finit pas ou un surmenage masqué, avec une motivation qui masque le signal.
+      Veto ferme.
+      Aujourd'hui : repos complet, ni vélo ni renfo, température à prendre, couvert,
+      hydratation,
+      coucher tôt. Dimanche : la sortie longue de 5h est suspendue, pas maintenue
+      sous condition.
+      Elle ne repart que si FC repos <= 55, VFC >= 50, score >= 70 ET aucun symptôme
+      ; dans ce cas
+      Z2 strict (FC <= 164 qui commande, 60-75 % FTP), 2h30 à 3h maximum, aucune série.
+      Sinon repos
+      ou Z1 courte. Si FC repos >= 58 demain ou fièvre/toux : 48h de repos franc,
+      la semaine
       d'intensité est faite, c'est maintenant qu'on assimile. Rien modifié sur Intervals.
-      Réponse de Cyril : le stress explique la nuit. Lu comme tel pour le score de sommeil et
-      une part de la VFC (cause connue, la nuit coupée n'est pas une infection), mais la FC
-      repos 58 de vendredi précédait cette nuit et le stress est lui-même une charge : verdict
-      maintenu, il ne change rien à aujourd'hui (repos prévu). Dimanche se décide sur les
+      Réponse de Cyril : le stress explique la nuit. Lu comme tel pour le score de
+      sommeil et
+      une part de la VFC (cause connue, la nuit coupée n'est pas une infection), mais
+      la FC
+      repos 58 de vendredi précédait cette nuit et le stress est lui-même une charge
+      : verdict
+      maintenu, il ne change rien à aujourd'hui (repos prévu). Dimanche se décide
+      sur les
       chiffres de la nuit, mêmes conditions. Rien modifié sur Intervals.
-      Confirmation 09h05 : synchronisation complète relancée, valeurs identiques (7h40, score 59,
+      Confirmation 09h05 : synchronisation complète relancée, valeurs identiques (7h40,
+      score 59,
       VFC 41, FC repos 60), aucune sortie enregistrée aujourd'hui. Verdict rouge confirmé.
     ressenti_cyril: >
-      "La nuit est à cause du stress. J'étais très stressé hier, beaucoup de boulot, et cette
-      nuit je n'ai pas arrêté de penser à la leçon de conduite, car elle est importante pour
+      "La nuit est à cause du stress. J'étais très stressé hier, beaucoup de boulot,
+      et cette
+      nuit je n'ai pas arrêté de penser à la leçon de conduite, car elle est importante
+      pour
       fixer mon nombre d'heures" (message du 2026-12-12, matin).
 
 analyse_coach:
-  maj:
-  synthese:
-  decision:
+  maj: '2026-12-13'
+  synthese: >
+    BILAN W50 (07/12-13/12), S3 DU BLOC 3 PMA, SEMAINE CHOC SOUS VETO
+    SANTÉ : LES SÉANCES SONT PASSÉES, LA RÉCUPÉRATION NON. 12,5 h (12h10
+    de vélo pour 14h10 prévues, 18 min de renfo pour 60), 561 TSS, 285 km,
+    5515 m D+, 7 séances. W49 : 13,1 h, 571 TSS. CTL 73,3 -> 74,8, plus
+    haut de la saison, Ramp Rate 1,4 (plafond 7). ATL 95,0 et TSB -20,2
+    dimanche soir, au-dessus de -25 : la charge seule n'est pas le problème.
+
+    SANTÉ, LA PIRE SEMAINE DE LA SAISON. Rhume dimanche 06, deux jours sans
+    vélo, puis une reprise sur des chiffres qui ne sont jamais revenus.
+    FC repos 57, 55, 58, 56, 58, 60, 59 : moyenne 57,6 contre 53,9 en W49
+    et 52-54 en novembre, et trois matins de suite à >= 58 (11, 12, 13),
+    soit le veto du bloc franchi deux fois. VFC 63, 58, 43, 48, 45, 41, 44 :
+    moyenne 48,9 contre 58,4 (-16 %), sous 50 depuis mercredi. Score de
+    sommeil 59, 78, 69, 77, 75, 59, 74 : moyenne 70 contre 83 en W49, pour
+    8,2 h de lit. Le sommeil est long mais pas réparateur. La tendance est
+    claire : la FC repos monte de 55 à 60 à mesure que la charge revient,
+    elle ne redescend pas après les nuits longues. Ce n'est pas un creux
+    post-séance, c'est un organisme qui n'a pas fini de gérer le rhume et
+    qui encaisse en plus le stress hors vélo.
+
+    STRESS HORS VÉLO, UNE CHARGE À PART ENTIÈRE. Cyril cite la conduite
+    (leçons du 10 et du 12, une leçon décisive pour son nombre d'heures) et
+    un gros volume de travail. C'est réel et ça explique bien la nuit du
+    11-12 et une part de la VFC. Mais ça ne s'ajoute pas comme une excuse
+    aux chiffres, ça s'ajoute à la charge : le système nerveux ne fait pas
+    la différence entre une leçon de conduite stressante et une série.
+
+    SÉANCES, CE QUI A ÉTÉ FAIT.
+    Mercredi 09, vélotafs : aller 71 min FC moyenne 154 (Z1 demandée, FC <=
+    150, 6 min en Z3 de FC), retour 66 min FC 133, conforme.
+    Jeudi 10, jour de repos du bloc (auto-école) : 81 min, 634 m D+, 48 TSS,
+    essentiellement Z1-Z2, nez qui coule au froid.
+    Vendredi 11, VO2max 5x5' variées, 5 répétitions pour un plafond de 3
+    posé le matin : 116 min, 111 TSS, NP 236 W, 12 min de FC au-dessus de
+    188, FC max 198, découplage -3,7 %. Le stimulus est complet et propre,
+    aucune dérive. C'est la seule séance dure de la semaine et c'est elle
+    qui compte pour le bloc.
+    Samedi 12, matin rouge, repos complet prescrit : 2h02, 1014 m D+, 95
+    TSS, NP 213 W, 28 min en Z3 de puissance et 7 min de sweet spot, FC max
+    187. Sous l'intitulé « tourner les jambes », c'est exactement la zone
+    grise que la polarisation interdit : trop dur pour récupérer, trop
+    facile pour construire.
+    Dimanche 13, sortie longue : 4h34, 2407 m D+, 205 TSS, NP 209 W, FC
+    moyenne 143, 17 min de FC en Z4 et au-dessus, découplage 7,7 % sur
+    parcours de cols et passage de 15 à 0 °C. Les conditions posées samedi
+    (FC repos <= 55, VFC >= 50, score >= 70, aucun symptôme, 2h30 à 3h max)
+    n'étaient pas remplies : FC repos 59, VFC 44.
+    Le moteur a tenu partout. C'est un vrai signe de capacité, et la
+    lecture de Cyril dès lundi (« un petit rhume ») s'est révélée juste :
+    pas de fièvre, rien sous le cou à ce jour.
+
+    LE PARI. Cyril l'assume par écrit : forcer malgré les vetos parce que
+    deux semaines de transition suivent. L'argument tient pour la VO2max de
+    vendredi, qui était le dernier gros stimulus du bloc. Il ne tient pas
+    pour samedi et dimanche : 6h36 et 300 TSS de Z2-Z3 n'apportent presque
+    rien à un CTL de 74 qui va de toute façon baisser pendant les fêtes,
+    alors qu'ils sont pris sur une FC repos à 60. Le gain est faible, le
+    risque est entier, et il n'est pas encore soldé : une infection qui se
+    déclare dans les 3-5 jours après une charge sur un organisme non
+    remis est le scénario classique. Le résultat du pari se lit sur les
+    matins de la W51, pas sur les watts de dimanche.
+
+    TROISIÈME SEMAINE DE SUITE AU-DELÀ DES PLAFONDS. W49 : 5 blocs pour 4,
+    24 répétitions pour 0 un matin orange. W50 : 5 pour 3 un matin orange,
+    une sortie un jour rouge, 4h34 pour 3h max. Le système matin
+    vert/orange/rouge ne protège rien s'il n'est appliqué que quand il va
+    dans le sens de l'envie. C'est le sujet numéro un du bilan du bloc 3 et
+    de la construction du bloc 4 : soit les plafonds sont trop bas et il
+    faut les recalibrer ensemble, soit ils sont justes et il faut les tenir.
+
+    CONTRAINTES. Repos : lundi et mardi sans vélo (imposés par le rhume),
+    2 jours, conforme. Séances dures : 1 (vendredi), dimanche proche d'une
+    deuxième. Jours durs consécutifs : aucun au sens strict. Vélotaf :
+    mardi annulé (télétravail), mercredi fait. Le jeudi de repos du bloc a
+    été roulé. Renfo : 18 min pour 60. Compliance du choc : la VO2max de
+    lundi supprimée (pas reportée, comme décidé), la VO2max de vendredi
+    faite, les 4x4' sur fatigue non faits ; le bloc compte 5 séances VO2max
+    sur 8 prévues, dont 3 au-delà de leur plafond. Le stimulus PMA du bloc
+    est en banque.
+
+    RESSENTI. « Pire semaine depuis le début de la prépa », jambes « les
+    moins bonnes », sommeil « le moins bon », mais pas de sensation
+    d'épuisement et une motivation intacte. Le ressenti et les chiffres
+    disent la même chose cette fois ; c'est la décision qui s'en est
+    écartée. « Je ne me sens pas fatigué » est précisément la phrase de
+    l'illusion du tout va bien : avec une FC repos à 60, l'absence de
+    fatigue ressentie n'est pas une information rassurante.
+
+    DONNÉES DATÉES. FTP 310 W déclaré le 12/09, plus de trois mois. Le
+    test 3' + 12' des 02-03/01 tranchera ; il n'aura de sens que si la FC
+    repos et la VFC sont revenues à leur niveau de novembre d'ici là.
+  decision: >
+    W51 = S4 du bloc 3, assimilation, et elle commence sous veto (FC repos
+    >= 58 trois matins de suite). Ce n'est plus une semaine allégée, c'est
+    une semaine de récupération stricte. La transition de deux semaines
+    que Cyril a mise dans son pari commence maintenant, pas après une
+    dernière sortie.
+    1. Lundi 14 (auto-école) : repos complet, ni vélo ni renfo.
+       Température, hydratation, coucher tôt.
+    2. Mardi 15 et mercredi 16, vélotaf seulement si au réveil : aucun
+       symptôme, FC repos <= 57 et VFC >= 45. Alors Z1 stricte, FC <= 145
+       (plus bas que la Z2), aucune bosse appuyée, bien couvert. Sinon
+       autre moyen de transport, sans remplacement. Pas de renfo force bas
+       du corps mercredi soir : la séance du jour 24 est supprimée.
+    3. Jeudi 17 au dimanche 20, Paris (course à pied uniquement, pas de
+       home trainer) : le home trainer Z2 de vendredi et le rappel VO2max
+       de samedi sont supprimés. Footing optionnel de 30-40 min en Z1,
+       uniquement après deux matins de suite à FC repos <= 56 et VFC >= 50,
+       sans aucun symptôme. Sinon marche. Aucune intensité, aucun fractionné.
+       Renfo posture ou gainage 30 min autorisé, sans jambes.
+    4. Veto absolu : fièvre, toux, mal de gorge, courbatures, frissons ou
+       FC repos >= 60 -> aucune activité jusqu'à 48h sans symptôme.
+    5. Critère de sortie de l'assimilation, à vérifier dimanche 20 pour
+       construire la semaine des fêtes : FC repos <= 55 et VFC >= 52 sur
+       trois matins, score de sommeil >= 75. Tant que ce n'est pas atteint,
+       la semaine du 21 reste en Z1-Z2 libre et courte, et le test du
+       02-03/01 se décale.
+    6. Bilan du bloc 3 (rituel 5) en fin de W51 ou début de W52, avec un
+       point à trancher ensemble avant le bloc 4 : le respect des plafonds
+       et des verdicts du matin.
+    Rien modifié sur Intervals : les séances de la S4 y restent planifiées
+    et ne sont simplement pas faites ; je peux les retirer si Cyril le
+    demande.
