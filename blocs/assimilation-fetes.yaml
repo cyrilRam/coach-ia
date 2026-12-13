@@ -113,23 +113,25 @@ seances:
 
   - jour: 9
     sport: WeightTraining
-    nom: Renfo - Posture & Haut du corps
+    nom: Renfo - Force bas du corps (entretien allege)
     duree_min: 30
     description: |
-      SEANCE POSTURE (mardi, repos de course) - 30 min : pas de jambes
+      SEANCE FORCE ENTRETIEN ALLEGEE (mardi, repos de course, 24h apres le footing de lundi, 48h avant celui de jeudi) - 30 min
+      Premiere force bas du corps depuis le 23/11 : on reprend le geste pour eviter les courbatures a l'entree du bloc 4, et on protege les tendons sollicites par la course. Sans charge, RPE 6 (4 reps en reserve), 2 series.
+      Seulement si le critere de sortie est atteint (FC repos <= 55 et VFC >= 52 sur trois matins, sommeil >= 75) et sans courbatures du footing de lundi. Sinon : renfo posture et haut du corps 30 min, pas de jambes.
 
-      1. Echauffement express (5 min) :
-      - Rotations thoraciques : 2x 8 reps/cote
-      - Bird-Dog : 2x 8 reps
+      1. Echauffement & Activation (5 min) :
+      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
+      - Pont fessier bilateral : 1x 12 reps
+      - Squat poids du corps : 1x 10 reps
 
-      2. Circuit Postural (20 min) - 3 tours (recup 1') :
-      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
-      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
-      - Pompes tempo (descente 3s) : 3x 12 reps
-      - Planche commando : 3x 16 reps
-      - Gainage lateral avec abduction jambe : 3x 40s/cote
+      2. Force (18 min) - recup 1'30 entre series :
+      - Squat 1 jambe assis-debout sur chaise (descente 3s) : 2x 6 reps/jambe
+      - Fentes bulgares (sans pause en bas) : 2x 6 reps/jambe
+      - Pont ischios 1 jambe, talon sur chaise : 2x 8 reps/jambe
+      - Mollets excentriques sur marche, montee 2 pieds, descente 1 pied en 4s : 2x 10 reps/cote
 
-      3. Decompression (5 min) : dos, pectoraux, psoas.
+      3. Decompression (7 min) : psoas, ischios, fessiers, mollets, 1 min par position.
 
   - jour: 10
     sport: WeightTraining
