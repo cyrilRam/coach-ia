@@ -9,8 +9,8 @@ Bloc clos à 3 semaines, à la demande de Cyril (13/12). La S4 d'assimilation pr
   * `review.py` affiche 19/22 : comme pour les blocs 1 et 2, il valide une séance dès qu'une activité existe ce jour-là (la sortie du 10/12 valide le renfo posture, celle du 13/12 la Z2 + sprints et le renfo gainage). Compliance recomptée séance par séance.
   * S1 7/7 : renfo posture déplacé du vendredi au samedi soir (17 min).
   * S2 6/7 : renfo force du mercredi 02/12 non fait (choix juste, VO2max le vendredi).
-  * S3 4/8 : VO2max du lundi 07/12 supprimée (veto rhume), vélotaf du 08/12 annulé (prévention), sortie longue décalée au dimanche 13/12 sans les 4x4' sur fatigue, Z2 + sprints et renfo gainage du dimanche non faits.
-* **Séances VO2max :** 5 réalisées sur 7 prescrites, dont trois au-delà de leur plafond.
+  * S3 4/8 : VO2max du lundi 07/12 supprimée (veto rhume), vélotaf du 08/12 annulé (prévention), sortie longue décalée au dimanche 13/12 avec les 4x4' sur fatigue (4h34 pour 5h), Z2 + sprints et renfo gainage du dimanche non faits.
+* **Séances VO2max :** 6 réalisées sur 7 prescrites (seule la VO2max du 07/12 a sauté). Quatre ont dépassé leur plafond ou le verdict du matin.
 * **Hors plan :** sortie de 81 min le jeudi 10/12, jour de repos du bloc et avec un nez qui coule ; 2h02 le samedi 12/12, matin rouge et repos complet prescrit.
 * **Volume vélo :** 38h04 pour 38h50 prescrites (-2 %). Renfo : 1h35 pour 3h20.
 
@@ -34,8 +34,9 @@ Bloc clos à 3 semaines, à la demande de Cyril (13/12). La S4 d'assimilation pr
 | 04/12 | 4x5' variées | 5 blocs à 334-343 W | 108-111 % | 196 | 5 pour 4, matin à VFC 46 |
 | 05/12 | 2x6x1' sur fatigue | 24 x 1' à ~361 W, la dernière série après 3h | 116 % | 188 | 24 pour 12 prescrites, 0 autorisée (matin orange) |
 | 11/12 | 5x5' variées | 5 blocs, découplage -3,7 % | — | 198 | 5 pour 3 (matin orange) |
+| 13/12 | 4x4' sur fatigue | 4 x 4' à 334, 331, 329, 328 W après 1h40, FC moyenne 178-182 | 106-108 % | 190 | 4 prescrites, 0 autorisée (FC repos 59, VFC 44) |
 
-* **La répétabilité au VO2max a franchi un cap.** Fin du bloc 2 : 15 x 1' autour de 115 %. Bloc 3 : 4 x 4' à 110 % tenus jusqu'au bout, cinq blocs de 5' variés au-dessus de la cible, et surtout 24 x 1' à 116 % après 3h de selle sans perte de puissance.
+* **La répétabilité au VO2max a franchi un cap.** Fin du bloc 2 : 15 x 1' autour de 115 %. Bloc 3 : 4 x 4' à 110 % tenus jusqu'au bout, cinq blocs de 5' variés au-dessus de la cible, et surtout 24 x 1' à 116 % après 3h de selle sans perte de puissance. Le 13/12, 4 x 4' sur fatigue dans la cible (106-108 % pour 105-110 %), avec 2 % d'écart seulement entre la première et la dernière, au bout d'une semaine malade et stressée.
 * **Meilleures puissances du bloc :** 4' 352 W (28/11), 5' 338 W (04/12), 3' 353 W, 10' 302 W. Bloc 2 : 284 W sur 4' et 289 W sur 5'. Septembre : 348 et 344 W. Record sur 12 mois : 351 W sur 5' (18/03). Ces chiffres sortent d'intervalles prescrits à 108-113 %, pas d'efforts maximaux : ils ne mesurent pas la PMA. Le ratio 5'/20' (1,11 au départ, l'indicateur du bloc) ne pourra être recalculé qu'au test des 02-03/01.
 * **La séance du 11/12, faite sous veto, est la plus propre en cardiaque** (découplage -3,7 %, FC max 198). Le moteur tenait. Ce sont la récupération et l'immunité qui ne suivaient pas, et le découplage d'une séance ne les mesure pas.
 
@@ -45,10 +46,10 @@ Bloc clos à 3 semaines, à la demande de Cyril (13/12). La S4 d'assimilation pr
 |---|---|---|---|---|---|---|---|
 | 29/11 | 5h03 | 2424 m | 199 W | 218 W | 148 | 1.47 | 9.8 % |
 | 05/12 | 4h31 | 2503 m | 187 W | 228 W | 147 | 1.55 (séries incluses) | 9.2 % |
-| 13/12 | 4h34 | 2407 m | 177 W | 209 W | 143 | 1.46 | 7.7 % |
+| 13/12 | 4h34 | 2407 m | 177 W | 209 W | 143 | 1.46 (4x4' inclus) | 7.7 % |
 
 * **Le marqueur aérobie du bloc :** le 29/11, 199 W de moyenne sur 5h pour 148 bpm (EF 1,47). Sur les trois sorties de 5h du bloc 2, l'EF était de 1,37 à 1,45, pour 151 à 155 bpm. Sur les fenêtres stables, la FC a baissé de 7 à 8 bpm à puissance égale depuis le bloc 2 (217-228 W pour 159-160 bpm en octobre-novembre, 214-218 W pour 151-152 bpm depuis le 15/11).
-* **L'efficacité a tenu malgré le rhume et le stress :** EF de 1,46 le 13/12 contre 1,47 le 29/11, découplage plus bas (7,7 %, passage de 15 à 0 °C). L'acquis aérobie n'a pas été entamé.
+* **L'efficacité a tenu malgré le rhume et le stress :** EF de 1,46 le 13/12 contre 1,47 le 29/11, découplage plus bas (7,7 %, passage de 15 à 0 °C). La comparaison est un peu flatteuse pour le 13/12, car les 4x4' y montent la puissance normalisée ; même corrigée, il n'y a pas de dérive. L'acquis aérobie n'a pas été entamé.
 * **Sprints :** prescrits explicitement, comme demandé au bilan du bloc 2. Le 29/11 : 5 x 10 s à ~778 W (cible 620-868 W) et un 6e à 470 W. La série du 13/12 (jour 21) n'a pas été faite. Le volet neuromusculaire existe enfin, sur une seule séance.
 
 **Jours faciles, polarisation**
@@ -72,7 +73,7 @@ Bloc clos à 3 semaines, à la demande de Cyril (13/12). La S4 d'assimilation pr
 * **S3, la pire semaine de la saison.** « Pire semaine depuis le début de la prépa », jambes « les moins bonnes », sommeil « le moins bon », mais « pas fatigué » et motivé. FC repos 57, 55, 58, 56, 58, 60, 59 : trois matins de suite ≥ 58 (11, 12, 13), veto du bloc franchi. Rhume, stress et reprise de charge se sont empilés, et la FC repos est montée de 55 à 60 à mesure que la charge revenait.
 * **L'illusion du tout va bien, observée en direct.** Le 01/12 : « tellement en forme ». Le 03/12 : « une folie mes stats de santé alors que je force ». Le 04/12, la VFC décroche ; le 06/12, la gorge. En S3, « je ne me sens pas fatigué » avec une FC repos à 60. Les jambes n'étaient pas le bon capteur. La FC repos et la VFC l'étaient, et elles ont prévenu deux jours avant le symptôme.
 * **Le profil de récupération de Cyril se confirme et se précise.** Après deux jours sans vélo (07-08/12), la FC repos remonte et la VFC baisse, comme au bloc 2. C'est ce qui rendait la lecture de la S3 ambiguë. Ce qui a tranché : les chiffres n'ont pas remonté avec la reprise de la charge (09-13/12), alors que chez lui ils remontent en 24-48h quand tout va bien.
-* **Le pari, assumé par écrit.** Cyril a forcé malgré les vetos parce que deux semaines de transition suivent, « et aussi pour voir comment mon corps réagit ». L'argument tient pour la VO2max du 11/12, dernier gros stimulus du bloc. Il tient moins pour le samedi et le dimanche : 6h36 et 300 TSS de Z2-Z3 apportent peu à un CTL de 74 qui baissera pendant les fêtes, et ils ont été pris sur une FC repos à 60. Le résultat se lit sur les matins du 14 au 20/12, dans le suivi de la W51.
+* **Le pari, assumé par écrit.** Cyril a forcé malgré les vetos parce que deux semaines de transition suivent, « et aussi pour voir comment mon corps réagit ». Sur le stimulus, le pari a payé : la VO2max du 11/12 et les 4x4' du 13/12 sont les deux séances clés de la semaine choc, faites dans la cible. Le bloc finit à 6 séances VO2max sur 7. Ce qui ne tient pas, c'est le samedi 12 : 2h02 de zone grise un jour de repos prescrit, sans rien apporter. Et les deux séances clés ont été prises sur une FC repos à 58-60 et une VFC à 44-45. Le résultat se lit sur les matins du 14 au 20/12, dans le suivi de la W51.
 
 ### 4. Bilan des Acquis & Décisions pour le Bloc Suivant
 
@@ -81,10 +82,10 @@ Bloc clos à 3 semaines, à la demande de Cyril (13/12). La S4 d'assimilation pr
 * Moteur aérobie : FC -7 à -8 bpm à puissance égale depuis le bloc 2, 199 W sur 5h à 148 bpm, efficacité intacte malgré le rhume et le stress.
 * Tolérance à la charge, quand la santé et la vie hors vélo suivent : 14h / 655 TSS en S1 avec les meilleurs chiffres de santé de la saison. CTL 74,8, Ramp Rate jamais au-dessus de 4,2.
 * Polarisation des jours faciles possible : la S2 l'a prouvé.
-* Le stimulus PMA du bloc est en banque : 5 séances VO2max, dont trois plus longues que prescrit.
+* Le stimulus PMA du bloc est en banque : 6 séances VO2max sur 7, dont trois plus longues que prescrit.
 
 **À consolider**
-* **Le respect des plafonds et des verdicts du matin, le sujet n° 1.** En S1, tous les matins étaient verts et le nombre de répétitions a été respecté. Les dépassements commencent au premier signal (04/12) et se répètent à chaque matin orange ou rouge : 5 blocs pour 4, 24 répétitions pour 0, 5 blocs pour 3, une sortie un jour rouge, 4h34 pour 3h maximum. Les plafonds ont tenu quand ils n'étaient pas nécessaires et ont sauté quand ils l'étaient.
+* **Le respect des plafonds et des verdicts du matin, le sujet n° 1.** En S1, tous les matins étaient verts et le nombre de répétitions a été respecté. Les dépassements commencent au premier signal (04/12) et se répètent à chaque matin orange ou rouge : 5 blocs pour 4, 24 répétitions pour 0, 5 blocs pour 3, une sortie un jour rouge, 4h34 et 4x4' le 13/12 alors que 3h sans série étaient le maximum. Les plafonds ont tenu quand ils n'étaient pas nécessaires et ont sauté quand ils l'étaient.
 * **Le stress hors vélo dans le plan.** L'auto-école et les pics de travail sont connus à l'avance : ils doivent peser sur le placement des semaines dures, pas seulement sur la lecture du matin.
 * Les prolongations des séances dures : +30 min sur les deux VO2max de la S1.
 * Le renfo : 1h35 pour 3h20, une force bas du corps sur deux.
