@@ -1,9 +1,11 @@
 id: bloc-03
 nom: PMA Concentree
-duree_semaines: 4
-objectif: Elever le plafond aerobie (PMA, ratio 5min/20min = 1.11) par 7 seances VO2max dont une semaine choc en S3, une sortie longue chaque semaine, puis une semaine d'assimilation avant les fetes
+duree_semaines: 3
+objectif: Elever le plafond aerobie (PMA, ratio 5min/20min = 1.11) par 7 seances VO2max dont une semaine choc en S3 et une sortie longue chaque semaine
 focus: [vo2max_micro_intervalles, vo2max_4min_5min, vo2max_sur_fatigue, sortie_longue_z2, maintien_sprints, renfo_entretien]
 valide_le: '2026-11-22'
+cloture: '2026-12-13'
+cloture_note: bloc clos a 3 semaines a la demande de Cyril ; la S4 d'assimilation prevue sort du bloc et rejoint les deux semaines de repos et d'assimilation du 14 au 27/12 (saison-2026-2027.yaml, assimilation-fetes)
 
 semaines:
   - numero: 1
@@ -28,18 +30,9 @@ semaines:
     vo2max_sur_fatigue: samedi
     seances_dures: 3
     repos: [jeudi]
-    exception_repos: un seul jour de repos, decide par Cyril le 22/11 (semaine choc suivie de la S4 d'assimilation et des fetes)
+    exception_repos: un seul jour de repos, decide par Cyril le 22/11 (semaine choc suivie de deux semaines de repos et d'assimilation, 14-27/12)
     velo_min: 850
     renfo_min: 60
-  - numero: 4
-    organisation: auto_ecole_lundi_et_jeudi_puis_paris
-    type: assimilation
-    vo2max: [samedi]
-    home_trainer: [vendredi, samedi]
-    seances_dures: 1
-    repos: [lundi, jeudi, dimanche]
-    velo_min: 395
-    renfo_min: 70
 
 garde_fous:
   veto_sante: symptome (nez, gorge, courbatures, frissons), ou FC repos >= 58 deux matins de suite, ou VFC < 42 deux matins de suite, ou score de sommeil < 70 deux nuits de suite, ou decouplage > 10 % sur une sortie reguliere sans chaleur ni parcours en cause
@@ -48,7 +41,7 @@ garde_fous:
   ordre_de_coupe: series de la sortie longue d'abord, puis une repetition par seance VO2max, puis la seance VO2max entiere
   repetitions: le nombre prescrit est un plafond ; arret de la seance si deux repetitions de suite tombent a plus de 5 % sous la cible basse
   z2: FC <= 164 qui commande, 60-75 % FTP, aucune bosse appuyee, ni en velotaf ni en sortie longue
-  charge: TSB < -25 au matin d'une seance VO2max ou ramp rate > 7 -> la seance saute ; le creux du soir des sorties longues (-25 a -27 attendu en S2, S3, S4) n'est pas un signal s'il remonte vers -15 apres le repos du lendemain
+  charge: TSB < -25 au matin d'une seance VO2max ou ramp rate > 7 -> la seance saute ; le creux du soir des sorties longues (-25 a -27 attendu en S2 et S3) n'est pas un signal s'il remonte vers -15 apres le repos du lendemain
 
 seances:
   - jour: 1
@@ -335,7 +328,7 @@ seances:
     sport: Ride
     nom: Z2 souple 2h + 6 sprints (lendemain du choc)
     duree_min: 120
-    description: "Exception decidee par Cyril le 22/11 : un seul jour de repos dans la semaine choc, compense par l'assimilation de la S4 et des fetes. Seulement si le matin est vert (aucun veto sante). Z2 souple, plat, FC <= 150, plus bas que d'habitude. Dans la premiere heure, 6 sprints de 10s a fond, 5 min Z1-Z2 entre chaque. Demi-tour si les jambes sont lourdes au bout de 15 min. Jamais au-dela de 2h."
+    description: "Exception decidee par Cyril le 22/11 : un seul jour de repos dans la semaine choc, compense par les deux semaines d'assimilation qui suivent le bloc. Seulement si le matin est vert (aucun veto sante). Z2 souple, plat, FC <= 150, plus bas que d'habitude. Dans la premiere heure, 6 sprints de 10s a fond, 5 min Z1-Z2 entre chaque. Demi-tour si les jambes sont lourdes au bout de 15 min. Jamais au-dela de 2h."
     intervalles:
       - { type: echauffement, duree_min: 20, cible: 55-65% }
       - { type: effort, repetitions: 6, duree_s: 10, cible: 200-280%, recup_min: 5, recup_cible: 55-65% }
@@ -359,89 +352,3 @@ seances:
       - World's Greatest Stretch : 2x 6 reps/cote
       - Rotations thoraciques : 2x 8 reps/cote
       - Psoas, ischios, fessiers, mollets : 1 min par position
-
-  - jour: 22
-    sport: WeightTraining
-    nom: Renfo B3 - Posture & Haut du corps
-    duree_min: 30
-    description: |
-      SEANCE POSTURE (lundi, auto-ecole, debut de l'assimilation, pas de velo) - 30 min : pas de jambes
-
-      1. Echauffement express (5 min) :
-      - Rotations thoraciques : 2x 8 reps/cote
-      - Bird-Dog : 2x 8 reps
-
-      2. Circuit Postural (20 min) - 3 tours (recup 1') :
-      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
-      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
-      - Pompes tempo (descente 3s) : 3x 12 reps
-      - Planche commando : 3x 16 reps
-      - Gainage lateral avec abduction jambe : 3x 40s/cote
-
-      3. Decompression (5 min) : dos, pectoraux, psoas.
-
-  - jour: 23
-    sport: Ride
-    nom: Velotaf A/R Z2
-    duree_min: 130
-    description: "Assimilation : Z2 souple, FC <= 164 qui commande, encore plus facile que d'habitude. Raidars montes assis. Supprime si pluie, sans remplacement."
-    intervalles:
-      - { type: continu, duree_min: 130, cible: 60-70% }
-
-  - jour: 24
-    sport: Ride
-    nom: Velotaf A/R Z2
-    duree_min: 130
-    description: "Assimilation : Z2 souple, FC <= 164 qui commande. Raidars montes assis. Supprime si pluie, sans remplacement."
-    intervalles:
-      - { type: continu, duree_min: 130, cible: 60-70% }
-
-  - jour: 24
-    sport: WeightTraining
-    nom: Renfo B3 - Force bas du corps (entretien)
-    duree_min: 40
-    description: |
-      SEANCE FORCE ENTRETIEN (mercredi soir, 72 h avant la VO2max de samedi) - 40 min
-      RPE 7 (3 reps en reserve), 2 series. Supprimee si les jambes sont lourdes apres le velotaf.
-
-      1. Echauffement & Activation (6 min) :
-      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
-      - Pont fessier bilateral : 1x 12 reps
-      - Squat poids du corps : 1x 10 reps
-
-      2. Force (22 min) - recup 2' entre series :
-      - Squat 1 jambe assis-debout sur chaise (descente 4s) : 2x 6 reps/jambe
-      - Fentes bulgares (pause 2s en bas) : 2x 8 reps/jambe
-      - Pont ischios 1 jambe, talon sur chaise (maintien 2s en haut) : 2x 8 reps/jambe
-      - Mollets 1 jambe excentriques sur marche (descente 4s) : 2x 12 reps/cote
-
-      3. Gainage (8 min) - 2 tours :
-      - Planche ventrale : 60s
-      - Deadbug lent (3s par extension) : 10 reps/cote
-      - Planche laterale : 45s/cote
-
-      4. Decompression (4 min) : psoas, ischios, fessiers.
-
-  - jour: 26
-    sport: VirtualRide
-    nom: Home trainer Z2 souple (Paris)
-    duree_min: 60
-    description: "Home trainer a Paris. Z2 souple, FC <= 150, aucun effort. Ventilateur et hydratation : sur home trainer la FC monte plus vite qu'a l'exterieur, c'est la FC qui commande."
-    intervalles:
-      - { type: echauffement, duree_min: 10, cible: 55-65% }
-      - { type: continu, duree_min: 45, cible: 60-70% }
-      - { type: retour_calme, duree_min: 5, cible: 50-60% }
-
-  - jour: 27
-    sport: VirtualRide
-    nom: Home trainer VO2max rappel 3x(10x40/20)
-    duree_min: 75
-    description: "Home trainer a Paris, derniere seance avant les fetes. Seulement si le matin est vert (pas de veto sante) et les jambes fraiches, sinon 1h Z2 souple. 3 series de 10 x (40s a 115-120 % / 20s a 50-60 %), 5 min Z1 entre les series. Rappel de la PMA apres l'assimilation, pas une seance de plus du choc : on s'arrete a la cible, pas au-dela. Ventilateur."
-    intervalles:
-      - { type: echauffement, duree_min: 15, cible: 55-70% }
-      - { type: effort, repetitions: 10, duree_s: 40, cible: 115-120%, cadence: 90-100, recup_s: 20, recup_cible: 50-60% }
-      - { type: continu, duree_min: 5, cible: 50-55% }
-      - { type: effort, repetitions: 10, duree_s: 40, cible: 115-120%, cadence: 90-100, recup_s: 20, recup_cible: 50-60% }
-      - { type: continu, duree_min: 5, cible: 50-55% }
-      - { type: effort, repetitions: 10, duree_s: 40, cible: 115-120%, cadence: 90-100, recup_s: 20, recup_cible: 50-60% }
-      - { type: retour_calme, duree_min: 20, cible: 50-60% }

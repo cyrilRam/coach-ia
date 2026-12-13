@@ -405,12 +405,17 @@ analyse_coach:
     post-séance, c'est un organisme qui n'a pas fini de gérer le rhume et
     qui encaisse en plus le stress hors vélo.
 
-    STRESS HORS VÉLO, UNE CHARGE À PART ENTIÈRE. Cyril cite la conduite
-    (leçons du 10 et du 12, une leçon décisive pour son nombre d'heures) et
-    un gros volume de travail. C'est réel et ça explique bien la nuit du
-    11-12 et une part de la VFC. Mais ça ne s'ajoute pas comme une excuse
-    aux chiffres, ça s'ajoute à la charge : le système nerveux ne fait pas
-    la différence entre une leçon de conduite stressante et une série.
+    STRESS HORS VÉLO, UNE CHARGE À PART ENTIÈRE. Semaine très stressante
+    hors vélo : gros volume de travail et leçons de conduite (10 et 12/12,
+    la seconde décisive pour son nombre d'heures), qui fatiguent et
+    stressent beaucoup Cyril. C'est réel et ça se lit dans les chiffres :
+    la nuit du 11-12 (score 59), une bonne part de la VFC sous 50. Ça
+    s'ajoute à la charge : le système nerveux ne fait pas la différence
+    entre une leçon de conduite stressante et une série. Les deux cassures
+    de santé du bloc suivent une journée d'auto-école (04/12 et 12/12), et
+    la semaine choc avait été placée sur une semaine à deux leçons sans
+    compter ce coût : une erreur de planification, reprise au bilan du
+    bloc 3.
 
     SÉANCES, CE QUI A ÉTÉ FAIT.
     Mercredi 09, vélotafs : aller 71 min FC moyenne 154 (Z1 demandée, FC <=
@@ -477,8 +482,10 @@ analyse_coach:
     test 3' + 12' des 02-03/01 tranchera ; il n'aura de sens que si la FC
     repos et la VFC sont revenues à leur niveau de novembre d'ici là.
   decision: >
-    W51 = S4 du bloc 3, assimilation, et elle commence sous veto (FC repos
-    >= 58 trois matins de suite). Ce n'est plus une semaine allégée, c'est
+    W51 = première semaine de la période assimilation-fetes (14-27/12,
+    hors bloc). Le bloc 3 est clos au 13/12 à la demande de Cyril : les 15
+    jours qui suivent sont du repos et de l'assimilation. Elle commence
+    sous veto (FC repos >= 58 trois matins de suite). Ce n'est plus une semaine allégée, c'est
     une semaine de récupération stricte. La transition de deux semaines
     que Cyril a mise dans son pari commence maintenant, pas après une
     dernière sortie.
@@ -488,10 +495,9 @@ analyse_coach:
        symptôme, FC repos <= 57 et VFC >= 45. Alors Z1 stricte, FC <= 145
        (plus bas que la Z2), aucune bosse appuyée, bien couvert. Sinon
        autre moyen de transport, sans remplacement. Pas de renfo force bas
-       du corps mercredi soir : la séance du jour 24 est supprimée.
+       du corps mercredi soir.
     3. Jeudi 17 au dimanche 20, Paris (course à pied uniquement, pas de
-       home trainer) : le home trainer Z2 de vendredi et le rappel VO2max
-       de samedi sont supprimés. Footing optionnel de 30-40 min en Z1,
+       home trainer) : aucune séance de vélo. Footing optionnel de 30-40 min en Z1,
        uniquement après deux matins de suite à FC repos <= 56 et VFC >= 50,
        sans aucun symptôme. Sinon marche. Aucune intensité, aucun fractionné.
        Renfo posture ou gainage 30 min autorisé, sans jambes.
@@ -502,12 +508,12 @@ analyse_coach:
        trois matins, score de sommeil >= 75. Tant que ce n'est pas atteint,
        la semaine du 21 reste en Z1-Z2 libre et courte, et le test du
        02-03/01 se décale.
-    6. Bilan du bloc 3 (rituel 5) en fin de W51 ou début de W52, avec un
-       point à trancher ensemble avant le bloc 4 : le respect des plafonds
-       et des verdicts du matin.
-    Rien modifié sur Intervals : les séances de la S4 y restent planifiées
-    et ne sont simplement pas faites ; je peux les retirer si Cyril le
-    demande.
+    6. Bilan du bloc 3 (rituel 5) fait le 13/12 (blocs/analyse/bloc-03.md),
+       avec un point à trancher ensemble avant le bloc 4 : le respect des
+       plafonds et des verdicts du matin.
+    Rien modifié sur Intervals : les séances de l'ancienne S4 (14-19/12) y
+    restent planifiées et ne sont pas à faire ; je peux les retirer si
+    Cyril le demande.
     Précision de Cyril (13/12) : « j'ai pris le risque et aussi pour voir
     comment mon corps réagit. Si semaine gros virus on sera pour le
     futur ». Le pari devient une expérience, à lire sur les matins du
