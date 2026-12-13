@@ -1,0 +1,174 @@
+id: assimilation-fetes
+nom: Assimilation Paris & Fetes
+duree_semaines: 2
+objectif: Repos et assimilation du bloc PMA, hors bloc, en soldant le rhume et le stress de la W50 avant le test des 02-03/01. Aucune intensite.
+focus: [repos, assimilation, z1_z2_libre, course_a_pied]
+valide_le: '2026-12-13'
+
+semaines:
+  - numero: 1
+    organisation: velotaf_puis_paris_des_jeudi
+    type: recuperation_stricte
+    repos: [lundi, jeudi, dimanche]
+    velo_min: 380
+    course_min: 60
+    renfo_min: 60
+  - numero: 2
+    organisation: paris_sans_velo
+    type: assimilation
+    repos: [mardi, mercredi, dimanche]
+    velo_min: 0
+    course_min: 245
+    renfo_min: 60
+    note: 4h de course validees par Cyril le 13/12 au lieu des 6h souhaitees ; le volume en plus se fait en marche
+
+garde_fous:
+  veto_absolu: fievre, toux, mal de gorge, courbatures, frissons ou FC repos >= 60 -> aucune activite jusqu'a 48h sans symptome
+  critere_sortie: FC repos <= 55 et VFC >= 52 sur trois matins, score de sommeil >= 75 ; non atteint le 20/12 -> footings de 30-45 min en Z1 sur toute la semaine 2, et le test des 02-03/01 se decale avec le debut du bloc 4
+  course_a_pied: douleur de tendon (Achille, rotule, tibia) = arret et marche ; courbatures au-dela de 48h = seance suivante divisee par deux
+  velo: FC qui commande, aucune bosse appuyee, aucun effort
+
+seances:
+  - jour: 2
+    sport: Ride
+    nom: Velotaf A/R Z1
+    duree_min: 130
+    description: "Recuperation stricte. Seulement si au reveil : aucun symptome, FC repos <= 57 et VFC >= 45. Sinon autre moyen de transport, sans remplacement. Z1 stricte, FC <= 145 qui commande, aucune bosse appuyee, bien couvert."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 55-65% }
+
+  - jour: 3
+    sport: Ride
+    nom: Velotaf A/R Z1
+    duree_min: 130
+    description: "Recuperation stricte. Seulement si au reveil : aucun symptome, FC repos <= 57 et VFC >= 45. Sinon autre moyen de transport, sans remplacement. Z1 stricte, FC <= 145 qui commande, aucune bosse appuyee, bien couvert. Pas de renfo jambes ce soir."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 55-65% }
+
+  - jour: 4
+    sport: WeightTraining
+    nom: Renfo - Posture & Haut du corps
+    duree_min: 30
+    description: |
+      SEANCE POSTURE (jeudi, auto-ecole et depart a Paris, pas de velo) - 30 min : pas de jambes
+      Sautee au moindre symptome.
+
+      1. Echauffement express (5 min) :
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Bird-Dog : 2x 8 reps
+
+      2. Circuit Postural (20 min) - 3 tours (recup 1') :
+      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
+      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
+      - Pompes tempo (descente 3s) : 3x 12 reps
+      - Planche commando : 3x 16 reps
+      - Gainage lateral avec abduction jambe : 3x 40s/cote
+
+      3. Decompression (5 min) : dos, pectoraux, psoas.
+
+  - jour: 5
+    sport: VirtualRide
+    nom: Home trainer Z2 basse 2h (Paris)
+    duree_min: 120
+    description: "Seulement si au reveil : aucun symptome, FC repos <= 56 et VFC >= 50. Si une seule des deux valeurs tient : 1h en Z1, FC <= 135. Sinon repos. Z2 basse, FC <= 145 qui commande : sur home trainer la FC monte plus vite qu'a l'exterieur, on baisse les watts, pas l'inverse. Aucun effort. Ventilateur et hydratation."
+    intervalles:
+      - { type: echauffement, duree_min: 10, cible: 55-62% }
+      - { type: continu, duree_min: 105, cible: 60-68% }
+      - { type: retour_calme, duree_min: 5, cible: 50-60% }
+
+  - jour: 6
+    sport: Run
+    nom: Footing 45-60 min
+    duree_min: 60
+    description: "Premiere course depuis le 19/11. Memes conditions qu'hier (aucun symptome, FC repos <= 56, VFC >= 50), sinon marche. Plat, allure conversation, FC <= 150. Arret a 45 min si les mollets ou les tendons tirent."
+    intervalles:
+      - { type: continu, duree_min: 60, cible: Z1 }
+
+  - jour: 7
+    sport: WeightTraining
+    nom: Renfo - Gainage & Mobilite
+    duree_min: 30
+    description: |
+      SEANCE GAINAGE & MOBILITE (dimanche, repos) - 30 min : pas de jambes
+      Controle du critere de sortie ce matin : FC repos <= 55 et VFC >= 52 sur trois matins, score de sommeil >= 75.
+
+      1. Gainage (15 min) - 3 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+      - Bird-Dog avec maintien 3s : 8 reps/cote
+
+      2. Mobilite (15 min) :
+      - World's Greatest Stretch : 2x 6 reps/cote
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Psoas, ischios, fessiers, mollets : 1 min par position
+
+  - jour: 8
+    sport: Run
+    nom: Footing 50 min
+    duree_min: 50
+    description: "Paris, semaine sans velo. Plat, allure conversation, FC <= 155. Si le critere de sortie n'est pas atteint : 30-45 min en Z1. Douleur de tendon (Achille, rotule, tibia) = arret et marche."
+    intervalles:
+      - { type: continu, duree_min: 50, cible: Z1 }
+
+  - jour: 9
+    sport: WeightTraining
+    nom: Renfo - Posture & Haut du corps
+    duree_min: 30
+    description: |
+      SEANCE POSTURE (mardi, repos de course) - 30 min : pas de jambes
+
+      1. Echauffement express (5 min) :
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Bird-Dog : 2x 8 reps
+
+      2. Circuit Postural (20 min) - 3 tours (recup 1') :
+      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
+      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
+      - Pompes tempo (descente 3s) : 3x 12 reps
+      - Planche commando : 3x 16 reps
+      - Gainage lateral avec abduction jambe : 3x 40s/cote
+
+      3. Decompression (5 min) : dos, pectoraux, psoas.
+
+  - jour: 10
+    sport: WeightTraining
+    nom: Renfo - Gainage & Mobilite
+    duree_min: 30
+    description: |
+      SEANCE GAINAGE & MOBILITE (mercredi, repos de course) - 30 min : pas de jambes
+
+      1. Gainage (15 min) - 3 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+      - Bird-Dog avec maintien 3s : 8 reps/cote
+
+      2. Mobilite (15 min) :
+      - World's Greatest Stretch : 2x 6 reps/cote
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Psoas, ischios, fessiers, mollets : 1 min par position
+
+  - jour: 11
+    sport: Run
+    nom: Footing 1h + lignes droites
+    duree_min: 60
+    description: "Plat, allure conversation, FC <= 155. En fin de footing, 6 lignes droites souples de 15 s (recup 1 min en marchant), seulement si le critere de sortie est atteint et aucune douleur ; sinon footing seul. Douleur de tendon = arret et marche."
+    intervalles:
+      - { type: continu, duree_min: 60, cible: Z1 }
+
+  - jour: 12
+    sport: Run
+    nom: Footing tres facile 45 min
+    duree_min: 45
+    description: "Noel. Tres facile, FC <= 145, plat. Repos si courbatures de la veille."
+    intervalles:
+      - { type: continu, duree_min: 45, cible: Z1 }
+
+  - jour: 13
+    sport: Run
+    nom: Sortie longue a pied 1h15-1h30
+    duree_min: 90
+    description: "1h15 a 1h30 maximum, plat ou parc, terrain souple si possible, FC <= 155. Si les jambes sont lourdes : 1h15 et pas plus. Le volume en plus se fait en marche. Demain repos, lundi reprise du velo (bloc 4)."
+    intervalles:
+      - { type: continu, duree_min: 90, cible: Z1 }
