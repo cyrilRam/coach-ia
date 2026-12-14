@@ -10,7 +10,7 @@ contexte:
 
 semaine:
   jours_repos_min: 2
-  repos_actif: "Decide par Cyril le 08/12/2026 : une sortie recup compte comme jour de repos si elle reste en Z1 stricte (1h30 max, plat, FC < 148, 65 % FTP max, aucune bosse appuyee), optionnelle, selon la meteo et l'envie. Au moins un jour de repos par semaine reste sans velo."
+  repos_actif: "Decide par Cyril le 08/12/2026, revise le 14/12/2026. Le dimanche est un jour de repos actif : vrai repos ou sortie souple de 1h30 a 3h en Z1/Z2 (FC < 164, 75 % FTP max, aucune bosse appuyee, aucune serie), optionnelle, selon la meteo et l'envie ; elle compte comme jour de repos. Un autre jour, une sortie recup ne compte comme repos que si elle reste en Z1 stricte (1h30 max, plat, FC < 148, 65 % FTP max). Au moins un jour de repos par semaine reste sans velo."
   jours_repos_preferes: [lundi,vendredi]        # ex: [lundi, vendredi]
   velo_taf:
     jours: [mardi,mercredi]                     # ex: [mardi, mercredi]
@@ -21,7 +21,7 @@ semaine:
     duree_h: [5, 6]
     periode: toutes
     note: il en faut sur tous les blocs. Ne pas hésiter a mettre des series pour avoir de la repitions d'efforts sur de longues durées
-    gestion_we: ne pas hésiter sur les we sans trail a mettre le jour non sortie longue une sortie de 2 à 4h.
+    gestion_we: "Revise par Cyril le 14/12/2026 : sortie longue le samedi, le dimanche est un jour de repos actif (vrai repos ou 1h30 a 3h en Z1/Z2, voir repos_actif)."
   seance_semaine: max 2h de temps d'entrainement sur la pause dej
 
 
