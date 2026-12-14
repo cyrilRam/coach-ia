@@ -1,7 +1,7 @@
 id: assimilation-fetes
 nom: Assimilation Paris & Fetes
 duree_semaines: 2
-objectif: Repos et assimilation du bloc PMA, hors bloc, en soldant le rhume et le stress de la W50 avant le test des 02-03/01. Aucune intensite.
+objectif: Repos et assimilation du bloc PMA, hors bloc, en soldant le rhume et le stress de la W50 avant le test des 09-10/01. Aucune intensite.
 focus: [repos, assimilation, z1_z2_libre, course_a_pied]
 valide_le: '2026-12-13'
 
@@ -24,7 +24,7 @@ semaines:
 
 garde_fous:
   veto_absolu: fievre, toux, mal de gorge, courbatures, frissons ou FC repos >= 60 -> aucune activite jusqu'a 48h sans symptome
-  critere_sortie: FC repos <= 55 et VFC >= 52 sur trois matins, score de sommeil >= 75 ; non atteint le 20/12 -> footings de 30-45 min en Z1 sur toute la semaine 2, et le test des 02-03/01 se decale avec le debut du bloc 4
+  critere_sortie: FC repos <= 55 et VFC >= 52 sur trois matins, score de sommeil >= 75 ; non atteint le 20/12 -> footings de 30-45 min en Z1 sur toute la semaine 2, et le test des 09-10/01 se decale avec le debut du bloc 4
   course_a_pied: douleur de tendon (Achille, rotule, tibia) = arret et marche ; courbatures au-dela de 48h = seance suivante divisee par deux
   velo: FC qui commande, aucune bosse appuyee, aucun effort
 
