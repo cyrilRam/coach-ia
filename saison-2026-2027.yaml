@@ -24,34 +24,34 @@ objectifs:
     profil: montagne              # plat | vallonne | montagne
     notes: si pas assez pret je passerai sur le petit parcours 110km 3000 D+
   secondaires:
+  - nom: "GFNY CANNES"
+    date: "2027-03-07"
+    priorite: B+
+    type: cyclo
+    parcours: "110,8 KM – 2011 D+"
+    profil: vallonne
+    notes: "Dimanche. Date avancee au 07/03 (initialement 11/04) et passee en B+ le 14/12/2026 a la demande de Cyril : premier objectif de la saison, bloc 05 oriente GFNY, affutage 7 jours complet. Depart et arrivee Mandelieu-la-Napoule, ~3h15-3h30. Profil : km 8-15 ~300 m (12-15', premiere selection apres un depart rapide), km 28-37 ~250 m en deux paliers (10-12'), km 40-55 ~500 m avec un court replat au km 46 (25-30' quasi continues, sommet ~760 m, le morceau de la course), km 60-90 vallonne en groupe, finale km 92-95 ~200 m (7-8') et km 98-100 ~120 m (4-5') apres 3h. Efforts types : 8-15' a 95-102 % FTP repetes, un bloc de 25-30' a 92-97 %, finale de 4-8' a 105-115 % sur fatigue."
   - nom: "Paris nice challenge"
     date: "2027-03-13"
     priorite: C
     type: cyclo
     parcours: "150 KM – 3500 D+"
     profil: montagne
-    notes: "Non chronometree : courue dans la charge (jeudi Z2 souple + activation, vendredi repos). Repetition generale de Madone-Peille : cols a l'allure Madone, test nutrition, sans aller au bout de soi."
+    notes: "Non chronometree, 6 jours apres le GFNY : courue en controle (decision du 14/12/2026), plus en repetition generale de Madone. Sortie longue d'endurance de la semaine de recuperation post-GFNY, cols plafonnes a 88 % FTP, test nutrition. Garde-fou : si le GFNY a vide Cyril (sommeil, FC repos, VFC), 4h Z2 solo ou course abandonnee."
   - nom: "Mercan'Tour Madone-Peille"
     date: "2027-04-04"
     priorite: B+
     type: cyclo
     parcours: "110 KM – 2800 D+"
     profil: montagne
-    notes: "Premier vrai objectif de la saison (B renforce : blocs 06 et 07 orientes Madone, affutage 7 jours). Parcours 100% montagne : 3 grands cols (km 30-43 à 1000m, km 50-62 à 1200m, Madone finale km 88-100 avec 800m D+ d'un bloc). Gestion W/kg sur efforts longs (30-45 min) et gros D+ au km (26m/km)."
-  - nom: "GFNY CANNES"
-    date: "2027-04-11"
-    priorite: B
-    type: cyclo
-    parcours: "110 KM – 2000 D+"
-    profil: vallonne
-    notes: "objectif B, une semaine apres Madone-Peille"
+    notes: "Deuxieme objectif de la saison, 4 semaines apres le GFNY (B renforce : bloc 07 oriente Madone, affutage 7 jours). Parcours 100% montagne : 3 grands cols (km 30-43 à 1000m, km 50-62 à 1200m, Madone finale km 88-100 avec 800m D+ d'un bloc). Gestion W/kg sur efforts longs (30-45 min) et gros D+ au km (26m/km)."
   - nom: "LA LAZARIDES CANNES"
     date: "2027-04-17"
     priorite: C
     type: cyclo
     parcours: "112 KM – 1800 D+"
     profil: vallonne
-    notes: "Samedi, 6 jours apres le GFNY et 13 jours apres Madone-Peille : 3e course du triptyque d'avril, courue sans affutage sur la fraicheur post-GFNY"
+    notes: "Samedi, 13 jours apres Madone-Peille, au sortir de l'assimilation post-Madone : courue dans la charge (vendredi repos), comme seance cle de la semaine"
   - nom: "GRANFONDO LA VENCOISE"
     date: "2027-05-08"
     priorite: B
@@ -154,54 +154,58 @@ blocs:
     semaine_type: "Validee par Cyril le 08/12/2026, semaine de base a partir du bloc 4 : lundi seance dure 2h max (pause dej, frais apres le repos du dimanche), mardi et mercredi velotaf Z2, jeudi seance dure 2h max (pause dej), vendredi repos, samedi sortie longue 5-6h avec les series cles (fraiche apres le repos du vendredi), dimanche repos ou sortie recup optionnelle s'il fait beau et que Cyril en a envie (1h-1h30, plat, Z1, FC < 148, 65 % FTP max, aucune bosse appuyee ; elle ne compte comme jour de repos que si contraintes.yaml le prevoit). 3 seances dures espacees de 48 a 72h. Renfo jambes le soir d'un jour dur, jamais la veille d'une seance cle. L'ancienne semaine (jeudi dur, vendredi repos, samedi dur, dimanche long sur fatigue) reste un outil ponctuel : semaines choc et week-ends B du bloc 5."
 
   - id: bloc-05
-    nom: Seuil Z4 & Over-Unders
+    nom: Seuil & Spécifique GFNY
     du: 2027-01-25
     au: 2027-02-21
     duree_semaines: 4
-    objectif: elever le seuil et entrainer le recyclage du lactate en montagne
-    focus: [seuil_z4, over_unders, entretien_pma_jeudi, resistance_dplus, test_controle_fevrier]
-    test: "Test 2 de contrôle 3 min + 12 min le samedi 20/02, en fin d'assimilation, pour valider la progression et fixer le pacing de Madone-Peille (et de la repetition au Paris-Nice Challenge)"
+    objectif: elever le seuil et le rendre repetable au format GFNY (montees de 8-15' enchainees, un bloc de 25-30', finale au-dessus du seuil sur fatigue)
+    focus: [seuil_repete_8_15min, over_unders_relances, entretien_pma_finale, simulation_gfny, nutrition_course, test_controle_fevrier]
+    test: "Test 2 de contrôle 3 min + 12 min le samedi 20/02, en fin d'assimilation, pour valider la progression et fixer le pacing du GFNY (puis de Madone-Peille)"
     volume_cible_h: [10, 14]
-    rythme: "Cycle 3:1 -> S1 12h30, S2 13h30, S3 14h, S4 assimilation 10h + test. Week-ends alternes : A = samedi sortie longue 5-6h avec series seuil en col + dimanche sortie de 2 a 4h en Z2 (trail possible selon le temps et l'envie) ; B = samedi intensites en col 3h-3h30 + dimanche sortie longue sur fatigue 4h30-5h"
+    rythme: "Cycle 3:1 -> S1 12h30, S2 13h30, S3 14h, S4 assimilation 10h + test. Lundi (pause dej) seuil repete : 4x10' -> 5x10' -> 3x15' a 95-102 %, recup 4' Z2. Jeudi en alternance : entretien PMA finale (5x4' a 108-112 %) ou over-unders 3x12' (2' a 105 % / 1' a 90 %). Week-ends alternes : A = samedi sortie longue 5-6h avec 5-6 montees de 10-15' a 92-97 % separees de 20-30' de Z2, puis 2x6' a 105 % apres 4h, nutrition 80-90 g/h + dimanche sortie de 2 a 4h en Z2 (trail possible selon le temps et l'envie) ; B = samedi simulation GFNY 3h30 en col (3x12' a 98-102 %, 1x25' a 92-96 %, 2x5' a 108 % en fin de sortie) + dimanche sortie longue sur fatigue 4h30-5h"
+    decision: "2026-12-14 : GFNY avance au 07/03 et passe en B+. Dates et 3:1 du bloc inchanges, contenu reoriente du format Madone vers le format GFNY. Valide par Cyril."
 
   - id: bloc-06
-    nom: Seuil Long en Col & Volume Montagne
+    nom: Choc & Affûtage GFNY
     du: 2027-02-22
-    au: 2027-03-14
-    duree_semaines: 3
-    objectif: allonger le seuil en col sur des efforts de 30-45 min (format Madone-Peille) et repeter l'allure de course sur le Paris-Nice Challenge
-    focus: [seuil_long_cols_30_45min, pacing_madone, entretien_pma, pnc_repetition_generale]
-    course: "Paris Nice Challenge (samedi 13 mars 2027 - 150 km, 3500 D+) - priorite C, courue dans la charge"
-    volume_cible_h: [12.5, 13.5]
-    rythme: "3 semaines de charge -> S1 12h30, S2 13h30 seuil long en col -> S3 ~13h course comprise (jeudi Z2 souple + activation courte, vendredi repos, PNC samedi aux allures Madone, dimanche Z1 court ou repos). WE du 06-07/03 : sortie de 2 a 4h en Z2 (trail possible)."
+    au: 2027-03-07
+    duree_semaines: 2
+    objectif: dernier choc specifique sur le parcours puis affutage 7 jours complet pour arriver frais et pointu sur le GFNY
+    focus: [reconnaissance_parcours_gfny, allure_course, entretien_pma_finale, affutage_7j, gfny_b_plus]
+    course: "GFNY Cannes (dimanche 07 mars 2027 - 110,8 km, 2011 D+) - priorite B+"
+    volume_cible_h: [9.5, 13]
+    rythme: "S1 (22-28/02) choc specifique ~13h : lundi seuil repete, mardi-mercredi velotaf Z2, jeudi PMA courte finale, vendredi repos, samedi 27/02 reconnaissance du parcours a allure course sur les montees (J-8, derniere seance dure), dimanche Z2 souple 2h -> S2 (01-07/03) affutage 7 jours ~9h30 course comprise : lundi repos, mardi-mercredi velotaf Z2, jeudi rappel 3x6' a 100 % + sprints, vendredi repos, samedi activation courte, GFNY dimanche (TSB vise +5 a +15)"
+    decision: "2026-12-14 : remplace l'ancien bloc 06 (seuil long en col et PNC, 22/02-14/03). Valide par Cyril."
 
   - id: bloc-07
-    nom: Montagne de Printemps, Madone & GFNY
-    du: 2027-03-15
-    au: 2027-04-11
+    nom: PNC & Montagne Madone
+    du: 2027-03-08
+    au: 2027-04-04
     duree_semaines: 4
-    objectif: assimiler les 3 semaines de charge du bloc 06, rappel PMA concentre, puis arriver au pic sur Madone-Peille (premier objectif) et enchainer GFNY sur la fraicheur
-    focus: [assimilation_post_bloc06, rappel_pma_concentre, seuil_cols_longs, affutage_madone_7j, fraicheur_gfny]
+    objectif: recuperer du GFNY, rouvrir le volume en montagne sur le PNC, allonger le seuil en col au format Madone avec un rappel PMA, puis arriver au pic sur Madone-Peille
+    focus: [recup_post_gfny, pnc_controle, seuil_long_cols_30_45min, rappel_pma_concentre, pacing_madone, affutage_madone_7j]
     courses:
-      - "Mercan'Tour Madone-Peille (dimanche 04 avril 2027) - priorite B renforcee, premier objectif"
-      - "GFNY Cannes (dimanche 11 avril 2027) - priorite B"
-    volume_cible_h: [10, 12.5]
-    rythme: "S1 assimilation (10h, cloture le 3:1 du bloc 06 et du PNC) -> S2 rappel PMA concentre (3 seances) & cols au format Madone (12h30) -> S3 affutage 7 jours & Madone-Peille (~10h30 course comprise) -> S4 recup active lundi-mercredi, activation jeudi + samedi, GFNY (~10h course comprise)"
+      - "Paris Nice Challenge (samedi 13 mars 2027 - 150 km, 3500 D+) - priorite C, courue en controle"
+      - "Mercan'Tour Madone-Peille (dimanche 04 avril 2027) - priorite B+"
+    volume_cible_h: [10.5, 14]
+    rythme: "S1 (08-14/03) recup GFNY ~11-12h course comprise : lundi repos, mardi-mercredi velotaf Z2 souple, jeudi Z2 + activation courte, vendredi repos, PNC samedi en controle (cols plafonnes a 88 %, test nutrition), dimanche repos -> S2 (15-21/03) seuil long en col 30-45' au format Madone, 13h30 -> S3 (22-28/03) rappel PMA concentre + cols au format Madone, 14h -> S4 (29/03-04/04) affutage 7 jours & Madone-Peille (~10h30 course comprise)"
+    garde_fous: "si le GFNY a vide Cyril (sommeil, FC repos, VFC), le PNC devient 4h Z2 solo ou est abandonne : c'est une C, elle passe apres Madone"
+    decision: "2026-12-14 : le GFNY quitte avril, la semaine d'assimilation post-PNC disparait (l'affutage GFNY et la recup post-GFNY en tiennent lieu). Valide par Cyril."
 
   - id: bloc-08
     nom: Lazaridès & Charge Cyclos de Mai
-    du: 2027-04-12
+    du: 2027-04-05
     au: 2027-05-09
-    duree_semaines: 4
-    objectif: clore le triptyque d'avril (Madone, GFNY, Lazarides en 14 jours), assimiler, recharger puis faire une performance sur la Vencoise
-    focus: [recup_activation_post_gfny, lazarides_c, assimilation_triptyque, seuil_long_cols, entretien_pma, vencoise_b]
+    duree_semaines: 5
+    objectif: assimiler le cycle GFNY - PNC - Madone, recharger avec la Lazarides comme seance cle, puis faire une performance sur la Vencoise
+    focus: [assimilation_post_madone, lazarides_c, seuil_long_cols, entretien_pma, vencoise_b]
     courses:
-      - "La Lazarides Cannes (samedi 17 avril 2027) - priorite C, 6 jours apres le GFNY"
+      - "La Lazarides Cannes (samedi 17 avril 2027) - priorite C, courue dans la charge"
       - "Granfondo La Vencoise (samedi 8 mai 2027) - priorite B"
-    volume_cible_h: [10, 12.5]
-    rythme: "S1 (12-18/04, ~10h30 course comprise) : recup GFNY lundi-mercredi (velotaf Z2 souple), jeudi Z2 court + deblocages, vendredi repos, Lazarides samedi, dimanche Z2 souple 2-3h -> S2 (19-25/04) assimilation 10-11h, aucune intensite, samedi 5h Z2 -> S3 (26/04-02/05) charge 12h30, PMA jeudi, samedi 01/05 seuil long en col = derniere seance dure, dimanche Z2 souple -> S4 (03-09/05) mini-affutage Vencoise ~12h30 course comprise : velotaf Z2, jeudi deblocages courts, vendredi repos, Vencoise samedi a fond, dimanche Z2 souple 2h"
-    garde_fous: "si le GFNY a vide Cyril (sommeil, FC repos, VFC), la Lazarides se court en controle ou est abandonnee : c'est une C, elle passe apres la Drapoise et la Bonette"
-    decision: "2026-11-09 : dates exactes recues, Lazarides avancee au 17/04. L'assimilation passe en S2 (apres 3 courses en 14 jours), les 3 semaines de charge glissent du 26/04 au 16/05. Valide par Cyril. 2026-11-09 : Vencoise passee en B a la demande de Cyril ; la semaine du 03/05 devient un mini-affutage qui garde le volume (la course compte), la charge du bloc 9 S1 (14h) reste en place."
+    volume_cible_h: [10, 13.5]
+    rythme: "S1 (05-11/04) assimilation post-Madone ~10h : recup lundi-mercredi (velotaf Z2 souple), aucune intensite, samedi 5h Z2 souple -> S2 (12-18/04) charge ~12h30 course comprise : seuil lundi, jeudi Z2 + activation courte, vendredi repos, Lazarides samedi, dimanche Z2 souple 2-3h -> S3 (19-25/04) charge 13h30, PMA jeudi, seuil long en col samedi -> S4 (26/04-02/05) charge ~13h, PMA jeudi, samedi 01/05 seuil long en col = derniere seance dure, dimanche Z2 souple -> S5 (03-09/05) mini-affutage Vencoise ~12h30 course comprise : velotaf Z2, jeudi deblocages courts, vendredi repos, Vencoise samedi a fond, dimanche Z2 souple 2h"
+    garde_fous: "Du 12/04 au 16/05 (bloc 9 S1 a 14h compris), 5 semaines chargees se suivent, la mini-affutage Vencoise seule au milieu : une respiration est a placer avant la Drapoise, a trancher a la construction du bloc (option : S4 allegee). Si Madone a vide Cyril, la Lazarides se court en controle ou est abandonnee."
+    decision: "2026-11-09 : dates exactes recues, Lazarides avancee au 17/04. Valide par Cyril. 2026-11-09 : Vencoise passee en B a la demande de Cyril ; la semaine du 03/05 devient un mini-affutage qui garde le volume (la course compte), la charge du bloc 9 S1 (14h) reste en place. 2026-12-14 : GFNY avance au 07/03, fin du triptyque d'avril ; le bloc commence le 05/04 par l'assimilation post-Madone (anciennement le 19-25/04) et passe a 5 semaines. Valide par Cyril."
 
   - id: bloc-09
     nom: Spécifique Haute Montagne & Affûtage Bonette
@@ -216,7 +220,7 @@ blocs:
     test: "Test 3 supprime : la Drapoise courue a fond (Braus puis chrono jusqu'a Calaisson) et Madone-Peille servent de reference pour le pacing Bonette"
     volume_cible_h: [10.5, 14]
     rythme: "S1 (10-16/05) derniere grosse semaine 14h, cols longs au format Drapoise/Bonette -> S2 (17-23/05) affutage 7 jours (deblocages courts, vendredi repos, samedi activation) et Drapoise a fond (~11h course comprise) -> S3 (24-30/05) recup lundi-mercredi, seuil court jeudi, dernier choc samedi 29 (5h30-6h a l'allure Bonette, nutrition 90 g/h), dimanche Z2 2-3h (~12h30) -> S4 (31/05-06/06) affutage S-2 (~10h30), reconnaissance Bonette si route ouverte -> S5 (07-13/06) affutage final S-1 (~6h hors course, deblocages courts, TSB +10 le 13 juin)"
-    decision: "2026-10-28 : Drapoise integree a J-14, on renonce au pic a 15h. 2026-11-09 : date exacte au 23/05 (J-21), Drapoise passee en B+ ; S1 devient la derniere semaine de charge (l'assimilation a glisse au 19/04), la semaine d'affutage Drapoise ferme le 3:1, un dernier choc s'insere a J-15 avant les 2 semaines d'affutage. Valide par Cyril."
+    decision: "2026-10-28 : Drapoise integree a J-14, on renonce au pic a 15h. 2026-11-09 : date exacte au 23/05 (J-21), Drapoise passee en B+ ; S1 devient la derniere semaine de charge (l'assimilation a glisse au 19/04), la semaine d'affutage Drapoise ferme le 3:1, un dernier choc s'insere a J-15 avant les 2 semaines d'affutage. Valide par Cyril. 2026-12-14 : dates inchangees ; la derniere assimilation avant le bloc est desormais le 05-11/04 (post-Madone), voir garde_fous du bloc 08."
     terrain: "haute montagne probablement fermee mi-mai : chocs sur Madone, Turini, Couillole, Colmiane, Valberg"
 
   - id: bloc-10
@@ -231,20 +235,22 @@ blocs:
 # C'est le document de reference : l'agent s'y appuie pour construire
 # chaque nouveau bloc.
 synthese_construction:
-  date: "2026-10-17"
+  date: "2026-12-14"
   texte: >
     Cadrage saison 2026/2027 validé avec Cyril le 12/09/2026, révisé le 17/10/2026
     après analyse de cohérence (bloc 1 réduit à 3 semaines, bloc PMA concentré en
     décembre, hiérarchie A/B/C des courses, respect de la règle des ±30 % de volume).
+    Révisé le 14/12/2026 : GFNY Cannes avancé au 07/03/2027 et passé en B+ (premier objectif),
+    Paris-Nice en contrôle six jours après, fin du triptyque d'avril, blocs 5 à 8 recalés.
     Reprise officielle le lundi 05/10/2026 après coupure régénératrice du 23/09 au 04/10.
     FTP de référence 310 W (déclaré).
     Volume disponible : entre 8h et 15h de selle pure par semaine (hors renforcement musculaire).
     Règles physiologiques cardinales du plan :
     1. Structure des mésocycles : cycle 3:1 (3 semaines de charge progressive, 1 semaine d'assimilation à ~10h). La semaine d'assimilation garde la sortie du samedi (5h en Z2 souple, sprints alactiques autorisés) et supprime toute autre intensité. Pics de charge plafonnés à 14h (15h uniquement en choc Bonette) pour que la variation hebdomadaire reste dans ±30 %, à la hausse comme à la baisse (référence depuis le 18/11 : moyenne des 3 semaines précédentes). Exceptions : bloc 1 (3 semaines sans assimilation, sortie de coupure) et bloc 3 PMA (assimilation assurée par la décharge Paris/fêtes).
     2. Volume d'une semaine de course : la course compte dans le volume. La fraîcheur s'obtient en baissant l'intensité, pas en effondrant le volume.
-    3. Hiérarchie des courses et affûtage : A (Bonette) = affûtage 2 semaines, TSB ~+10 ; B+ (Madone-Peille, Drapoise) = affûtage 7 jours complet, blocs précédents orientés course ; B (GFNY Cannes, Vençoise) = mini-affûtage 5-7 jours (déblocages courts, vendredi repos, samedi activation ou course) ; C (Paris-Nice, Lazaridès) = courue dans la charge avec 2 jours de fraîcheur, utilisée comme séance clé.
-    4. PMA en bloc : un bloc PMA concentré en décembre (bloc 3, jusqu'à 3 séances/semaine dans la limite de 3 séances dures et 2 jours durs consécutifs), entretien court le jeudi tous les 7 à 10 jours de janvier à mars, rappel concentré d'une semaine en S2 du bloc 7 (post Paris-Nice), entretien sur le bloc Bonette.
-    5. Récupération post-course : régénération active en Z1/Z2 souple. Post-Paris-Nice : une semaine de récupération avant le rappel PMA. Entre Madone-Peille et GFNY : récupération lundi-mercredi, activation jeudi et samedi.
+    3. Hiérarchie des courses et affûtage : A (Bonette) = affûtage 2 semaines, TSB ~+10 ; B+ (GFNY Cannes, Madone-Peille, Drapoise) = affûtage 7 jours complet, blocs précédents orientés course ; B (Vençoise) = mini-affûtage 5-7 jours (déblocages courts, vendredi repos, samedi activation ou course) ; C (Paris-Nice, Lazaridès) = courue dans la charge avec 2 jours de fraîcheur, utilisée comme séance clé.
+    4. PMA en bloc : un bloc PMA concentré en décembre (bloc 3, jusqu'à 3 séances/semaine dans la limite de 3 séances dures et 2 jours durs consécutifs), entretien court le jeudi tous les 7 à 10 jours de janvier à mars, rappel concentré d'une semaine en S3 du bloc 7 (deux semaines après Paris-Nice), entretien sur le bloc Bonette.
+    5. Récupération post-course : régénération active en Z1/Z2 souple. Post-GFNY : récupération lundi-mercredi, Paris-Nice en contrôle le samedi suivant. Post-Madone : une semaine d'assimilation.
     6. Sprints en Phase 1 (hiver) : rappels de sprints courts alactiques (10-15s max, récup complète 3-4 min) en fin de sortie Z2 et départs arrêtés à fort couple en bosse.
     7. Intégration stricte des contraintes : 2 jours de repos/semaine (lundi/vendredi), vélotaf mardi/mercredi (2h10 AR) toujours en Z2, séance du jeudi plafonnée à 2h sur la pause déjeuner, sortie longue 5-6h chaque semaine, renforcement musculaire 2x/semaine tout l'hiver (hors quota selle). Trail optionnel depuis le 22/11/2026 (décision de Cyril) : selon le temps et l'envie, à la place de la sortie courte du week-end, jamais en plus.
     8. Week-ends alternés à partir du bloc 5 : A = samedi sortie longue 5-6h avec séries de seuil ou d'allure course en col + dimanche sortie de 2 à 4h en Z2 (trail possible) ; B = samedi intensités spécifiques en col 3h-3h30 + dimanche sortie longue de volume sur fatigue 4h30-5h.
