@@ -1,0 +1,61 @@
+# Une semaine = un fichier. Nommage en semaines ISO.
+# Section "mesures" : generee par scripts/weekly.py, ne pas editer a la main.
+# Section "ressenti" : saisie manuelle, l'agent n'y ecrit jamais.
+# Section "analyse_coach" : analyse hebdomadaire formulee par l'IA et conservee.
+
+semaine: 2026-W51
+du: 2026-12-14
+au: 2026-12-20
+
+mesures:
+  maj: '2026-12-14'
+  ctl_fin: 73.0
+  atl_fin: 82.3
+  tsb_fin: -9.3
+  ramp_rate: 1.3970108
+  charge_totale: 0
+  heures: 0.0
+  distance_km: 0
+  denivele_m: 0
+  seances: 0
+  sommeil_moyen_h: 8.2
+  hrv_moyenne: 45.0
+  fc_repos_moyenne: 57.0
+
+# saisie manuelle
+ressenti:
+  global:
+  jambes:
+  motivation:
+  sommeil:
+  seances_manquees: []
+  imprevus:
+  notes:
+
+adaptations: []
+
+suivi_quotidien:
+  - date: '2026-12-14'
+    moment: matin
+    nuit: {sommeil_h: 8.23, score: 69, vfc_ms: 45, vfc_moy7: 48.9, fc_repos: 57, fc_repos_moy7: 57.6}
+    charge: {ctl: 73.0, atl: 82.3, tsb: -9.3}
+    seance_prevue: "Assimilation S1 lundi 14 : repos complet (auto-école)"
+    verdict: orange
+    consigne: >
+      Nuit de 8h14 (synchronisée 08h50), score 69 (juste sous 70, mais 74 hier : pas deux
+      nuits de suite), FC repos 57 (59 hier, sous le seuil de 58 pour la première fois depuis
+      vendredi), VFC 45 ms (-8 % vs 48,9, au-dessus du plancher de 42). Aucun veto franchi,
+      mais rien n'est revenu non plus : le critère de sortie (FC repos <= 55, VFC >= 52, score
+      >= 75 sur trois matins) est loin. Charge des 3 derniers jours 413 TSS (111, 95, 205),
+      TSB -9 : c'est le moment de l'assimilation, pas de la reprise. Aujourd'hui : repos
+      complet, ni vélo ni renfo, auto-école comme prévu, repas du soir tôt, coucher tôt.
+      Mardi : vélotaf Z1 (FC <= 145, aucune bosse appuyée) seulement si aucun symptôme, FC
+      repos <= 57 et VFC >= 45 demain matin ; sinon autre transport, sans remplacement. Les
+      valeurs d'aujourd'hui sont pile sur la limite : à la moindre dégradation, pas de vélo.
+      Rien modifié sur Intervals.
+    ressenti_cyril:
+
+analyse_coach:
+  maj:
+  synthese:
+  decision:
