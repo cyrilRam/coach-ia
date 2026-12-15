@@ -55,6 +55,30 @@ suivi_quotidien:
       Rien modifié sur Intervals.
     ressenti_cyril:
 
+  - date: '2026-12-15'
+    moment: matin
+    nuit: {sommeil_h: 7.99, score: 83, vfc_ms: 57, vfc_moy7: 46.3, fc_repos: 55, fc_repos_moy7: 57.3}
+    charge: {ctl: 72.4, atl: 77.9, tsb: -5.5}
+    seance_prevue: "Vélotaf mardi Z1 (FC <= 145, aucune bosse appuyée), seulement si aucun symptôme, FC repos <= 57 et VFC >= 45"
+    verdict: vert
+    consigne: >
+      Nuit de 8h00 (synchronisée 09h03), score 83 (69 hier), FC repos 55 (57 en moyenne
+      sur 7 jours), VFC 57 ms (+24 % vs 46,3) : les deux conditions du vélotaf sont tenues
+      avec de la marge, aucun veto franchi. C'est le premier matin qui coche le critère de
+      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; il en faut trois de suite, donc un
+      seul matin ne change rien au plan : la VFC rebondit parfois d'un coup après un repos
+      complet, on attend de la voir tenir. L'aller de 7h19 est déjà fait (1h15, 27,8 km,
+      249 m D+, 49 TSS, FC moyenne 142, FC max 167) : la moyenne est pile sous le plafond de
+      145 et le pic à 167 montre au moins une bosse appuyée, ce que la consigne interdisait.
+      Pas grave ce matin, mais pour le retour : Z1 stricte, FC <= 145 en continu, tu marches
+      ou tu passes en petit braquet dans les bosses. Charge des 3 derniers jours 254 TSS
+      (205, 0, 49), TSB -5 : l'assimilation fonctionne, ne la gâche pas. Le FC repos du 14/12
+      est passé de 57 à 55 après la synchronisation complète de la nuit (valeur provisoire
+      ce matin-là). Mercredi : même règle, pas de renfo bas du corps le soir. Aucun symptôme
+      remonté : si nez, gorge ou courbatures ce soir, tu arrêtes tout. Rien modifié sur
+      Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
