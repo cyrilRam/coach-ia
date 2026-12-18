@@ -124,6 +124,31 @@ suivi_quotidien:
       courbatures ou frissons : tu arrêtes tout. Rien modifié sur Intervals.
     ressenti_cyril:
 
+  - date: '2026-12-18'
+    moment: matin
+    nuit: {sommeil_h: 7.64, score: 79, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 57, fc_repos_moy7: 56.6}
+    charge: {ctl: 71.9, atl: 72.7, tsb: -0.8}
+    seance_prevue: "Home trainer 2h Z2 basse (FC <= 145), seulement si FC repos <= 56 et VFC >= 50 ; 1h Z1 si une seule des deux tient ; repos sinon"
+    verdict: orange
+    consigne: >
+      Nuit de 7h38, score 79 (84 hier), FC repos 57 (54 hier, 56,6 en moyenne sur 7 jours),
+      VFC 43 ms (54 hier, -10 % vs 47,6, juste au-dessus du plancher de 42). Aucun veto
+      franchi (FC repos < 58, VFC >= 42, score >= 70, aucun symptôme remonté), mais les
+      deux conditions du home trainer sont rompues (57 > 56 et 43 < 50) : la règle posée
+      pour aujourd'hui donne repos vélo. Pas de 2h Z2, pas de 1h Z1 : tu marches 30-45 min
+      si l'envie y est, rien d'autre. Lecture : la VFC fait le yo-yo depuis lundi (45, 57,
+      49, 54, 43) et le critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 trois
+      matins de suite) n'a toujours pas tenu deux matins d'affilée ; un creux isolé après
+      une bonne nuit se lit comme tel (voyage, lever tôt, repas tardif ?), mais on ne le
+      force pas. Charge des 3 derniers jours 83 TSS (80, 3, 0), TSB -1 : la fatigue
+      aiguë est soldée, ce n'est pas un problème de charge. Si demain matin la FC repos
+      est >= 58 ou la VFC < 42, c'est le deuxième matin de suite : veto, repos complet. Le
+      footing de samedi (45-60 min, plat, FC <= 150) reste conditionné aux mêmes valeurs
+      que le home trainer ; à défaut, marche. Si nez, gorge, courbatures ou frissons : tu
+      arrêtes tout. Valeurs lues à 09h, avant synchronisation éventuellement complète : si
+      elles bougent d'ici ce midi, dis-le-moi. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
