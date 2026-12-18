@@ -126,7 +126,7 @@ suivi_quotidien:
 
   - date: '2026-12-18'
     moment: matin
-    nuit: {sommeil_h: 7.64, score: 79, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 57, fc_repos_moy7: 56.6}
+    nuit: {sommeil_h: 8.39, score: 80, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 57, fc_repos_moy7: 56.6}
     charge: {ctl: 71.9, atl: 72.7, tsb: -0.8}
     seance_prevue: "Home trainer 2h Z2 basse (FC <= 145), seulement si FC repos <= 56 et VFC >= 50 ; 1h Z1 si une seule des deux tient ; repos sinon"
     verdict: orange
@@ -147,7 +147,10 @@ suivi_quotidien:
       que le home trainer ; à défaut, marche. Si nez, gorge, courbatures ou frissons : tu
       arrêtes tout. Valeurs lues à 09h, avant synchronisation éventuellement complète : si
       elles bougent d'ici ce midi, dis-le-moi. Rien modifié sur Intervals.
-    ressenti_cyril:
+      Mise à jour 09h18 : après rendormissement, nuit resynchronisée à 8h23, score 80 ;
+      FC repos 57 et VFC 43 inchangées, verdict maintenu.
+    ressenti_cyril: >
+      18/12 matin, réponse à la routine : rendormi jusqu'à 9h15.
 
 analyse_coach:
   maj:
