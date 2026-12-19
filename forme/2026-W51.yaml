@@ -183,7 +183,13 @@ suivi_quotidien:
       frissons : tu me le dis tout de suite. Demain matin (20/12) : contrôle du critère de
       sortie (FC repos <= 55, VFC >= 52, score >= 75) ; si FC repos >= 58 ou VFC < 42 une
       deuxième fois, c'est veto ferme et on reporte la reprise. Rien modifié sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      19/12 matin, réponse à la routine : couché à 1h, restau fini à 23h39, repas copieux.
+      Cause connue du creux (FC repos 58 / VFC 43) : coucher tardif, gros repas tard, après
+      l'alcool de jeudi. Lecture coach : creux d'origine comportementale, pas un signal
+      infectieux ; aucun symptôme remonté. Verdict rouge maintenu pour le footing (première
+      course depuis un mois sur une nuit pareille, non) ; marche tranquille permise si envie.
+      Contrôle du critère de sortie au réveil du 20/12.
 
 analyse_coach:
   maj:
