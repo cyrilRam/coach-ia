@@ -163,6 +163,27 @@ suivi_quotidien:
       reporté au réveil du 20/12 (samedi soir calme). Home trainer plutôt tôt, repas léger.
       connue et aucun veto franchi. Footing de samedi inchangé : FC repos <= 56 et VFC >= 50.
 
+  - date: '2026-12-19'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 47.6, fc_repos: null, fc_repos_moy7: 56.6}
+    charge: {ctl: 70.5, atl: 65.2, tsb: 5.3}
+    seance_prevue: "Footing 45-60 min, plat, FC <= 150, seulement si FC repos <= 56 et VFC >= 50 (décision du 18/12 : marche si FC repos >= 57 ou VFC < 50) ; première course depuis le 19/11"
+    verdict: orange
+    consigne: >
+      Verdict conditionnel : la nuit du 19/12 n'est pas encore synchronisée (08h03 UTC, aucune
+      valeur de sommeil, VFC ni FC repos dans Intervals), donc aucune décision sur du vide.
+      Charge : TSB +5 (CTL 70,5, ATL 65,2), la fatigue aiguë est soldée, ce n'est pas un
+      problème de charge. Deuxième soirée tardive de suite (restau à 21h) : ce réveil n'est
+      pas un test propre, comme convenu hier. Règle du jour, à appliquer au réveil avec les
+      valeurs de la montre : FC repos <= 56 ET VFC >= 50 ET aucun symptôme (nez, gorge,
+      courbatures) -> footing 45 min plat, allure conversation, FC <= 150, arrêt si mollets
+      ou tendons tirent (première course depuis un mois, on ne chasse pas la durée). FC repos
+      >= 57 ou VFC < 50 -> marche 45 min, pas de course. FC repos >= 58 ou VFC < 42 -> seuil de veto
+      franchi (hier 57/43 était juste au bord) : repos complet, rien d'autre. Le contrôle du critère
+      de sortie (FC repos <= 55, VFC >= 52, score >= 75) reste fixé au réveil du 20/12.
+      Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
