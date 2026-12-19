@@ -165,23 +165,24 @@ suivi_quotidien:
 
   - date: '2026-12-19'
     moment: matin
-    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 47.6, fc_repos: null, fc_repos_moy7: 56.6}
+    nuit: {sommeil_h: 8.0, score: 71, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 58, fc_repos_moy7: 56.6}
     charge: {ctl: 70.5, atl: 65.2, tsb: 5.3}
     seance_prevue: "Footing 45-60 min, plat, FC <= 150, seulement si FC repos <= 56 et VFC >= 50 (décision du 18/12 : marche si FC repos >= 57 ou VFC < 50) ; première course depuis le 19/11"
-    verdict: orange
+    verdict: rouge
     consigne: >
-      Verdict conditionnel : la nuit du 19/12 n'est pas encore synchronisée (08h03 UTC, aucune
-      valeur de sommeil, VFC ni FC repos dans Intervals), donc aucune décision sur du vide.
-      Charge : TSB +5 (CTL 70,5, ATL 65,2), la fatigue aiguë est soldée, ce n'est pas un
-      problème de charge. Deuxième soirée tardive de suite (restau à 21h) : ce réveil n'est
-      pas un test propre, comme convenu hier. Règle du jour, à appliquer au réveil avec les
-      valeurs de la montre : FC repos <= 56 ET VFC >= 50 ET aucun symptôme (nez, gorge,
-      courbatures) -> footing 45 min plat, allure conversation, FC <= 150, arrêt si mollets
-      ou tendons tirent (première course depuis un mois, on ne chasse pas la durée). FC repos
-      >= 57 ou VFC < 50 -> marche 45 min, pas de course. FC repos >= 58 ou VFC < 42 -> seuil de veto
-      franchi (hier 57/43 était juste au bord) : repos complet, rien d'autre. Le contrôle du critère
-      de sortie (FC repos <= 55, VFC >= 52, score >= 75) reste fixé au réveil du 20/12.
-      Rien modifié sur Intervals.
+      Nuit synchronisée (lue à 09h47) : 8h00, score 71 (80 hier), FC repos 58 (57 hier, 56,6
+      en moyenne sur 7 jours), VFC 43 ms (43 hier, -10 % vs 47,6). Ce n'est pas un test propre
+      (alcool jeudi, deuxième soirée tardive de suite hier) et le veto formel (deux matins de
+      suite à FC repos >= 58, VFC < 42 ou score < 70) n'est pas encore franchi : 57 puis 58,
+      43 puis 43, 80 puis 71. Mais la règle posée hier pour ce matin est claire (FC repos >=
+      58 = repos complet) et deux matins dégradés d'affilée, FC repos qui monte, score qui
+      baisse, c'est exactement le profil où on ne force pas : pas de footing, pas de marche
+      rapide, repos complet. Charge sans objet (TSB +5, 83 TSS sur 3 jours) : ce n'est pas la
+      fatigue du bloc, c'est la récupération qui ne se reconstitue pas. Aujourd'hui : rien,
+      repas léger tôt ce soir, pas d'alcool, coucher tôt. Si nez, gorge, courbatures ou
+      frissons : tu me le dis tout de suite. Demain matin (20/12) : contrôle du critère de
+      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; si FC repos >= 58 ou VFC < 42 une
+      deuxième fois, c'est veto ferme et on reporte la reprise. Rien modifié sur Intervals.
     ressenti_cyril:
 
 analyse_coach:
