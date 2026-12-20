@@ -196,6 +196,30 @@ suivi_quotidien:
       matins de mesures dégradées : footing toujours reporté, décision au réveil du 20/12 ;
       les valeurs de séjour à Paris se lisent avec cette réserve.
 
+  - date: '2026-12-20'
+    moment: matin
+    nuit: {sommeil_h: 8.91, score: 90, vfc_ms: 72, vfc_moy7: 47.9, fc_repos: 49, fc_repos_moy7: 55.1}
+    charge: {ctl: 68.0, atl: 52.4, tsb: 15.6}
+    seance_prevue: "Repos vélo et course ; renfo gainage et mobilité 30 min sans jambes ; contrôle du critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 sur trois matins)"
+    verdict: vert
+    consigne: >
+      Nuit de 8h55, score 90 (71 hier), FC repos 49 (55,1 en moyenne sur 7 jours), VFC 72 ms
+      (+50 % vs 47,9), synchronisation complète à 08h44. Aucun veto : c'est la meilleure
+      nuit depuis le début de la période, et la FC repos du 19/12 est redescendue à 50 après
+      resynchronisation (58 lu à 09h47 hier : valeur provisoire, le verdict rouge d'hier
+      reposait dessus). Le séjour à Paris, le coucher tôt et l'absence d'alcool ont fait leur
+      travail : la récupération était bien comportementale. Mais le critère de sortie exige
+      trois matins de suite : ce matin le coche, hier (VFC 43) non, donc 1 sur 3. Le pic de
+      VFC du 15/12 (57) s'est dégonflé en 24 h : un rebond isolé, même spectaculaire, ne
+      décide rien. Conséquence prévue au plan : critère non atteint, donc footings de 30-45 min
+      en Z1 sur la S2, et le test des 09-10/01 reste lié à la reprise du bloc 4 (à rediscuter
+      avec toi). Charge sans objet (TSB +16, 0 TSS sur 3 jours). Aujourd'hui : repos vélo et
+      course, renfo gainage et mobilité 30 min sans jambes (maintenu), marche libre. Pas de
+      footing de rattrapage parce que tu te sens bien : c'est exactement l'illusion du tout
+      va bien. Lundi 21 : footing 30-45 min Z1 (FC <= 145), seulement si la FC repos reste
+      <= 55 et la VFC >= 45 et aucun symptôme. Coucher tôt ce soir. Rien modifié sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
