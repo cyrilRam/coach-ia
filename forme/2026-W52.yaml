@@ -37,12 +37,19 @@ adaptations: []
 suivi_quotidien:
   - date: '2026-12-21'
     moment: matin
-    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 51.9, fc_repos: 58, fc_repos_moy7: 53.7}
+    nuit: {sommeil_h: 9.0, score: 81, vfc_ms: 50, vfc_moy7: 51.9, fc_repos: 52, fc_repos_moy7: 53.7}
     charge: {ctl: 68.3, atl: 55.4, tsb: 12.9}
     seance_prevue: "Footing 30-45 min Z1 (FC <= 145), plat, seulement si FC repos <= 55, VFC >= 45, aucun symptome (critere de sortie non atteint le 20/12 : 1 matin sur 3) ; premiere course depuis le 19/11"
-    verdict: orange
+    verdict: vert
     consigne: >
-      Nuit non synchronisee a 09h (duree 0, score et VFC absents) ; la FC repos de 58 est
+      Mise a jour 09h10 : nuit resynchronisee, 9h00, score 81, FC repos 52 (58 provisoire a 09h,
+      confirme comme artefact), VFC 50 ms (-4 % vs 51,9), aucun veto franchi. Les conditions du
+      footing sont tenues (FC repos <= 55, VFC >= 45, >= 7h, score >= 70) : verdict vert sous
+      reserve d'aucun symptome (nez, gorge, courbatures, frissons), a me confirmer. Footing
+      30-45 min Z1 stricte, FC <= 145, plat, allure conversation, arret a 30 min si mollets,
+      tendons ou Achille tirent, pas de lignes droites ; le critere de sortie n'est toujours
+      pas atteint (2 matins sur 3 maximum, VFC 50 < 52), donc on ne monte pas.
+      Version de 09h : nuit non synchronisee a 09h (duree 0, score et VFC absents) ; la FC repos de 58 est
       une valeur provisoire : le 19/12 elle affichait 58 a 09h47 puis 50 apres
       resynchronisation. Aucune decision sur cette valeur. Verdict conditionnel, orange par
       defaut. Si la nuit resynchronisee donne FC repos <= 55, VFC >= 45, 7h ou plus et score
