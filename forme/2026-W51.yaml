@@ -360,18 +360,23 @@ analyse_coach:
     celle d'une vraie semaine de récupération, rien d'anormal.
 
     DONNÉES INCOMPLÈTES. Les deux home trainers (MyWhoosh) sont arrivés
-    dans Intervals par Strava, que l'API ne lit pas : absents des mesures
-    (heures et TSS sous-estimés d'environ 1h50 et 100 TSS). Le 18/12 est
-    relu sur les captures Strava de Cyril : un départ de 6 min (NP 209 W),
-    puis 59 min sur le parcours Ardennes, 31 km, 321 m D+, NP 223 W,
-    puissance moyenne 218 W (778 kJ), soit 70-72 % du FTP déclaré. C'est
-    le haut de la Z2 (174-233 W), 35 W au-dessus des 170-185 W convenus
-    le matin même, un matin où les deux conditions du home trainer étaient
-    rompues, et sur un parcours de bergs (Koppenberg, Kouterberg) où le
-    simulateur pousse à appuyer. FC non visible. Ce n'est pas une séance
-    dure, mais ce n'est pas la Z1 accordée : même schéma que les allers du
-    matin, le parcours décide à la place de la consigne. Le 20/12 (45 min
-    accordées) n'est pas encore relu. Deux valeurs du suivi quotidien
+    dans Intervals par Strava, que l'API ne lit pas : absents des mesures.
+    Relus sur les captures Strava de Cyril, ils ajoutent 2h05 et environ
+    107 TSS (calculés sur le FTP de 310 W) : la semaine réelle fait 7h10
+    et environ 275 TSS.
+    18/12, 1h max convenue en Z1-Z2 (170-185 W, FC <= 140) un matin où les
+    deux conditions du home trainer étaient rompues : un départ de 6 min
+    (NP 209 W), puis 59 min sur le parcours Ardennes, 321 m D+, NP 223 W,
+    moyenne 218 W (778 kJ), soit 70-72 % du FTP.
+    20/12, 45 min convenues en Z1 stricte (170-185 W, FC <= 140, aucune
+    relance) : 1h00 sur Hudayriyat Ascend, 234 m D+, NP 222 W, moyenne
+    216 W (784 kJ), effort relatif Strava 76.
+    Les deux séances sont la même : haut de la Z2 (174-233 W), 30 à 35 W
+    au-dessus de la fourchette convenue, sur des parcours à bosses où le
+    simulateur fait appuyer, et le 20/12 un tiers plus long qu'accordé.
+    FC non visible. Ce ne sont pas des séances dures, mais ce n'est pas
+    la Z1 accordée : le parcours et l'envie ont décidé à la place de la
+    consigne, comme sur les allers du matin. Deux valeurs du suivi quotidien
     étaient provisoires et ont bougé après resynchronisation : FC repos du
     14/12 57 -> 55, du 19/12 58 -> 50. Les moyennes ci-dessous utilisent
     les valeurs définitives.
@@ -411,8 +416,12 @@ analyse_coach:
     home trainers ont été demandés et cadrés le matin, avant de partir,
     pas décidés pendant la séance : c'est exactement ce que le bilan du
     bloc 3 demandait. Après trois semaines de plafonds dépassés, ça
-    compte. La réserve : le cadre posé n'a pas été tenu en watts le 18/12
-    (218 W de moyenne pour 170-185 W).
+    compte. La réserve est nette : les verdicts ont été tenus, pas le
+    cadre des séances accordées. Les deux home trainers, demandés en Z1,
+    ont été roulés en Z2 haute (216-218 W de moyenne pour 170-185 W), et
+    celui du 20/12 a duré 60 min pour 45. Une séance négociée le matin ne
+    vaut que si sa fourchette est tenue ; sinon la négociation devient le
+    nouveau dépassement de plafond.
 
     UN POINT RESTE OUVERT : LES ALLERS DU MATIN. Plafond FC 145, aucune
     bosse appuyée. Aller du mardi : FC moyenne 142, max 167, 21 min au
@@ -455,7 +464,9 @@ analyse_coach:
        corps 30 min, sans jambes. Mercredi 23 : gainage et mobilité.
     3. Pas de vélo en W52, comme validé le 13/12. Le home trainer ne
        s'ajoute pas : il peut seulement remplacer un footing, même durée,
-       Z1, si les tendons tirent, et après accord du matin.
+       si les tendons tirent, et après accord du matin. Alors mode ERG à
+       watts fixes (170-185 W), parcours plat, durée accordée = durée
+       maximale.
     4. Critère de sortie relu chaque matin, au plus tôt atteint le 24/12.
        Atteint avant le 02/01 : bloc 4 le 28/12 et test des 09-10/01
        maintenus. Pas atteint : décision avec toi au bilan W52 (27/12),
