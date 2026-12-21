@@ -8,26 +8,26 @@ du: 2026-12-14
 au: 2026-12-20
 
 mesures:
-  maj: '2026-12-14'
-  ctl_fin: 73.0
-  atl_fin: 82.3
-  tsb_fin: -9.3
-  ramp_rate: 1.3970108
-  charge_totale: 0
-  heures: 0.0
-  distance_km: 0
-  denivele_m: 0
-  seances: 0
-  sommeil_moyen_h: 8.2
-  hrv_moyenne: 45.0
-  fc_repos_moyenne: 57.0
+  maj: '2026-12-21'
+  ctl_fin: 69.2
+  atl_fin: 59.3
+  tsb_fin: 10.0
+  ramp_rate: -5.5091476
+  charge_totale: 168
+  heures: 5.1
+  distance_km: 112
+  denivele_m: 777
+  seances: 9
+  sommeil_moyen_h: 8.1
+  hrv_moyenne: 51.9
+  fc_repos_moyenne: 53.7
 
 # saisie manuelle
 ressenti:
-  global:
-  jambes:
-  motivation:
-  sommeil:
+  global: premiere semaine d'assimilation avec des stats de santé qui enfin remonte bien.
+  jambes: sur le VT mardi et mercredi vraiment pas de jambes mais je pense que c'est normal vu la charge des dernieres semaines. Sur le HT vendredi et dimanche c'etait mieux.
+  motivation: Tres bonne la on est lundi 21 et j'ai deja envie de rouler
+  sommeil: vendredi et samedi pas super mais couché tard avec des fins de restau a 23h
   seances_manquees: []
   imprevus:
   notes:
@@ -37,45 +37,69 @@ adaptations: []
 suivi_quotidien:
   - date: '2026-12-14'
     moment: matin
-    nuit: {sommeil_h: 8.23, score: 69, vfc_ms: 45, vfc_moy7: 48.9, fc_repos: 57, fc_repos_moy7: 57.6}
+    nuit: {sommeil_h: 8.23, score: 69, vfc_ms: 45, vfc_moy7: 48.9, fc_repos: 57, 
+        fc_repos_moy7: 57.6}
     charge: {ctl: 73.0, atl: 82.3, tsb: -9.3}
     seance_prevue: "Assimilation S1 lundi 14 : repos complet (auto-école)"
     verdict: orange
     consigne: >
-      Nuit de 8h14 (synchronisée 08h50), score 69 (juste sous 70, mais 74 hier : pas deux
-      nuits de suite), FC repos 57 (59 hier, sous le seuil de 58 pour la première fois depuis
-      vendredi), VFC 45 ms (-8 % vs 48,9, au-dessus du plancher de 42). Aucun veto franchi,
-      mais rien n'est revenu non plus : le critère de sortie (FC repos <= 55, VFC >= 52, score
-      >= 75 sur trois matins) est loin. Charge des 3 derniers jours 413 TSS (111, 95, 205),
-      TSB -9 : c'est le moment de l'assimilation, pas de la reprise. Aujourd'hui : repos
-      complet, ni vélo ni renfo, auto-école comme prévu, repas du soir tôt, coucher tôt.
-      Mardi : vélotaf Z1 (FC <= 145, aucune bosse appuyée) seulement si aucun symptôme, FC
-      repos <= 57 et VFC >= 45 demain matin ; sinon autre transport, sans remplacement. Les
-      valeurs d'aujourd'hui sont pile sur la limite : à la moindre dégradation, pas de vélo.
+      Nuit de 8h14 (synchronisée 08h50), score 69 (juste sous 70, mais 74 hier : pas
+      deux
+      nuits de suite), FC repos 57 (59 hier, sous le seuil de 58 pour la première
+      fois depuis
+      vendredi), VFC 45 ms (-8 % vs 48,9, au-dessus du plancher de 42). Aucun veto
+      franchi,
+      mais rien n'est revenu non plus : le critère de sortie (FC repos <= 55, VFC
+      >= 52, score
+      >= 75 sur trois matins) est loin. Charge des 3 derniers jours 413 TSS (111,
+      95, 205),
+      TSB -9 : c'est le moment de l'assimilation, pas de la reprise. Aujourd'hui :
+      repos
+      complet, ni vélo ni renfo, auto-école comme prévu, repas du soir tôt, coucher
+      tôt.
+      Mardi : vélotaf Z1 (FC <= 145, aucune bosse appuyée) seulement si aucun symptôme,
+      FC
+      repos <= 57 et VFC >= 45 demain matin ; sinon autre transport, sans remplacement.
+      Les
+      valeurs d'aujourd'hui sont pile sur la limite : à la moindre dégradation, pas
+      de vélo.
       Rien modifié sur Intervals.
     ressenti_cyril:
 
   - date: '2026-12-15'
     moment: matin
-    nuit: {sommeil_h: 7.99, score: 83, vfc_ms: 57, vfc_moy7: 46.3, fc_repos: 55, fc_repos_moy7: 57.3}
+    nuit: {sommeil_h: 7.99, score: 83, vfc_ms: 57, vfc_moy7: 46.3, fc_repos: 55, 
+        fc_repos_moy7: 57.3}
     charge: {ctl: 72.4, atl: 77.9, tsb: -5.5}
-    seance_prevue: "Vélotaf mardi Z1 (FC <= 145, aucune bosse appuyée), seulement si aucun symptôme, FC repos <= 57 et VFC >= 45"
+    seance_prevue: "Vélotaf mardi Z1 (FC <= 145, aucune bosse appuyée), seulement
+      si aucun symptôme, FC repos <= 57 et VFC >= 45"
     verdict: vert
     consigne: >
       Nuit de 8h00 (synchronisée 09h03), score 83 (69 hier), FC repos 55 (57 en moyenne
-      sur 7 jours), VFC 57 ms (+24 % vs 46,3) : les deux conditions du vélotaf sont tenues
-      avec de la marge, aucun veto franchi. C'est le premier matin qui coche le critère de
-      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; il en faut trois de suite, donc un
-      seul matin ne change rien au plan : la VFC rebondit parfois d'un coup après un repos
-      complet, on attend de la voir tenir. L'aller de 7h19 est déjà fait (1h15, 27,8 km,
-      249 m D+, 49 TSS, FC moyenne 142, FC max 167) : la moyenne est pile sous le plafond de
+      sur 7 jours), VFC 57 ms (+24 % vs 46,3) : les deux conditions du vélotaf sont
+      tenues
+      avec de la marge, aucun veto franchi. C'est le premier matin qui coche le critère
+      de
+      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; il en faut trois de suite,
+      donc un
+      seul matin ne change rien au plan : la VFC rebondit parfois d'un coup après
+      un repos
+      complet, on attend de la voir tenir. L'aller de 7h19 est déjà fait (1h15, 27,8
+      km,
+      249 m D+, 49 TSS, FC moyenne 142, FC max 167) : la moyenne est pile sous le
+      plafond de
       145 et le pic à 167 montre au moins une bosse appuyée, ce que la consigne interdisait.
-      Pas grave ce matin, mais pour le retour : Z1 stricte, FC <= 145 en continu, tu marches
-      ou tu passes en petit braquet dans les bosses. Charge des 3 derniers jours 254 TSS
-      (205, 0, 49), TSB -5 : l'assimilation fonctionne, ne la gâche pas. Le FC repos du 14/12
+      Pas grave ce matin, mais pour le retour : Z1 stricte, FC <= 145 en continu,
+      tu marches
+      ou tu passes en petit braquet dans les bosses. Charge des 3 derniers jours 254
+      TSS
+      (205, 0, 49), TSB -5 : l'assimilation fonctionne, ne la gâche pas. Le FC repos
+      du 14/12
       est passé de 57 à 55 après la synchronisation complète de la nuit (valeur provisoire
-      ce matin-là). Mercredi : même règle, pas de renfo bas du corps le soir. Aucun symptôme
-      remonté : si nez, gorge ou courbatures ce soir, tu arrêtes tout. Rien modifié sur
+      ce matin-là). Mercredi : même règle, pas de renfo bas du corps le soir. Aucun
+      symptôme
+      remonté : si nez, gorge ou courbatures ce soir, tu arrêtes tout. Rien modifié
+      sur
       Intervals.
     ressenti_cyril: >
       15/12 matin, réponse à la routine : jambes pas bonnes sur le vélotaf, jugé normal
@@ -83,151 +107,362 @@ suivi_quotidien:
 
   - date: '2026-12-16'
     moment: matin
-    nuit: {sommeil_h: 7.43, score: 75, vfc_ms: 49, vfc_moy7: 46.1, fc_repos: 56, fc_repos_moy7: 57.3}
+    nuit: {sommeil_h: 7.43, score: 75, vfc_ms: 49, vfc_moy7: 46.1, fc_repos: 56, 
+        fc_repos_moy7: 57.3}
     charge: {ctl: 72.7, atl: 77.9, tsb: -5.3}
-    seance_prevue: "Vélotaf mercredi Z1 (FC <= 145, aucune bosse appuyée), seulement si aucun symptôme, FC repos <= 57 et VFC >= 45 ; pas de renfo jambes ce soir"
+    seance_prevue: "Vélotaf mercredi Z1 (FC <= 145, aucune bosse appuyée), seulement
+      si aucun symptôme, FC repos <= 57 et VFC >= 45 ; pas de renfo jambes ce soir"
     verdict: vert
     consigne: >
-      Nuit de 7h26, score 75 (83 hier), FC repos 56 (55 hier, 57,3 en moyenne sur 7 jours),
-      VFC 49 ms (57 hier, +6 % vs 46,1, au-dessus du plancher de 42). Aucun veto franchi, et
-      les deux conditions du vélotaf tiennent (FC repos <= 57, VFC >= 45) : séance maintenue.
-      Le critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 trois matins de suite) est
-      rompu ce matin (56 et 49) : le pic de VFC d'hier était un rebond isolé, comme prévu, donc
+      Nuit de 7h26, score 75 (83 hier), FC repos 56 (55 hier, 57,3 en moyenne sur
+      7 jours),
+      VFC 49 ms (57 hier, +6 % vs 46,1, au-dessus du plancher de 42). Aucun veto franchi,
+      et
+      les deux conditions du vélotaf tiennent (FC repos <= 57, VFC >= 45) : séance
+      maintenue.
+      Le critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 trois matins de
+      suite) est
+      rompu ce matin (56 et 49) : le pic de VFC d'hier était un rebond isolé, comme
+      prévu, donc
       aucune montée en charge ne se décide sur lui et la reprise du vélo reste conditionnelle
-      au contrôle du 20/12. Charge des 3 derniers jours 132 TSS (0, 85, 47), TSB -5 : bien
-      assimilé, ne le gâche pas. L'aller de 7h16 est fait (1h13, FC moyenne 144, FC max 169 :
-      encore un pic au-dessus du plafond de 145 ; hier le retour est monté à 177). Pour le
-      retour de ce soir : Z1 stricte, FC <= 145 en continu, petit braquet ou à pied dans les
-      bosses, aucune relance. C'est une séance de récupération, pas un test. Pas de renfo
+      au contrôle du 20/12. Charge des 3 derniers jours 132 TSS (0, 85, 47), TSB -5
+      : bien
+      assimilé, ne le gâche pas. L'aller de 7h16 est fait (1h13, FC moyenne 144, FC
+      max 169 :
+      encore un pic au-dessus du plafond de 145 ; hier le retour est monté à 177).
+      Pour le
+      retour de ce soir : Z1 stricte, FC <= 145 en continu, petit braquet ou à pied
+      dans les
+      bosses, aucune relance. C'est une séance de récupération, pas un test. Pas de
+      renfo
       jambes ce soir. Si nez, gorge, courbatures ou frissons : tu arrêtes tout. Demain
       jeudi : repos vélo (auto-école, départ à Paris). Rien modifié sur Intervals.
     ressenti_cyril:
 
   - date: '2026-12-17'
     moment: matin
-    nuit: {sommeil_h: 7.88, score: 84, vfc_ms: 54, vfc_moy7: 47.0, fc_repos: 54, fc_repos_moy7: 57.0}
+    nuit: {sommeil_h: 7.88, score: 84, vfc_ms: 54, vfc_moy7: 47.0, fc_repos: 54, 
+        fc_repos_moy7: 57.0}
     charge: {ctl: 71.7, atl: 71.8, tsb: -0.1}
-    seance_prevue: "Repos vélo (auto-école, départ à Paris) ; renfo posture 30 min sans jambes"
+    seance_prevue: "Repos vélo (auto-école, départ à Paris) ; renfo posture 30 min
+      sans jambes"
     verdict: vert
     consigne: >
-      Nuit de 7h53, score 84 (75 hier), FC repos 54 (57,0 en moyenne sur 7 jours), VFC 54 ms
-      (+15 % vs 47,0) : aucun veto franchi, c'est la meilleure nuit de la semaine. Le critère
-      de sortie (FC repos <= 55, VFC >= 52, score >= 75) est tenu ce matin, mais c'est un seul
-      matin sur les trois requis (hier 56 et 49, rompu) : le pic de VFC du 15/12 s'est dégonflé
-      en 24 h, on attend de voir celui-ci tenir avant de parler de reprise. Charge des 3
-      derniers jours 165 TSS (0, 85, 80), TSB à 0 : l'assimilation a fait son travail. Hier,
-      les deux retours (FC moyenne 128, max 154 le soir) étaient enfin en Z1 ; les allers du
-      matin restent au-dessus du plafond de 145 (pics à 167-169). Aujourd'hui : pas de vélo, le
-      renfo posture (18 min, FC moyenne 96, 3 TSS) est déjà fait, rien à rajouter, aucune
-      jambe. Vendredi (home trainer 2h Z2) reste conditionné à FC repos <= 56 et VFC >= 50 au
-      réveil : si tu pars à Paris, c'est la même règle, sinon marche ou 1h Z1. Si nez, gorge,
+      Nuit de 7h53, score 84 (75 hier), FC repos 54 (57,0 en moyenne sur 7 jours),
+      VFC 54 ms
+      (+15 % vs 47,0) : aucun veto franchi, c'est la meilleure nuit de la semaine.
+      Le critère
+      de sortie (FC repos <= 55, VFC >= 52, score >= 75) est tenu ce matin, mais c'est
+      un seul
+      matin sur les trois requis (hier 56 et 49, rompu) : le pic de VFC du 15/12 s'est
+      dégonflé
+      en 24 h, on attend de voir celui-ci tenir avant de parler de reprise. Charge
+      des 3
+      derniers jours 165 TSS (0, 85, 80), TSB à 0 : l'assimilation a fait son travail.
+      Hier,
+      les deux retours (FC moyenne 128, max 154 le soir) étaient enfin en Z1 ; les
+      allers du
+      matin restent au-dessus du plafond de 145 (pics à 167-169). Aujourd'hui : pas
+      de vélo, le
+      renfo posture (18 min, FC moyenne 96, 3 TSS) est déjà fait, rien à rajouter,
+      aucune
+      jambe. Vendredi (home trainer 2h Z2) reste conditionné à FC repos <= 56 et VFC
+      >= 50 au
+      réveil : si tu pars à Paris, c'est la même règle, sinon marche ou 1h Z1. Si
+      nez, gorge,
       courbatures ou frissons : tu arrêtes tout. Rien modifié sur Intervals.
     ressenti_cyril:
 
   - date: '2026-12-18'
     moment: matin
-    nuit: {sommeil_h: 8.39, score: 80, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 57, fc_repos_moy7: 56.6}
+    nuit: {sommeil_h: 8.39, score: 80, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 57, 
+        fc_repos_moy7: 56.6}
     charge: {ctl: 71.9, atl: 72.7, tsb: -0.8}
-    seance_prevue: "Home trainer 2h Z2 basse (FC <= 145), seulement si FC repos <= 56 et VFC >= 50 ; 1h Z1 si une seule des deux tient ; repos sinon"
+    seance_prevue: "Home trainer 2h Z2 basse (FC <= 145), seulement si FC repos <=
+      56 et VFC >= 50 ; 1h Z1 si une seule des deux tient ; repos sinon"
     verdict: orange
     consigne: >
-      Nuit de 7h38, score 79 (84 hier), FC repos 57 (54 hier, 56,6 en moyenne sur 7 jours),
-      VFC 43 ms (54 hier, -10 % vs 47,6, juste au-dessus du plancher de 42). Aucun veto
-      franchi (FC repos < 58, VFC >= 42, score >= 70, aucun symptôme remonté), mais les
-      deux conditions du home trainer sont rompues (57 > 56 et 43 < 50) : la règle posée
-      pour aujourd'hui donne repos vélo. Pas de 2h Z2, pas de 1h Z1 : tu marches 30-45 min
-      si l'envie y est, rien d'autre. Lecture : la VFC fait le yo-yo depuis lundi (45, 57,
-      49, 54, 43) et le critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 trois
-      matins de suite) n'a toujours pas tenu deux matins d'affilée ; un creux isolé après
-      une bonne nuit se lit comme tel (voyage, lever tôt, repas tardif ?), mais on ne le
+      Nuit de 7h38, score 79 (84 hier), FC repos 57 (54 hier, 56,6 en moyenne sur
+      7 jours),
+      VFC 43 ms (54 hier, -10 % vs 47,6, juste au-dessus du plancher de 42). Aucun
+      veto
+      franchi (FC repos < 58, VFC >= 42, score >= 70, aucun symptôme remonté), mais
+      les
+      deux conditions du home trainer sont rompues (57 > 56 et 43 < 50) : la règle
+      posée
+      pour aujourd'hui donne repos vélo. Pas de 2h Z2, pas de 1h Z1 : tu marches 30-45
+      min
+      si l'envie y est, rien d'autre. Lecture : la VFC fait le yo-yo depuis lundi
+      (45, 57,
+      49, 54, 43) et le critère de sortie (FC repos <= 55, VFC >= 52, score >= 75
+      trois
+      matins de suite) n'a toujours pas tenu deux matins d'affilée ; un creux isolé
+      après
+      une bonne nuit se lit comme tel (voyage, lever tôt, repas tardif ?), mais on
+      ne le
       force pas. Charge des 3 derniers jours 83 TSS (80, 3, 0), TSB -1 : la fatigue
-      aiguë est soldée, ce n'est pas un problème de charge. Si demain matin la FC repos
-      est >= 58 ou la VFC < 42, c'est le deuxième matin de suite : veto, repos complet. Le
+      aiguë est soldée, ce n'est pas un problème de charge. Si demain matin la FC
+      repos
+      est >= 58 ou la VFC < 42, c'est le deuxième matin de suite : veto, repos complet.
+      Le
       footing de samedi (45-60 min, plat, FC <= 150) reste conditionné aux mêmes valeurs
-      que le home trainer ; à défaut, marche. Si nez, gorge, courbatures ou frissons : tu
-      arrêtes tout. Valeurs lues à 09h, avant synchronisation éventuellement complète : si
+      que le home trainer ; à défaut, marche. Si nez, gorge, courbatures ou frissons
+      : tu
+      arrêtes tout. Valeurs lues à 09h, avant synchronisation éventuellement complète
+      : si
       elles bougent d'ici ce midi, dis-le-moi. Rien modifié sur Intervals.
-      Mise à jour 09h18 : après rendormissement, nuit resynchronisée à 8h23, score 80 ;
+      Mise à jour 09h18 : après rendormissement, nuit resynchronisée à 8h23, score
+      80 ;
       FC repos 57 et VFC 43 inchangées, verdict maintenu.
     ressenti_cyril: >
       18/12 matin, réponse à la routine : rendormi jusqu'à 9h15.
-      Cause probable du creux : veille dans le train, soirée cérémonie de diplôme et repas fini
-      à 23h. Décide de faire un peu de home trainer. Décision coach avec lui : 1h max Z1-Z2
-      (170-185 W, FC <= 140, ventilateur), aucune intensité, arrêt si dérive FC ou symptôme ;
-      écart assumé à la règle écrite (repos si les deux conditions sont rompues) car cause
-      Précision de Cyril : alcool la veille. Creux FC repos 57 / VFC 43 attribué à la soirée
+      Cause probable du creux : veille dans le train, soirée cérémonie de diplôme
+      et repas fini
+      à 23h. Décide de faire un peu de home trainer. Décision coach avec lui : 1h
+      max Z1-Z2
+      (170-185 W, FC <= 140, ventilateur), aucune intensité, arrêt si dérive FC ou
+      symptôme ;
+      écart assumé à la règle écrite (repos si les deux conditions sont rompues) car
+      cause
+      Précision de Cyril : alcool la veille. Creux FC repos 57 / VFC 43 attribué à
+      la soirée
       (alcool, repas à 23h, journée de train) ; ne pas s'en servir pour juger la reprise.
-      Hydratation avant et pendant le home trainer. Soir du 18/12 : restau à 21h, deuxième soirée
-      tardive de suite. Le réveil du 19/12 ne sera pas un test propre : footing de samedi
-      remplacé par une marche si FC repos >= 57 ou VFC < 50 ; contrôle du critère de sortie
-      reporté au réveil du 20/12 (samedi soir calme). Home trainer plutôt tôt, repas léger.
-      connue et aucun veto franchi. Footing de samedi inchangé : FC repos <= 56 et VFC >= 50.
+      Hydratation avant et pendant le home trainer. Soir du 18/12 : restau à 21h,
+      deuxième soirée
+      tardive de suite. Le réveil du 19/12 ne sera pas un test propre : footing de
+      samedi
+      remplacé par une marche si FC repos >= 57 ou VFC < 50 ; contrôle du critère
+      de sortie
+      reporté au réveil du 20/12 (samedi soir calme). Home trainer plutôt tôt, repas
+      léger.
+      connue et aucun veto franchi. Footing de samedi inchangé : FC repos <= 56 et
+      VFC >= 50.
 
   - date: '2026-12-19'
     moment: matin
-    nuit: {sommeil_h: 8.0, score: 71, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 58, fc_repos_moy7: 56.6}
+    nuit: {sommeil_h: 8.0, score: 71, vfc_ms: 43, vfc_moy7: 47.6, fc_repos: 58, 
+        fc_repos_moy7: 56.6}
     charge: {ctl: 70.5, atl: 65.2, tsb: 5.3}
-    seance_prevue: "Footing 45-60 min, plat, FC <= 150, seulement si FC repos <= 56 et VFC >= 50 (décision du 18/12 : marche si FC repos >= 57 ou VFC < 50) ; première course depuis le 19/11"
+    seance_prevue: "Footing 45-60 min, plat, FC <= 150, seulement si FC repos <= 56
+      et VFC >= 50 (décision du 18/12 : marche si FC repos >= 57 ou VFC < 50) ; première
+      course depuis le 19/11"
     verdict: rouge
     consigne: >
-      Nuit synchronisée (lue à 09h47) : 8h00, score 71 (80 hier), FC repos 58 (57 hier, 56,6
-      en moyenne sur 7 jours), VFC 43 ms (43 hier, -10 % vs 47,6). Ce n'est pas un test propre
-      (alcool jeudi, deuxième soirée tardive de suite hier) et le veto formel (deux matins de
-      suite à FC repos >= 58, VFC < 42 ou score < 70) n'est pas encore franchi : 57 puis 58,
-      43 puis 43, 80 puis 71. Mais la règle posée hier pour ce matin est claire (FC repos >=
-      58 = repos complet) et deux matins dégradés d'affilée, FC repos qui monte, score qui
-      baisse, c'est exactement le profil où on ne force pas : pas de footing, pas de marche
-      rapide, repos complet. Charge sans objet (TSB +5, 83 TSS sur 3 jours) : ce n'est pas la
-      fatigue du bloc, c'est la récupération qui ne se reconstitue pas. Aujourd'hui : rien,
-      repas léger tôt ce soir, pas d'alcool, coucher tôt. Si nez, gorge, courbatures ou
-      frissons : tu me le dis tout de suite. Demain matin (20/12) : contrôle du critère de
-      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; si FC repos >= 58 ou VFC < 42 une
+      Nuit synchronisée (lue à 09h47) : 8h00, score 71 (80 hier), FC repos 58 (57
+      hier, 56,6
+      en moyenne sur 7 jours), VFC 43 ms (43 hier, -10 % vs 47,6). Ce n'est pas un
+      test propre
+      (alcool jeudi, deuxième soirée tardive de suite hier) et le veto formel (deux
+      matins de
+      suite à FC repos >= 58, VFC < 42 ou score < 70) n'est pas encore franchi : 57
+      puis 58,
+      43 puis 43, 80 puis 71. Mais la règle posée hier pour ce matin est claire (FC
+      repos >=
+      58 = repos complet) et deux matins dégradés d'affilée, FC repos qui monte, score
+      qui
+      baisse, c'est exactement le profil où on ne force pas : pas de footing, pas
+      de marche
+      rapide, repos complet. Charge sans objet (TSB +5, 83 TSS sur 3 jours) : ce n'est
+      pas la
+      fatigue du bloc, c'est la récupération qui ne se reconstitue pas. Aujourd'hui
+      : rien,
+      repas léger tôt ce soir, pas d'alcool, coucher tôt. Si nez, gorge, courbatures
+      ou
+      frissons : tu me le dis tout de suite. Demain matin (20/12) : contrôle du critère
+      de
+      sortie (FC repos <= 55, VFC >= 52, score >= 75) ; si FC repos >= 58 ou VFC <
+      42 une
       deuxième fois, c'est veto ferme et on reporte la reprise. Rien modifié sur Intervals.
     ressenti_cyril: >
-      19/12 matin, réponse à la routine : couché à 1h, restau fini à 23h39, repas copieux.
-      Cause connue du creux (FC repos 58 / VFC 43) : coucher tardif, gros repas tard, après
+      19/12 matin, réponse à la routine : couché à 1h, restau fini à 23h39, repas
+      copieux.
+      Cause connue du creux (FC repos 58 / VFC 43) : coucher tardif, gros repas tard,
+      après
       l'alcool de jeudi. Lecture coach : creux d'origine comportementale, pas un signal
-      infectieux ; aucun symptôme remonté. Verdict rouge maintenu pour le footing (première
-      course depuis un mois sur une nuit pareille, non) ; marche tranquille permise si envie.
+      infectieux ; aucun symptôme remonté. Verdict rouge maintenu pour le footing
+      (première
+      course depuis un mois sur une nuit pareille, non) ; marche tranquille permise
+      si envie.
       Contrôle du critère de sortie au réveil du 20/12.
-      19/12 matin, 2e message : se sent reposé au réveil ; dort à Paris dans le même lit que
-      son frère, qui le réveille souvent (facteur de bruit sur sommeil, VFC et FC repos, en
-      plus du coucher tardif). Lecture coach : ressenti bon et causes identifiées, mais deux
-      matins de mesures dégradées : footing toujours reporté, décision au réveil du 20/12 ;
+      19/12 matin, 2e message : se sent reposé au réveil ; dort à Paris dans le même
+      lit que
+      son frère, qui le réveille souvent (facteur de bruit sur sommeil, VFC et FC
+      repos, en
+      plus du coucher tardif). Lecture coach : ressenti bon et causes identifiées,
+      mais deux
+      matins de mesures dégradées : footing toujours reporté, décision au réveil du
+      20/12 ;
       les valeurs de séjour à Paris se lisent avec cette réserve.
 
   - date: '2026-12-20'
     moment: matin
-    nuit: {sommeil_h: 8.91, score: 90, vfc_ms: 72, vfc_moy7: 47.9, fc_repos: 49, fc_repos_moy7: 55.1}
+    nuit: {sommeil_h: 8.91, score: 90, vfc_ms: 72, vfc_moy7: 47.9, fc_repos: 49, 
+        fc_repos_moy7: 55.1}
     charge: {ctl: 68.0, atl: 52.4, tsb: 15.6}
-    seance_prevue: "Repos vélo et course ; renfo gainage et mobilité 30 min sans jambes ; contrôle du critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 sur trois matins)"
+    seance_prevue: "Repos vélo et course ; renfo gainage et mobilité 30 min sans jambes
+      ; contrôle du critère de sortie (FC repos <= 55, VFC >= 52, score >= 75 sur
+      trois matins)"
     verdict: vert
     consigne: >
-      Nuit de 8h55, score 90 (71 hier), FC repos 49 (55,1 en moyenne sur 7 jours), VFC 72 ms
+      Nuit de 8h55, score 90 (71 hier), FC repos 49 (55,1 en moyenne sur 7 jours),
+      VFC 72 ms
       (+50 % vs 47,9), synchronisation complète à 08h44. Aucun veto : c'est la meilleure
-      nuit depuis le début de la période, et la FC repos du 19/12 est redescendue à 50 après
-      resynchronisation (58 lu à 09h47 hier : valeur provisoire, le verdict rouge d'hier
-      reposait dessus). Le séjour à Paris, le coucher tôt et l'absence d'alcool ont fait leur
-      travail : la récupération était bien comportementale. Mais le critère de sortie exige
-      trois matins de suite : ce matin le coche, hier (VFC 43) non, donc 1 sur 3. Le pic de
-      VFC du 15/12 (57) s'est dégonflé en 24 h : un rebond isolé, même spectaculaire, ne
-      décide rien. Conséquence prévue au plan : critère non atteint, donc footings de 30-45 min
-      en Z1 sur la S2, et le test des 09-10/01 reste lié à la reprise du bloc 4 (à rediscuter
-      avec toi). Charge sans objet (TSB +16, 0 TSS sur 3 jours). Aujourd'hui : repos vélo et
-      course, renfo gainage et mobilité 30 min sans jambes (maintenu), marche libre. Pas de
-      footing de rattrapage parce que tu te sens bien : c'est exactement l'illusion du tout
-      va bien. Lundi 21 : footing 30-45 min Z1 (FC <= 145), seulement si la FC repos reste
-      <= 55 et la VFC >= 45 et aucun symptôme. Coucher tôt ce soir. Rien modifié sur Intervals.
+      nuit depuis le début de la période, et la FC repos du 19/12 est redescendue
+      à 50 après
+      resynchronisation (58 lu à 09h47 hier : valeur provisoire, le verdict rouge
+      d'hier
+      reposait dessus). Le séjour à Paris, le coucher tôt et l'absence d'alcool ont
+      fait leur
+      travail : la récupération était bien comportementale. Mais le critère de sortie
+      exige
+      trois matins de suite : ce matin le coche, hier (VFC 43) non, donc 1 sur 3.
+      Le pic de
+      VFC du 15/12 (57) s'est dégonflé en 24 h : un rebond isolé, même spectaculaire,
+      ne
+      décide rien. Conséquence prévue au plan : critère non atteint, donc footings
+      de 30-45 min
+      en Z1 sur la S2, et le test des 09-10/01 reste lié à la reprise du bloc 4 (à
+      rediscuter
+      avec toi). Charge sans objet (TSB +16, 0 TSS sur 3 jours). Aujourd'hui : repos
+      vélo et
+      course, renfo gainage et mobilité 30 min sans jambes (maintenu), marche libre.
+      Pas de
+      footing de rattrapage parce que tu te sens bien : c'est exactement l'illusion
+      du tout
+      va bien. Lundi 21 : footing 30-45 min Z1 (FC <= 145), seulement si la FC repos
+      reste
+      <= 55 et la VFC >= 45 et aucun symptôme. Coucher tôt ce soir. Rien modifié sur
+      Intervals.
     ressenti_cyril: >
-      20/12 matin, réponse à la routine : n'a rien fait que se reposer, surpris par les bons
-      chiffres ; demande 45 min de home trainer « pour ne pas ramollir ». Décision coach avec
-      lui : accordé, Z1 stricte (170-185 W, FC <= 140, ventilateur), aucune relance, arrêt au
-      moindre symptôme ou si la FC dérive. Écart assumé au repos vélo écrit ce matin : aucun
-      veto, nuit complète synchronisée, le plan autorise Z1-Z2 libre et courte tant que le
-      critère de sortie n'est pas atteint. Ne change pas le verdict sur la reprise (1 matin
+      20/12 matin, réponse à la routine : n'a rien fait que se reposer, surpris par
+      les bons
+      chiffres ; demande 45 min de home trainer « pour ne pas ramollir ». Décision
+      coach avec
+      lui : accordé, Z1 stricte (170-185 W, FC <= 140, ventilateur), aucune relance,
+      arrêt au
+      moindre symptôme ou si la FC dérive. Écart assumé au repos vélo écrit ce matin
+      : aucun
+      veto, nuit complète synchronisée, le plan autorise Z1-Z2 libre et courte tant
+      que le
+      critère de sortie n'est pas atteint. Ne change pas le verdict sur la reprise
+      (1 matin
       sur 3).
 
 analyse_coach:
-  maj:
-  synthese:
-  decision:
+  maj: '2026-12-21'
+  synthese: >
+    BILAN W51 (14/12-20/12), S1 DE LA PÉRIODE ASSIMILATION-FETES, HORS
+    BLOC : L'ASSIMILATION A FAIT SON TRAVAIL, LA RÉCUPÉRATION N'EST PAS
+    ENCORE VALIDÉE. 4 vélotafs (4h46, 112 km, 777 m D+, 165 TSS), 18 min de
+    renfo, 2 home trainers en Z1 (18 et 20/12, accordés le matin même).
+    CTL 74,8 -> 69,2 (-7 %), ATL 95,0 -> 59,3, TSB -20,2 -> +10,0, Ramp
+    Rate -5,5. La fatigue aiguë du bloc 3 est soldée ; la perte de CTL est
+    celle d'une vraie semaine de récupération, rien d'anormal.
+
+    DONNÉES INCOMPLÈTES. Les deux home trainers sont arrivés dans
+    Intervals par Strava, que l'API ne lit pas : durée, watts et FC
+    invisibles, et absents des mesures (heures et TSS sous-estimés
+    d'environ 1h45 et 60-80 TSS). Leur intensité n'est pas vérifiable ;
+    je m'appuie sur ce que tu en as dit. Deux valeurs du suivi quotidien
+    étaient provisoires et ont bougé après resynchronisation : FC repos du
+    14/12 57 -> 55, du 19/12 58 -> 50. Les moyennes ci-dessous utilisent
+    les valeurs définitives.
+
+    SANTÉ, LE REDRESSEMENT EST NET MAIS PAS STABLE. Pas un seul symptôme
+    de la semaine : le scénario du virus déclaré (issue a du pari) est
+    écarté.
+    FC repos 55, 55, 56, 54, 57, 50, 49 : moyenne 53,7 contre 57,6 en W50,
+    revenue au niveau de la W49 (53,9). Sous 55 depuis le 17/12, sauf le
+    18/12 au lendemain de l'alcool.
+    VFC 45, 57, 49, 54, 43, 43, 72 : moyenne 51,9 contre 48,9 en W50, mais
+    encore 12 % sous la ligne de novembre (59 du 23/11 au 03/12). Elle fait
+    le yo-yo : jamais deux matins de suite au-dessus de 52.
+    Score de sommeil 69, 83, 75, 84, 80, 71, 90 : moyenne 79 contre 70 en
+    W50 (83 en W49), pour 8,1 h de lit. Le sommeil redevient réparateur.
+    Critère de sortie (FC repos <= 55, VFC >= 52, score >= 75, trois
+    matins de suite) : coché les 15, 17 et 20/12, jamais deux jours
+    d'affilée, et rompu ce matin 21/12 (VFC 50). Non atteint.
+
+    LE RÉSULTAT DU PARI DU 13/12. Pas de virus. La FC repos est revenue en
+    4 jours (issue c) ; la VFC n'est pas revenue en 7 jours (issue b). La
+    lecture est brouillée par Paris : alcool le 17, deux restaurants
+    finis à 23h et 23h39, coucher à 1h, lit partagé avec ton frère. Les
+    deux matins dégradés (18 et 19/12) suivent exactement ces soirées, et
+    le 20/12, après une soirée calme, donne la meilleure nuit de la
+    période (score 90, FC repos 49, VFC 72). Conclusion : l'organisme a
+    encaissé le pari sans tomber malade, mais il a eu besoin d'une
+    semaine entière, et la VFC reste le dernier indicateur à revenir. Un
+    seul cas, plutôt favorable : on n'en tire pas d'assouplissement du
+    veto chiffré, et la règle matin rouge = repos reste entière.
+
+    RESPECT DU PLAN, LA MEILLEURE SEMAINE DEPUIS LA W48. Lundi repos
+    complet, jeudi sans vélo : tenus. Vélotafs pris avec les conditions
+    du matin remplies. Footing de samedi supprimé sur verdict rouge,
+    accepté sans discussion : il l'aurait été de toute façon, la VFC de 43
+    était sous la condition de 50, quelle que soit la FC repos. Les deux
+    home trainers ont été demandés et cadrés le matin, avant de partir,
+    pas décidés pendant la séance : c'est exactement ce que le bilan du
+    bloc 3 demandait. Après trois semaines de plafonds dépassés, ça
+    compte.
+
+    UN POINT RESTE OUVERT : LES ALLERS DU MATIN. Plafond FC 145, aucune
+    bosse appuyée. Aller du mardi : FC moyenne 142, max 167, 21 min au
+    dessus de 155. Retour du mardi : max 177. Aller du mercredi : moyenne
+    144, max 169, 19 min au-dessus de 155. Les retours du mercredi et du
+    jeudi (FC moyenne 128, max 154) étaient enfin en Z1. Comme en W49 et
+    W50, c'est le trajet du matin, au froid et dans les bosses, qui sort
+    du cadre : ce n'est pas un accident, c'est un schéma.
+
+    RESSENTI. « Première semaine d'assimilation avec des stats de santé
+    qui enfin remontent », jambes absentes sur les vélotafs, mieux sur les
+    home trainers, motivation très bonne, déjà envie de rouler ce lundi.
+    Les jambes vides du début de semaine sont le signe normal d'une
+    décharge après un bloc ; leur retour en fin de semaine aussi. L'envie
+    de rouler est un bon signe, et c'est précisément le moment de ne pas
+    la dépenser : elle sert au bloc 4. Ton sommeil « pas super » vendredi
+    et samedi correspond aux deux soirées tardives, et les chiffres le
+    confirment.
+
+    CONTRAINTES. Repos : lundi complet, jeudi sans vélo, samedi sans
+    activité : conforme. Aucune séance dure. Vélotaf mardi et mercredi
+    faits. Course : 0 pour 60 min prévues (footing retiré sur verdict).
+    Renfo : 18 min pour 60 ; le gainage du dimanche n'apparaît pas dans
+    les données.
+
+    DONNÉES DATÉES. FTP 310 W déclaré le 12/09, plus de trois mois. Le
+    test 3' + 12' des 09-10/01 tranchera.
+  decision: >
+    W52 = S2 de l'assimilation (Paris, sans vélo), plan
+    blocs/assimilation-fetes.yaml jours 8 à 14. Le critère de sortie
+    n'est pas atteint au 20/12 : la règle écrite s'applique.
+    1. Course : toutes les sorties en footing de 30 à 45 min, Z1, FC <=
+       145, plat, allure conversation. Pas de lignes droites jeudi 24. La
+       sortie longue de samedi 26 est ramenée à 45 min ; le volume en
+       plus se fait en marche. Douleur de tendon (Achille, rotule, tibia)
+       = arrêt et marche. C'est la première course depuis le 19/11 : la
+       vraie contrainte de la semaine, ce sont les tendons, pas le cœur.
+    2. Renfo : mardi 22, pas de force bas du corps (le critère ne peut
+       pas être atteint avant le 24 au plus tôt) : posture et haut du
+       corps 30 min, sans jambes. Mercredi 23 : gainage et mobilité.
+    3. Pas de vélo en W52, comme validé le 13/12. Le home trainer ne
+       s'ajoute pas : il peut seulement remplacer un footing, même durée,
+       Z1, si les tendons tirent, et après accord du matin.
+    4. Critère de sortie relu chaque matin, au plus tôt atteint le 24/12.
+       Atteint avant le 02/01 : bloc 4 le 28/12 et test des 09-10/01
+       maintenus. Pas atteint : décision avec toi au bilan W52 (27/12),
+       sur la FC repos, la VFC moyenne 7 jours et le score de sommeil,
+       pas sur les sensations.
+    5. Les fêtes : rien n'est interdit, mais chaque soirée tardive coûte
+       le matin suivant, la semaine l'a montré deux fois. Après le
+       réveillon du 24, le footing de Noël passe à 30 min ou en
+       marche. Le matin qui suit une soirée tardive se lit avec réserve,
+       dans les deux sens.
+    6. Home trainer : connecter l'application directement à Intervals
+       (ou y charger le fichier FIT), pas par Strava. Sans ça, toutes les
+       séances d'intérieur du bloc 4 seront invisibles pour moi.
+    7. À trancher avant la construction du bloc 4, avec le point des
+       plafonds du bilan du bloc 3 : les allers du matin en vélotaf.
+       Proposition : plafond FC appliqué dans les bosses (petit braquet ou
+       pied à terre), et 10 min de mise en route très lente au départ par
+       le froid.
+    Rien modifié sur Intervals.
