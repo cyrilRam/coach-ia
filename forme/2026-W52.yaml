@@ -1,0 +1,64 @@
+# Une semaine = un fichier. Nommage en semaines ISO.
+# Section "mesures" : generee par scripts/weekly.py, ne pas editer a la main.
+# Section "ressenti" : saisie manuelle, l'agent n'y ecrit jamais.
+# Section "analyse_coach" : analyse hebdomadaire formulee par l'IA et conservee.
+
+semaine: 2026-W52
+du: 2026-12-21
+au: 2026-12-27
+
+mesures:
+  maj: '2026-12-21'
+  ctl_fin: 68.3
+  atl_fin: 55.4
+  tsb_fin: 12.9
+  ramp_rate: -4.6736755
+  charge_totale: 0
+  heures: 0.0
+  distance_km: 0
+  denivele_m: 0
+  seances: 0
+  sommeil_moyen_h:
+  hrv_moyenne:
+  fc_repos_moyenne: 58.0
+
+# saisie manuelle
+ressenti:
+  global:
+  jambes:
+  motivation:
+  sommeil:
+  seances_manquees: []
+  imprevus:
+  notes:
+
+adaptations: []
+
+suivi_quotidien:
+  - date: '2026-12-21'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 51.9, fc_repos: 58, fc_repos_moy7: 53.7}
+    charge: {ctl: 68.3, atl: 55.4, tsb: 12.9}
+    seance_prevue: "Footing 30-45 min Z1 (FC <= 145), plat, seulement si FC repos <= 55, VFC >= 45, aucun symptome (critere de sortie non atteint le 20/12 : 1 matin sur 3) ; premiere course depuis le 19/11"
+    verdict: orange
+    consigne: >
+      Nuit non synchronisee a 09h (duree 0, score et VFC absents) ; la FC repos de 58 est
+      une valeur provisoire : le 19/12 elle affichait 58 a 09h47 puis 50 apres
+      resynchronisation. Aucune decision sur cette valeur. Verdict conditionnel, orange par
+      defaut. Si la nuit resynchronisee donne FC repos <= 55, VFC >= 45, 7h ou plus et score
+      >= 70, et aucun symptome (nez, gorge, courbatures, frissons) : footing 30-45 min en Z1
+      stricte, FC <= 145, plat, allure conversation, arret a 30 min si mollets, tendons ou
+      Achille tirent (premiere course depuis un mois, pas de lignes droites). Sinon, ou au
+      moindre doute : marche 30-45 min, pas de course. Hier le home trainer de 45 min Z1
+      est le seul effort recent : charge des 3 derniers jours quasi nulle, TSB +13, ce n'est
+      pas un sujet de fatigue. Un matin ne fait pas le critere de sortie : il en faut trois
+      de suite (FC repos <= 55, VFC >= 52, score >= 75) ; la VFC de 72 le 20/12 est un pic
+      isole qu'on ne prend pas pour une tendance. Si la nuit resynchronisee montre FC repos
+      >= 58 ou VFC < 42, c'est un deuxieme signal a surveiller : repos, pas de footing. Rien
+      modifie sur Intervals.
+    ressenti_cyril:
+
+analyse_coach:
+  maj:
+  synthese:
+  decision:
