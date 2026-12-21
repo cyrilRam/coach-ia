@@ -63,7 +63,15 @@ suivi_quotidien:
       isole qu'on ne prend pas pour une tendance. Si la nuit resynchronisee montre FC repos
       >= 58 ou VFC < 42, c'est un deuxieme signal a surveiller : repos, pas de footing. Rien
       modifie sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      21/12, en conversation : préfère ne pas courir aujourd'hui après le home trainer
+      de dimanche (1h, 216 W de moyenne) et inverser avec le renfo. Décision coach avec
+      lui : accordé. Lundi 21 : renfo posture et haut du corps 30 min, sans jambes (pas
+      de force bas du corps, critère de sortie non atteint), pas de vélo ni de course.
+      Mardi 22 : footing 30-45 min Z1, FC <= 145, plat, seulement si au réveil FC repos
+      <= 55, VFC >= 45 et aucun symptôme ; arrêt et marche au moindre tendon. Mercredi
+      23 : gainage et mobilité, inchangé. Jeudi 24 : footing 30-45 min, 48h après celui
+      de mardi.
 
 analyse_coach:
   maj:
