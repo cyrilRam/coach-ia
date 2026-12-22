@@ -73,6 +73,25 @@ suivi_quotidien:
       23 : gainage et mobilité, inchangé. Jeudi 24 : footing 30-45 min, 48h après celui
       de mardi.
 
+  - date: '2026-12-22'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 52.6, fc_repos: null, fc_repos_moy7: 53.3}
+    charge: {ctl: 66.7, atl: 48.2, tsb: 18.5}
+    seance_prevue: "Footing 30-45 min Z1 (FC <= 145), plat, seulement si FC repos <= 55, VFC >= 45, aucun symptome ; 48h avant le footing de jeudi 24"
+    verdict: orange
+    consigne: >
+      Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
+      decision sur une valeur absente ou provisoire, verdict conditionnel, orange par defaut.
+      Si la nuit resynchronisee donne FC repos <= 55, VFC >= 45, 7h ou plus, score >= 70 et
+      aucun symptome (nez, gorge, courbatures, frissons) : footing 30-45 min en Z1 stricte,
+      FC <= 145, plat, allure conversation, arret et marche au moindre tendon (Achille,
+      mollet, tibia), pas de lignes droites. Sinon, ou au moindre doute : marche 30-45 min,
+      pas de course. Charge des 3 derniers jours quasi nulle (renfo haut du corps 20 min
+      hier), TSB +18 : la fraicheur n'est pas le sujet, la sante l'est. Le critere de sortie
+      (FC repos <= 55, VFC >= 52, score >= 75 trois matins de suite) reste a valider : on ne
+      monte pas en intensite. Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
