@@ -75,22 +75,25 @@ suivi_quotidien:
 
   - date: '2026-12-22'
     moment: matin
-    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 52.6, fc_repos: null, fc_repos_moy7: 53.3}
+    nuit: {sommeil_h: 8.73, score: 53, vfc_ms: 47, vfc_moy7: 52.6, fc_repos: 57, fc_repos_moy7: 53.3}
     charge: {ctl: 66.7, atl: 48.2, tsb: 18.5}
     seance_prevue: "Footing 30-45 min Z1 (FC <= 145), plat, seulement si FC repos <= 55, VFC >= 45, aucun symptome ; 48h avant le footing de jeudi 24"
-    verdict: orange
+    verdict: rouge
     consigne: >
-      Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
-      decision sur une valeur absente ou provisoire, verdict conditionnel, orange par defaut.
-      Si la nuit resynchronisee donne FC repos <= 55, VFC >= 45, 7h ou plus, score >= 70 et
-      aucun symptome (nez, gorge, courbatures, frissons) : footing 30-45 min en Z1 stricte,
-      FC <= 145, plat, allure conversation, arret et marche au moindre tendon (Achille,
-      mollet, tibia), pas de lignes droites. Sinon, ou au moindre doute : marche 30-45 min,
-      pas de course. Charge des 3 derniers jours quasi nulle (renfo haut du corps 20 min
-      hier), TSB +18 : la fraicheur n'est pas le sujet, la sante l'est. Le critere de sortie
-      (FC repos <= 55, VFC >= 52, score >= 75 trois matins de suite) reste a valider : on ne
-      monte pas en intensite. Rien modifie sur Intervals.
-    ressenti_cyril:
+      Mise a jour 09h42 : nuit resynchronisee, 8h44 mais score 53 (81 hier), FC repos 57
+      (+4 vs 53,3 en moyenne 7 jours ; 52 hier), VFC 47 ms (-10 % vs 52,6). Surtout, mal de
+      gorge cette nuit : veto absolu de la periode (symptome), sans discussion possible.
+      FC repos au-dessus de la limite du footing (<= 55), score en chute, VFC en baisse, et
+      un symptome : c'est le tableau d'un debut d'infection, pas un creux isole. Aujourd'hui :
+      aucun footing, aucune marche sportive, repos complet, hydratation, coucher tot. TSB +18
+      et sommeil long ne changent rien : la fraicheur ne protege pas d'un virus. Pas de
+      renfo non plus. Reprise de l'activite seulement apres 48h sans symptome. Surveiller
+      demain matin : fievre (a prendre ce soir), toux, courbatures, frissons ; si l'un
+      apparait ou si la gorge s'aggrave, repos prolonge et avis medical. Le footing de jeudi
+      24 est suspendu, a rediscuter avec toi selon l'evolution ; le bloc 4 du 28/12 et le
+      test du 09-10/01 se decalent sans souci si besoin. Rien modifie sur Intervals.
+    ressenti_cyril: >
+      22/12, en conversation : un peu mal a la gorge cette nuit.
 
 analyse_coach:
   maj:
