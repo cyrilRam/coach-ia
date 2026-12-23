@@ -109,6 +109,12 @@ suivi_quotidien:
     seance_prevue: "Repos, marche libre (plan decide le 22/12 : veto 48h apres le mal de gorge ; pas de footing mercredi)"
     verdict: rouge
     consigne: >
+      Mise a jour en journee : retour d'une gene a la gorge et sensation d'etre un peu mou.
+      Symptome present : veto de la periode, aucune activite jusqu'a 48h sans symptome. Le
+      footing de vendredi 25 est retire. Samedi 26 : footing 30 min Z1 seulement si jeudi et
+      vendredi sont sans aucun symptome, FC repos <= 55, VFC >= 45 et score >= 70 ; sinon
+      repos. Temperature a prendre ce soir ; fievre : avis medical. Reprise velo du 28/12 a
+      relire le 27.
       Mise a jour 09h58 : nuit synchronisee, 8h36, score 79 (53 hier), VFC 49 ms (-4 % vs 51,1),
       FC repos 57 (identique a hier, +3 vs 53,6). Gorge : plus de douleur, sensation residuelle ;
       nez qui coule un peu, inchange depuis le rhume. Sommeil et VFC corrects, aucun veto absolu
@@ -134,6 +140,7 @@ suivi_quotidien:
       reveil plus mal a la gorge, juste la sensation d'avoir eu mal. Nez debouche, se mouche un
       peu, comme depuis le rhume d'il y a 2 semaines.
       Ensuite : ne se sent pas du tout fatigue, n'a jamais autant dormi que depuis ce week-end.
+      Plus tard le 23/12 : sent qu'il est encore un peu malade, petite gene a la gorge, se sent un peu mou.
 
 analyse_coach:
   maj:
