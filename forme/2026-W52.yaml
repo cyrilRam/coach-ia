@@ -104,11 +104,20 @@ suivi_quotidien:
 
   - date: '2026-12-23'
     moment: matin
-    nuit: {sommeil_h: , score: , vfc_ms: , vfc_moy7: 51.1, fc_repos: , fc_repos_moy7: 53.6}
+    nuit: {sommeil_h: 8.6, score: 79, vfc_ms: 49, vfc_moy7: 51.1, fc_repos: 57, fc_repos_moy7: 53.6}
     charge: {ctl: 64.8, atl: 40.5, tsb: 24.3}
     seance_prevue: "Repos, marche libre (plan decide le 22/12 : veto 48h apres le mal de gorge ; pas de footing mercredi)"
     verdict: rouge
     consigne: >
+      Mise a jour 09h58 : nuit synchronisee, 8h36, score 79 (53 hier), VFC 49 ms (-4 % vs 51,1),
+      FC repos 57 (identique a hier, +3 vs 53,6). Gorge : plus de douleur, sensation residuelle ;
+      nez qui coule un peu, inchange depuis le rhume. Sommeil et VFC corrects, aucun veto absolu
+      (FC repos < 58). Mais FC repos > 55 : la condition "mercredi matin propre" posee hier pour
+      vendredi n'est pas remplie. Aujourd'hui : repos, marche libre, pas de gainage, pas de velo,
+      sieste evitee ou 20 min avant 15h. Proposition coach, a valider : footing de vendredi 25
+      maintenu en suspens, ramene a 30 min, seulement si jeudi ET vendredi matin sont propres
+      (aucun symptome, FC repos <= 55, VFC >= 45, score >= 70). Sinon marche.
+      Version de 09h :
       Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
       decision sur une valeur absente. Le verdict ne change rien au programme, mercredi est
       deja un jour de repos : aucune course, aucun velo d'appartement, marche libre et
@@ -120,7 +129,10 @@ suivi_quotidien:
       sans symptome). Une FC repos >= 58 ou une VFC < 42 ce matin, apres 57 et 47 hier, ferait
       deux matins de suite : vendredi devient repos ou marche, avis medical si la gorge revient.
       Rien modifie sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      23/12, en conversation : couche a 23h30 mais long a s'endormir a cause de la sieste. Au
+      reveil plus mal a la gorge, juste la sensation d'avoir eu mal. Nez debouche, se mouche un
+      peu, comme depuis le rhume d'il y a 2 semaines.
 
 analyse_coach:
   maj:
