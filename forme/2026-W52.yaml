@@ -102,6 +102,26 @@ suivi_quotidien:
       22/12 apres-midi, declare par Cyril : 40 min de home trainer tres tranquille (jambes qui ramollissaient), malgre le repos demande (veto). Pas fatigue avant la sieste. A recouper demain matin avec FC repos, VFC, gorge et nez.
       Correction de Cyril : vélo d'appartement (pas home trainer), 108 bpm de moyenne devant la télé, sans transpirer : équivalent d'une marche, sans consequence sur le plan.
 
+  - date: '2026-12-23'
+    moment: matin
+    nuit: {sommeil_h: , score: , vfc_ms: , vfc_moy7: 51.1, fc_repos: , fc_repos_moy7: 53.6}
+    charge: {ctl: 64.8, atl: 40.5, tsb: 24.3}
+    seance_prevue: "Repos, marche libre (plan decide le 22/12 : veto 48h apres le mal de gorge ; pas de footing mercredi)"
+    verdict: rouge
+    consigne: >
+      Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
+      decision sur une valeur absente. Le verdict ne change rien au programme, mercredi est
+      deja un jour de repos : aucune course, aucun velo d'appartement, marche libre et
+      tranquille, hydratation, coucher tot. Charge des 3 derniers jours quasi nulle (renfo
+      20 min le 21, velo d'appartement 42 min a 119 bpm le 22), TSB +24 : la fraicheur n'est
+      pas le sujet, la sante l'est. A relire des que la nuit est synchronisee : pour garder le
+      footing de vendredi 25, il faut ce matin aucun symptome (gorge, nez, toux, courbatures,
+      frissons), FC repos <= 55, VFC >= 45, score >= 70, puis jeudi matin propre aussi (48h
+      sans symptome). Une FC repos >= 58 ou une VFC < 42 ce matin, apres 57 et 47 hier, ferait
+      deux matins de suite : vendredi devient repos ou marche, avis medical si la gorge revient.
+      Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
