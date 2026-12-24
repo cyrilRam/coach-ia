@@ -142,6 +142,28 @@ suivi_quotidien:
       Ensuite : ne se sent pas du tout fatigue, n'a jamais autant dormi que depuis ce week-end.
       Plus tard le 23/12 : sent qu'il est encore un peu malade, petite gene a la gorge, se sent un peu mou.
 
+  - date: '2026-12-24'
+    moment: matin
+    nuit: {sommeil_h: 8.75, score: 80, vfc_ms: 49, vfc_moy7: 51.1, fc_repos: 56, fc_repos_moy7: 53.7}
+    charge: {ctl: 64.1, atl: 39.9, tsb: 24.2}
+    seance_prevue: "Repos, preparation de Noel, marche libre (pas de course ; footing du 25 retire le 23/12 ; samedi 26 footing 30 min Z1 seulement si jeudi ET vendredi sans symptome, FC repos <= 55, VFC >= 45, score >= 70)"
+    verdict: rouge
+    consigne: >
+      Nuit synchronisee : 8h45, score 80, VFC 49 ms (-4 % vs 51,1), FC repos 56 (+2 vs 53,7).
+      Aucun veto chiffre franchi (FC repos < 58, VFC > 42, sommeil > 7h et score > 70), la nuit
+      est correcte. Mais la FC repos reste a 56 : au-dessus de 55 pour la troisieme matinee de
+      suite (57, 57, 56), et hier la gorge et la sensation de mollesse sont revenues. Le veto
+      symptome tient tant que tu n'as pas 48h sans rien : au mieux le compte demarre aujourd'hui.
+      Aujourd'hui repos, marche libre et tranquille, pas de course, pas de velo d'appartement,
+      sieste evitee ou 20 min avant 15h, hydratation, coucher raisonnable (Noel). Charge des 3 derniers jours
+      quasi nulle (renfo 20 min le 21, velo d'appartement 42 min a 119 bpm le 22), TSB +24 : la
+      fraicheur est la, c'est la sante qui decide. Pour samedi 26 (footing 30 min Z1, FC <= 145, plat) :
+      il faut jeudi ET vendredi matin propres (gorge, nez, toux, courbatures, frissons : rien),
+      FC repos <= 55, VFC >= 45, score >= 70. Sinon repos ou marche, et la reprise velo du 28/12
+      se relit le 27. Dis-moi ce soir comment est la gorge et prends ta temperature. Rien modifie
+      sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
