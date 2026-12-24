@@ -162,7 +162,16 @@ suivi_quotidien:
       FC repos <= 55, VFC >= 45, score >= 70. Sinon repos ou marche, et la reprise velo du 28/12
       se relit le 27. Dis-moi ce soir comment est la gorge et prends ta temperature. Rien modifie
       sur Intervals.
-    ressenti_cyril:
+      Mise a jour apres reponse de Cyril : plus rien a la gorge, glaires evacuees au reveil. Sa
+      lecture (FC repos 56 = effet de quelques jours sans sport) est plausible : chez lui la FC
+      repos monte apres plusieurs jours de repos, et la VFC (49) est correcte. Pas de nouveau
+      signal, mais le compte des 48h sans symptome ne demarre qu'aujourd'hui (gorge encore
+      presente hier). Programme inchange : repos et marche libre aujourd'hui, pas de course. Si
+      vendredi matin est propre aussi, le footing de samedi 26 (30 min Z1, FC <= 145) est ouvert.
+    ressenti_cyril: >
+      24/12, en conversation : va beaucoup mieux ce matin, plus rien a la gorge, quelques glaires
+      sorties au reveil qui l'ont libere. Pense que ses stats de sante (FC repos 56) viennent des
+      quelques jours sans sport.
 
 analyse_coach:
   maj:
