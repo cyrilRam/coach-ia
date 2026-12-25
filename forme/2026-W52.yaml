@@ -8,19 +8,19 @@ du: 2026-12-21
 au: 2026-12-27
 
 mesures:
-  maj: '2026-12-21'
-  ctl_fin: 68.3
-  atl_fin: 55.4
-  tsb_fin: 12.9
-  ramp_rate: -4.6736755
-  charge_totale: 0
-  heures: 0.0
+  maj: '2026-12-25'
+  ctl_fin: 63.3
+  atl_fin: 38.2
+  tsb_fin: 25.0
+  ramp_rate: -8.074245
+  charge_totale: 17
+  heures: 1.0
   distance_km: 0
   denivele_m: 0
-  seances: 0
-  sommeil_moyen_h:
-  hrv_moyenne:
-  fc_repos_moyenne: 58.0
+  seances: 2
+  sommeil_moyen_h: 8.7
+  hrv_moyenne: 47.0
+  fc_repos_moyenne: 56.0
 
 # saisie manuelle
 ressenti:
@@ -187,11 +187,23 @@ suivi_quotidien:
 
   - date: '2026-12-25'
     moment: matin
-    nuit: {sommeil_h: , score: , vfc_ms: , vfc_moy7: 50.2, fc_repos: , fc_repos_moy7: 54.0}
+    nuit: {sommeil_h: 8.22, score: 69, vfc_ms: 40, vfc_moy7: 50.4, fc_repos: 58, fc_repos_moy7: 54.0}
     charge: {ctl: 63.3, atl: 38.2, tsb: 25.0}
     seance_prevue: "Footing 30 min Z1 (FC <= 145), plat, fin d'apres-midi, seulement sans aucun symptome de la journee et FC repos < 58 au reveil ; un seul footing sur les 25-26"
-    verdict: orange
+    verdict: rouge
     consigne: >
+      Mise a jour 10h40 : nuit synchronisee, 8h13, score 69 (80 hier), FC repos 58 (+4 vs 54,0),
+      VFC 40 ms (-21 % vs 50,4). Les trois seuils sont franchis (FC repos >= 58, VFC < 42,
+      score < 70), mais un seul matin : pas de veto sur deux matins. Cause la plus probable :
+      repas de Noel et 4 verres d'alcool, meme profil que les 18 et 19/12 (VFC 43). Prudence
+      quand meme, gorge encore genee le 23/12. La regle posee pour aujourd'hui (FC repos >= 58
+      et VFC < 42 ensemble) s'applique : pas de footing, marche tranquille 30-45 min si envie,
+      peu ou pas d'alcool ce soir, coucher tot. Samedi 26 : footing 30 min Z1 (FC <= 145, plat)
+      seulement sans symptome vendredi et samedi, FC repos <= 55, VFC >= 45, score >= 70. Si
+      samedi FC repos >= 58 ou VFC < 42 : deuxieme matin, veto, repos, et la reprise velo du
+      28/12 se relit. Charge : CTL 63,3 et ATL 38,2 incluent les footings planifies et non faits
+      des 24 et 25/12 (36 et 27 TSS) sur Intervals ; les valeurs reelles sont un peu plus basses.
+      Version de 09h :
       Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
       decision sur une valeur absente, verdict conditionnel. Hier soir : plus aucun symptome,
       mais repas de Noel et 4 verres d'alcool, qui peuvent faire monter la FC repos et baisser
@@ -205,7 +217,9 @@ suivi_quotidien:
       quasi nulle (renfo 20 min le 21, velo d'appartement 42 min le 22), TSB +25 : la fraicheur
       est la, perdre de la forme en 4-5 jours de repos n'est pas un sujet, la sante decide.
       Rien modifie sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      25/12, en conversation : pour la reprise du 28/12, souhaite un volume important avec des
+      intensites plus faibles. Etat du matin (gorge, nez, fatigue) non precise.
 
 analyse_coach:
   maj:
