@@ -185,6 +185,28 @@ suivi_quotidien:
       30 min Z1, FC <= 145, plat, seulement sans aucun symptome de la journee ; FC repos >= 58 au
       reveil = marche. Un seul footing sur les 25-26 (premiere course depuis le 19/11).
 
+  - date: '2026-12-25'
+    moment: matin
+    nuit: {sommeil_h: , score: , vfc_ms: , vfc_moy7: 50.2, fc_repos: , fc_repos_moy7: 54.0}
+    charge: {ctl: 63.3, atl: 38.2, tsb: 25.0}
+    seance_prevue: "Footing 30 min Z1 (FC <= 145), plat, fin d'apres-midi, seulement sans aucun symptome de la journee et FC repos < 58 au reveil ; un seul footing sur les 25-26"
+    verdict: orange
+    consigne: >
+      Nuit non synchronisee a 09h (duree, score, VFC et FC repos absents du cache) : aucune
+      decision sur une valeur absente, verdict conditionnel. Hier soir : plus aucun symptome,
+      mais repas de Noel et 4 verres d'alcool, qui peuvent faire monter la FC repos et baisser
+      la VFC ce matin : cause connue, a lire comme telle sans autre signal. Footing de fin
+      d'apres-midi maintenu si : aucun symptome (gorge, nez, toux, courbatures, frissons) de
+      toute la journee, FC repos < 58 au reveil, nuit >= 7h. Alors 30 min Z1 stricte, FC <= 145,
+      plat, allure conversation, pas de lignes droites, arret et marche si mollets, tendons ou
+      Achille tirent. Sinon, ou au moindre doute : marche, et on rediscute. Un seul footing
+      sur 25-26 : si tu cours aujourd'hui, samedi est repos ou marche. FC repos >= 58 et VFC
+      < 42 ensemble, ou symptome qui revient : repos, veto ferme. Charge des 3 derniers jours
+      quasi nulle (renfo 20 min le 21, velo d'appartement 42 min le 22), TSB +25 : la fraicheur
+      est la, perdre de la forme en 4-5 jours de repos n'est pas un sujet, la sante decide.
+      Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
