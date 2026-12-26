@@ -228,6 +228,26 @@ suivi_quotidien:
       Fait (synchronise) : velo d'interieur 1h06, FC moyenne 130, max 155, 32 TSS, presque tout en Z1 ; au-dessus de la consigne de 120.
       Sans capteur de puissance ; dit avoir un peu force, jambes qui ont l'air bonnes, et que ca lui a fait du bien.
 
+  - date: '2026-12-26'
+    moment: matin
+    nuit: {sommeil_h: 8.47, score: 74, vfc_ms: 38, vfc_moy7: 50.0, fc_repos: 58, fc_repos_moy7: 54.4}
+    charge: {ctl: 62.3, atl: 37.5, tsb: 24.8}
+    seance_prevue: "Footing 30 min Z1 (FC <= 145), plat, seulement sans symptome vendredi et samedi, FC repos <= 55, VFC >= 45, score >= 70"
+    verdict: rouge
+    consigne: >
+      Nuit synchronisee : 8h28, score 74, VFC 38 ms (-24 % vs 50,0), FC repos 58 (+3,6 vs 54,4).
+      Deuxieme matin de suite sous le seuil VFC (< 42 : 40 hier, 38 ce matin) et a la limite haute de
+      la FC repos (60 puis 58 selon le cache resynchronise) : le veto de deux matins est franchi,
+      et ce n'est plus un creux isole. Les causes connues (repas de Noel, alcool) expliquent hier,
+      moins bien un second matin encore plus bas, et la gorge etait encore genee le 23/12. Pas de footing aujourd'hui, repos complet, marche tranquille au plus,
+      hydratation, coucher tot. Le velo d'interieur d'hier (1h06, FC moy 130 pour une consigne
+      <= 120) est a garder en tete : Z1 stricte pour la prochaine sortie. TSB +25, la fraicheur
+      est la, c'est la sante qui decide. Si un symptome apparait (gorge, nez, toux, courbatures,
+      frissons) ou si tu as de la fievre ce soir : avis medical. La reprise velo du 28/12 se relit
+      demain 27 : seulement si FC repos <= 55 et VFC >= 45 dimanche matin, sinon on retarde encore.
+      Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
