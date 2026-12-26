@@ -235,6 +235,11 @@ suivi_quotidien:
     seance_prevue: "Footing 30 min Z1 (FC <= 145), plat, seulement sans symptome vendredi et samedi, FC repos <= 55, VFC >= 45, score >= 70"
     verdict: rouge
     consigne: >
+      Mise a jour, deuxieme reponse de Cyril : fatigue au reveil et petite gene au nez, disparue
+      depuis. La condition "aucun symptome" n'est plus remplie : la proposition de velo d'interieur
+      est retiree, marche tranquille ou repos aujourd'hui. Le compte des 48h sans symptome repart
+      de ce matin : reprise velo au plus tot lundi 28, si dimanche ET lundi matin sont sans
+      symptome, FC repos <= 55 et VFC >= 45, et en Z1/Z2 seulement pour la premiere sortie.
       Mise a jour apres reponse de Cyril : soiree tardive hier (jeux de societe), cause connue que
       le verdict de 08h55 ignorait ; la VFC de 38 se lit avec reserve. Mais la FC repos est >= 56
       depuis le 22/12, donc avant Noel et avant cette soiree : le veto tient pour la course et
@@ -257,6 +262,8 @@ suivi_quotidien:
       26/12, en conversation : trouve que ca fait vraiment trop de repos et trop de jours a rester
       a l'interieur ; il fait tres moche dehors, pluie tous les jours. Hier soir beaucoup de jeux
       de societe, pas couche tres tranquillement.
+      Ensuite : verra ce qu'il fait ; s'est senti fatigue ce matin, peut-etre la fin du virus,
+      petite gene au nez au reveil, partie depuis.
 
 analyse_coach:
   maj:
