@@ -8,25 +8,25 @@ du: 2026-12-21
 au: 2026-12-27
 
 mesures:
-  maj: '2026-12-25'
-  ctl_fin: 63.3
-  atl_fin: 38.2
-  tsb_fin: 25.0
-  ramp_rate: -8.074245
-  charge_totale: 17
-  heures: 1.0
+  maj: '2026-12-27'
+  ctl_fin: 60.9
+  atl_fin: 32.5
+  tsb_fin: 28.3
+  ramp_rate: -8.381031
+  charge_totale: 52
+  heures: 2.6
   distance_km: 0
   denivele_m: 0
-  seances: 2
+  seances: 4
   sommeil_moyen_h: 8.7
-  hrv_moyenne: 47.0
-  fc_repos_moyenne: 56.0
+  hrv_moyenne: 45.3
+  fc_repos_moyenne: 56.6
 
 # saisie manuelle
 ressenti:
-  global:
-  jambes:
-  motivation:
+  global: Semaine de recup encore plus recup que prevu a cause du petit rhume. Vraiment agreable de passer du temps avec la famille. Pas d'exces juste un peu d'alcool qui a un peu dégradé mes nuits.
+  jambes: RAS
+  motivation: tres envie de rouler
   sommeil:
   seances_manquees: []
   imprevus:
@@ -305,6 +305,89 @@ suivi_quotidien:
       bien repose.
 
 analyse_coach:
-  maj:
-  synthese:
-  decision:
+  maj: '2026-12-27'
+  synthese: >
+    BILAN W52 (21/12-27/12), S2 DE L'ASSIMILATION : LA FATIGUE DU BLOC 3 EST
+    SOLDÉE, LA SANTÉ NE L'EST PAS ENCORE. 2h35 d'activité, 52 TSS : 2 vélos
+    d'intérieur (1h48, 47 TSS), 2 renfos (47 min sur 60 prévues), aucune
+    course (lundi échangé à ta demande, les suivants retirés pour la santé).
+    CTL 69,2 -> 60,9, ATL 59,3 -> 32,5, TSB +28, Ramp Rate -8,4.
+
+    CHARGE LÉGÈREMENT SURÉVALUÉE. Intervals compte le 26/12 une charge de 53
+    TSS sans activité enregistrée : c'est la sortie longue à pied prévue et non
+    faite. Sans elle, CTL autour de 59,6, ATL 26,4, TSB +33 (estimation).
+    Depuis la fin du bloc 3 (74,8), la baisse est d'environ 20 %. C'est le
+    prix attendu de deux semaines de coupure : l'essentiel revient en quelques
+    semaines de volume, et le GFNY est dans dix semaines.
+
+    SANTÉ, EN RECUL SUR LA W51.
+    FC repos 52, 57, 57, 56, 60, 57, 57 : moyenne 56,6 contre 53,7.
+    VFC 50, 47, 49, 49, 40, 38, 44 : moyenne 45,3 contre 51,9, la plus basse
+    des trois dernières semaines (59 du 23/11 au 03/12).
+    Score de sommeil 81, 53, 79, 80, 69, 74, 80 : moyenne 74 contre 79, pour
+    8,7 h de sommeil. La durée est là, la qualité moins.
+    Critère de sortie (FC repos <= 55, VFC >= 52, score >= 75, trois matins de
+    suite) : aucun matin sur sept. La FC repos du 25/12 est passée de 58 à 60
+    après resynchronisation, celle du 26/12 de 58 à 57.
+
+    TROIS CAUSES, PAS UNE. Du 22 au 24/12 : gorge gênée, frère malade dans la
+    même chambre, FC repos déjà à 56-57 avant tout alcool. Le 53 du 22/12
+    vient surtout d'une nuit hachée par sa toux. Du 25 au 26/12 : 4 verres
+    puis 2 verres et une soirée tardive, VFC 40 puis 38. Le 27/12, après une
+    nuit de 9h27, la VFC remonte à 44 mais la FC repos reste à 57. L'alcool
+    explique donc le creux de Noël, pas toute la semaine : le petit rhume a
+    compté, et la gêne au nez du 26/12 au matin est le dernier symptôme noté.
+    L'inactivité peut aussi jouer : chez toi la FC repos monte après quelques
+    jours sans vélo, et tu as fait environ 3 900 pas par jour contre 6 700 en
+    W51. Ces données ne permettent pas de séparer les deux ; la reprise en
+    Z1-Z2 le fera.
+
+    RESPECT DU CADRE. Tenu sur l'essentiel : aucune course, aucune intensité,
+    aucun footing forcé. Deux écarts, tous deux sur le vélo d'intérieur : 42
+    min le 22/12 (FC 119) un jour de veto, puis 1h06 le 25/12 à FC 130, max
+    155, pour 45 min à 120 maximum, suivies de 27 min de renfo, le matin où la
+    FC repos était la plus haute de la semaine. La charge reste minime et rien
+    ne prouve un effet sur le 26/12, mais c'est le même schéma qu'en W51 :
+    séance accordée, cadre dépassé.
+
+    RESSENTI. « Semaine de récup encore plus récup que prévu », jambes RAS,
+    « très envie de rouler ». Jambes et tête sont prêtes. FC repos et VFC ne
+    le sont pas encore, et au bloc 3 ce sont elles qui avaient prévenu avant
+    les jambes. L'envie est un atout pour janvier, pas un feu vert pour lundi.
+
+    CONTRAINTES. Jours de repos largement respectés, aucune séance dure.
+    DONNÉES DATÉES. FTP 310 W déclaré le 12/09, plus de trois mois : à
+    confirmer par le test.
+  decision: >
+    PROPOSITION, À VALIDER : la W53 (28/12-03/01) devient une semaine de
+    reprise en Z1-Z2, et le bloc 4 commence le 04/01. Le critère de sortie
+    n'est pas atteint, et les 11h prévues en S1 dépassent la règle des 30 % :
+    moyenne vélo W50-W52 d'environ 6,9h (home trainers Strava compris), donc
+    9h maximum.
+    1. W53, 8h20 de vélo, aucune intensité. Ton souhait du 25/12 (volume,
+       intensité faible) est suivi, dans la limite des 9h.
+       Lundi 28 : 1h Z1, FC <= 135, sans bosse appuyée.
+       Mardi 29 et mercredi 30 : vélotaf 2h10, Z1-Z2 basse, FC <= 150, bosses
+       comprises ; supprimé s'il pleut.
+       Jeudi 31 et vendredi 01 : repos, réveillon sans arrière-pensée.
+       Samedi 02 : 3h Z2, FC <= 160, sans série.
+       Dimanche 03 : repos.
+       Durée prescrite = durée maximale. Renfo : 2 x 30 min, posture et
+       gainage, sans jambes.
+    2. Condition de chaque matin : aucun symptôme, FC repos < 58, VFC >= 42,
+       sommeil >= 7h, score >= 70. Sinon repos. Un symptôme = 48h sans rien.
+    3. Le test de la semaine, c'est ta réponse au vélo facile. Jeudi 31 au
+       matin : FC repos en baisse et VFC en hausse = c'était l'inactivité, on
+       continue. L'inverse après trois jours faciles = l'infection n'est pas
+       soldée, samedi devient repos.
+    4. Intensité rouverte seulement après trois matins de suite à FC repos
+       <= 55, VFC >= 52 et score >= 75. Le 1er janvier se lira avec réserve.
+    5. Test 3' + 12' : pas les 09-10/01 (leçons les 5, 7 et 8/01, critère non
+       atteint). Proposition : samedi 16/01, après l'examen du 12/01 et le
+       repos du vendredi, si le critère est atteint au plus tard le 09/01.
+    6. Bloc 4 ramené à trois semaines (04-24/01) pour garder le bloc 5 au
+       25/01 et le GFNY au 07/03. Pas de semaine choc les 04-17/01 : leçons
+       puis examen.
+    7. Côté Intervals : supprimer la sortie à pied du 26/12 non faite, qui
+       fausse la charge, et connecter MyWhoosh en direct.
+    saison-2026-2027.yaml non modifié, rien modifié sur Intervals.
