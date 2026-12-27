@@ -277,11 +277,19 @@ suivi_quotidien:
 
   - date: '2026-12-27'
     moment: matin
-    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 49.3, fc_repos: null, fc_repos_moy7: 55.6}
+    nuit: {sommeil_h: 9.45, score: 80, vfc_ms: 44, vfc_moy7: 49.3, fc_repos: 57, fc_repos_moy7: 55.4}
     charge: {ctl: 60.9, atl: 32.5, tsb: 28.4}
     seance_prevue: "Repos (dimanche, jour 14 d'assimilation-fetes : aucune seance), veille de la reprise velo"
     verdict: rouge
     consigne: >
+      Mise a jour 16h26 : nuit synchronisee, 9h27, score 80, VFC 44 ms (-11 % vs 49,3, remontee
+      apres 38), FC repos 57 (+1,6 vs 55,4). Aucun veto chiffre franchi (VFC >= 42, FC < 58), la
+      serie de deux matins de VFC basse est rompue. Aujourd'hui inchange : repos, journee de
+      train. Les conditions posees hier pour lundi (FC repos <= 55 et VFC >= 45 ce matin aussi)
+      sont manquees de peu. Proposition coach, a valider : lundi, si aucun symptome, FC repos < 58,
+      VFC >= 42, sommeil >= 7h et score >= 70, sortie souple 1h en Z1, FC <= 135, sans bosse
+      appuyee ; sinon repos.
+      Version de 09h :
       Nuit non synchronisee a 09h03 (duree, score, VFC et FC repos absents du cache ; moyennes
       calculees sur les 7 nuits du 20 au 26/12). Le verdict n'en depend pas : repos prevu, et la
       gene au nez du 26 au matin fait courir les 48h sans symptome jusqu'a lundi matin.
@@ -292,7 +300,9 @@ suivi_quotidien:
       encore, et le critere de sortie (FC repos <= 55, VFC >= 52, score >= 75 sur trois matins)
       n'est pas atteint, ce qui decale d'apres les garde-fous le debut du bloc 4 et le test des
       09-10/01. Rien modifie sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      27/12, en conversation : journee de train pour rentrer a Nice, sieste de 1h dans le train,
+      bien repose.
 
 analyse_coach:
   maj:
