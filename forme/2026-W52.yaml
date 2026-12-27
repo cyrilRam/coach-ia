@@ -275,6 +275,25 @@ suivi_quotidien:
       A bu 2 verres d'alcool le 25 au soir.
       Trouve aussi qu'il ne bouge pas assez, ce qui ne lui arrive jamais.
 
+  - date: '2026-12-27'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 49.3, fc_repos: null, fc_repos_moy7: 55.6}
+    charge: {ctl: 60.9, atl: 32.5, tsb: 28.4}
+    seance_prevue: "Repos (dimanche, jour 14 d'assimilation-fetes : aucune seance), veille de la reprise velo"
+    verdict: rouge
+    consigne: >
+      Nuit non synchronisee a 09h03 (duree, score, VFC et FC repos absents du cache ; moyennes
+      calculees sur les 7 nuits du 20 au 26/12). Le verdict n'en depend pas : repos prevu, et la
+      gene au nez du 26 au matin fait courir les 48h sans symptome jusqu'a lundi matin.
+      Aujourd'hui : repos ou marche tranquille, pas de velo ni de course, coucher tot, sans alcool.
+      TSB +28 : la fraicheur n'est pas le sujet. Lundi 28 : reprise velo seulement si dimanche ET
+      lundi sont sans symptome, FC repos <= 55 et VFC >= 45, et alors Z1/Z2 uniquement, pas la
+      seance dure du lundi. Sinon repos. A trancher avec Cyril : blocs/bloc-04.yaml n'existe pas
+      encore, et le critere de sortie (FC repos <= 55, VFC >= 52, score >= 75 sur trois matins)
+      n'est pas atteint, ce qui decale d'apres les garde-fous le debut du bloc 4 et le test des
+      09-10/01. Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj:
   synthese:
