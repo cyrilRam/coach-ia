@@ -1,0 +1,431 @@
+id: bloc-04
+nom: Sweet Spot Extensif
+duree_semaines: 4
+objectif: Rouvrir le volume en Z2 apres les fetes, reintroduire l'intensite par le sweet spot sans depasser ce que la sante permet, puis calibrer les zones par le test 3'+12'
+focus: [reprise_volume_z2, sweet_spot_progressif, test_terrain_3m_12m, entretien_pma, renfo_entretien]
+valide_le: '2026-12-27'
+
+semaines:
+  - numero: 1
+    organisation: volume_z2_sans_velotaf
+    type: reprise
+    repos: [jeudi, dimanche]
+    velo_min: 780
+    renfo_min: 60
+    exception_volume: regle des 30 % suspendue, decide par Cyril le 27/12 (13h pour un plafond de 9h)
+  - numero: 2
+    organisation: auto_ecole_mardi_jeudi_vendredi
+    type: charge
+    seances_dures: 3
+    repos: [jeudi, vendredi]
+    velo_min: 790
+    renfo_min: 65
+    exception_volume: 13h10 demandees par Cyril le 27/12 pour un plafond de 9h20, abaisse par les semaines de fetes
+  - numero: 3
+    organisation: permis_mardi
+    type: charge_et_test
+    seances_dures: 2
+    repos: [mardi, vendredi, dimanche]
+    velo_min: 650
+    velo_optionnel_min: 90
+    renfo_min: 65
+  - numero: 4
+    organisation: normale
+    type: charge
+    seances_dures: 3
+    repos: [vendredi, dimanche]
+    velo_min: 800
+    renfo_min: 65
+    note: assimilation retiree a la demande de Cyril le 27/12, reportee sur la semaine 1 du bloc 5 selon le controle de fin de bloc
+
+garde_fous:
+  veto_sante: symptome (gorge, nez, toux, courbatures, frissons), ou FC repos >= 60, ou FC repos >= 58, VFC < 42 ou score de sommeil < 70 deux matins de suite -> repos ; un symptome = 48h sans rien
+  reponse_au_volume: jeudi de la semaine 1, si la FC repos monte et la VFC baisse apres trois jours faciles, la sortie longue passe a 3h Z2 sans serie
+  critere_sortie: FC repos <= 55, VFC >= 52 et score de sommeil >= 75, trois matins de suite ; ouvre le sweet spot et le test a partir de la semaine 2 ; les 3x8' de la semaine 1 ont leur propre condition, plus souple car sous le sweet spot haut
+  matin_orange: la coupe s'applique avant le depart, pas pendant la seance
+  repetitions: le nombre prescrit est un plafond, la duree prescrite est une duree maximale
+  ordre_de_coupe: series de la sortie longue, puis une repetition de sweet spot, puis la seance de sweet spot entiere
+  velotaf: mardi et mercredi, supprime sans remplacement si pluie ; plafond de FC applique aussi dans les bosses de l'aller
+  controle_fin_de_bloc: dimanche de la semaine 4, moyennes de la semaine -> la semaine 1 du bloc 5 passe en assimilation a 10h si FC repos >= 56, VFC < 48, score de sommeil < 75, ou fatigue ressentie ; un seul de ces signes suffit
+  charge: ramp rate > 7 ou TSB < -25 au matin d'une seance dure -> la seance passe en Z2
+
+seances:
+  - jour: 1
+    sport: Ride
+    nom: Reprise Z2 basse 2h
+    duree_min: 120
+    description: "Premiere sortie dehors depuis le 16/12. Au reveil : aucun symptome, FC repos <= 56 et VFC >= 45 = 2h. FC repos a 57 ou VFC entre 42 et 44 = 1h en Z1, FC <= 135. FC repos >= 58, VFC < 42 ou un symptome = repos. FC <= 145 qui commande, plat ou vallonne doux, aucune bosse appuyee, aucune serie."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-60% }
+      - { type: continu, duree_min: 95, cible: 58-68% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 2
+    sport: Ride
+    nom: Z2 souple 2h
+    duree_min: 120
+    description: "Au reveil : aucun symptome, FC repos <= 56 et VFC >= 45 = 2h. FC repos a 57 ou VFC entre 42 et 44 = 1h en Z1, FC <= 135. FC repos >= 58, VFC < 42 ou un symptome = repos. FC <= 150, aucune bosse appuyee, aucune serie."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-62% }
+      - { type: continu, duree_min: 95, cible: 60-70% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 3
+    sport: Ride
+    nom: Z2 souple 2h
+    duree_min: 120
+    description: "Au reveil : aucun symptome, FC repos <= 56 et VFC >= 45 = 2h. FC repos a 57 ou VFC entre 42 et 44 = 1h en Z1, FC <= 135. FC repos >= 58, VFC < 42 ou un symptome = repos. FC <= 150, aucune bosse appuyee, aucune serie. Troisieme jour de suite : si les jambes sont lourdes au bout de 20 min, 1h30."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-62% }
+      - { type: continu, duree_min: 95, cible: 60-70% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 3
+    sport: WeightTraining
+    nom: Renfo B4 - Force bas du corps (reprise allegee)
+    duree_min: 30
+    description: |
+      SEANCE FORCE DE REPRISE (mercredi soir, repos demain) - 30 min
+      Premiere force bas du corps depuis le 23/11 : sans charge, RPE 6 (4 reps en reserve), 2 series. Sautee si un symptome ou si une condition du matin manquait.
+
+      1. Echauffement & Activation (5 min) :
+      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
+      - Pont fessier bilateral : 1x 12 reps
+      - Squat poids du corps : 1x 10 reps
+
+      2. Force (18 min) - recup 1'30 entre series :
+      - Squat 1 jambe assis-debout sur chaise (descente 3s) : 2x 6 reps/jambe
+      - Fentes bulgares (sans pause en bas) : 2x 6 reps/jambe
+      - Pont ischios 1 jambe, talon sur chaise : 2x 8 reps/jambe
+      - Mollets excentriques sur marche, montee 2 pieds, descente 1 pied en 4s : 2x 10 reps/cote
+
+      3. Decompression (7 min) : psoas, ischios, fessiers, mollets, 1 min par position.
+
+
+  - jour: 5
+    sport: Ride
+    nom: Z2 2h
+    duree_min: 120
+    description: "Lendemain de reveillon : la VFC et la FC repos se lisent avec reserve, l'absence de symptome non. Z2, FC <= 155, sans serie. Si la nuit a ete tres courte : 1h Z1 ou repos, sans rattrapage."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-65% }
+      - { type: continu, duree_min: 95, cible: 60-72% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 6
+    sport: Ride
+    nom: Sortie longue 5h cote de Sanremo + 3x8'
+    duree_min: 300
+    description: "Nice - Sanremo et retour, demi-tour a 2h30 quel que soit l'endroit. Z2, FC <= 160 qui commande. Apres 2h, 3 x 8 min a 84-88 %, recup 5 min Z1 : le Poggio s'y prete. Series seulement si ce matin : aucun symptome de la semaine, FC repos <= 55, VFC >= 47, score >= 70. Sinon 5h en Z2 sans serie ; sous veto, repos. 3 series au maximum. 60-90 g de glucides par heure, eclairage, retour avant la nuit."
+    intervalles:
+      - { type: echauffement, duree_min: 20, cible: 58-68% }
+      - { type: continu, duree_min: 100, cible: 62-72% }
+      - { type: effort, repetitions: 3, duree_min: 8, cible: 84-88%, cadence: 75-90, recup_min: 5, recup_cible: 50-55% }
+      - { type: continu, duree_min: 131, cible: 62-72% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 7
+    sport: WeightTraining
+    nom: Renfo B4 - Gainage & Mobilite
+    duree_min: 30
+    description: |
+      SEANCE GAINAGE & MOBILITE (dimanche, repos velo, lendemain de sortie longue) - 30 min : pas de jambes
+
+      1. Gainage (15 min) - 3 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+      - Bird-Dog avec maintien 3s : 8 reps/cote
+
+      2. Mobilite (15 min) :
+      - World's Greatest Stretch : 2x 6 reps/cote
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Psoas, ischios, fessiers, mollets : 1 min par position
+
+  - jour: 8
+    sport: Ride
+    nom: Sweet spot 3x10'
+    duree_min: 120
+    description: "Pause dej, apres le repos du dimanche. Montee reguliere, assis. 3 x 10 min a 88-92 %, recup 5 min Z1. Premiere vraie intensite depuis le 13/12 : bas de la fourchette sur la premiere. Intensite ouverte seulement si le critere de sortie est atteint, sinon 2h en Z2."
+    intervalles:
+      - { type: echauffement, duree_min: 25, cible: 60-70% }
+      - { type: effort, repetitions: 3, duree_min: 10, cible: 88-92%, cadence: 80-90, recup_min: 5, recup_cible: 50-55% }
+      - { type: continu, duree_min: 35, cible: 60-70% }
+      - { type: retour_calme, duree_min: 15, cible: 50-60% }
+
+  - jour: 8
+    sport: WeightTraining
+    nom: Renfo B4 - Force bas du corps
+    duree_min: 35
+    description: |
+      SEANCE FORCE (lundi soir, jour dur, 5 jours avant la prochaine seance cle) - 35 min
+      RPE 7 (3 reps en reserve), 2 series. Supprimee si les courbatures de la semaine 1 ont dure plus de 48h.
+
+      1. Echauffement & Activation (6 min) :
+      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
+      - Pont fessier bilateral : 1x 12 reps
+      - Squat poids du corps : 1x 10 reps
+
+      2. Force (22 min) - recup 2' entre series :
+      - Squat 1 jambe assis-debout sur chaise (descente 4s) : 2x 6 reps/jambe
+      - Fentes bulgares (pause 2s en bas) : 2x 8 reps/jambe
+      - Pont ischios 1 jambe, talon sur chaise (maintien 2s en haut) : 2x 8 reps/jambe
+      - Mollets 1 jambe excentriques sur marche (descente 4s) : 2x 12 reps/cote
+
+      3. Gainage (8 min) - 2 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+
+      4. Decompression (4 min) : psoas, ischios, fessiers.
+
+  - jour: 9
+    sport: Ride
+    nom: Z2 souple 2h (apres l'auto-ecole)
+    duree_min: 120
+    description: "Apres la lecon de conduite, pour evacuer. Z2 souple, FC <= 155, plat ou vallonne doux, aucune bosse appuyee, aucune serie. Ramenee a 1h Z1 si la lecon a vide Cyril."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-62% }
+      - { type: continu, duree_min: 95, cible: 60-68% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 10
+    sport: Ride
+    nom: Velotaf A/R Z2
+    duree_min: 130
+    description: "Lendemain de lecon de conduite. Z2 souple, FC <= 160, aucune bosse appuyee. Aller du matin : 10 min tres lentes au depart, petit braquet dans les bosses. Supprime si pluie, sans remplacement."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 60-70% }
+
+  - jour: 11
+    sport: WeightTraining
+    nom: Renfo B4 - Posture & Haut du corps
+    duree_min: 30
+    description: |
+      SEANCE POSTURE (jeudi, auto-ecole, repos velo) - 30 min : pas de jambes
+
+      1. Echauffement express (5 min) :
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Bird-Dog : 2x 8 reps
+
+      2. Circuit Postural (20 min) - 3 tours (recup 1') :
+      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
+      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
+      - Pompes tempo (descente 3s) : 3x 12 reps
+      - Planche commando : 3x 16 reps
+      - Gainage lateral avec abduction jambe : 3x 40s/cote
+
+      3. Decompression (5 min) : dos, pectoraux, psoas.
+
+  - jour: 13
+    sport: Ride
+    nom: Sweet spot 3x12'
+    duree_min: 120
+    description: "Lendemain de lecon de conduite : bas de la fourchette si la VFC est a plus de 15 % sous sa moyenne 7 jours. Col regulier, assis. 3 x 12 min a 88-92 %, recup 5 min Z1. La derniere aussi forte que la premiere. Meme condition que lundi : critere de sortie atteint, sinon 2h en Z2."
+    intervalles:
+      - { type: echauffement, duree_min: 25, cible: 60-70% }
+      - { type: effort, repetitions: 3, duree_min: 12, cible: 88-92%, cadence: 80-90, recup_min: 5, recup_cible: 50-55% }
+      - { type: continu, duree_min: 29, cible: 60-70% }
+      - { type: retour_calme, duree_min: 15, cible: 50-60% }
+
+  - jour: 14
+    sport: Ride
+    nom: Sortie longue 5h + sweet spot 2x20'
+    duree_min: 300
+    description: "Deuxieme jour dur de suite : demain Z2 souple, rien d'autre. Z2 pendant 1h45, puis dans un col regulier 2 x 20 min a 86-91 %, recup 8 min Z1, puis Z2. Series retirees si le matin n'est pas vert ou si la seance d'hier n'a pas ete tenue. 60-90 g de glucides par heure."
+    intervalles:
+      - { type: echauffement, duree_min: 20, cible: 60-70% }
+      - { type: continu, duree_min: 85, cible: 62-73% }
+      - { type: effort, repetitions: 2, duree_min: 20, cible: 86-91%, cadence: 75-90, recup_min: 8, recup_cible: 50-55% }
+      - { type: continu, duree_min: 129, cible: 62-73% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 15
+    sport: Ride
+    nom: Z2 souple 2h
+    duree_min: 120
+    description: "Lendemain de deux jours durs, veille du permis. Z2 souple, FC <= 150, plat ou vallonne doux, aucune bosse appuyee. 1h Z1 si les jambes sont lourdes au bout de 20 min."
+    intervalles:
+      - { type: echauffement, duree_min: 15, cible: 55-62% }
+      - { type: continu, duree_min: 95, cible: 58-68% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 15
+    sport: WeightTraining
+    nom: Renfo B4 - Gainage & Mobilite
+    duree_min: 30
+    description: |
+      SEANCE GAINAGE & MOBILITE (lundi soir, veille du permis) - 30 min : pas de jambes. Facultative.
+
+      1. Gainage (15 min) - 3 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+      - Bird-Dog avec maintien 3s : 8 reps/cote
+
+      2. Mobilite (15 min) :
+      - World's Greatest Stretch : 2x 6 reps/cote
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Psoas, ischios, fessiers, mollets : 1 min par position
+
+  - jour: 17
+    sport: Ride
+    nom: Velotaf A/R Z2
+    duree_min: 130
+    description: "Lendemain du permis, veille du test. Z2 souple, FC <= 155, aucune bosse appuyee. Aller du matin : 10 min tres lentes au depart. Supprime si pluie, sans remplacement."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 60-68% }
+
+  - jour: 18
+    sport: Ride
+    nom: TEST terrain 3' + 12'
+    duree_min: 100
+    description: "Pause dej, meme cote reguliere pour les deux efforts. Echauffement 30 min avec 3 accelerations de 20 s. 3 min a fond, 20 min Z1, 12 min a fond, depart maitrise puis tout donner sur les 3 dernieres minutes. Les watts affiches sont des reperes, pas des plafonds. Conditions : critere de sortie atteint au moins 7 jours avant, matin sans symptome, FC repos <= 56. Sinon 1h40 en Z2 et le test remplace la PMA du jeudi suivant."
+    intervalles:
+      - { type: echauffement, duree_min: 30, cible: 60-75% }
+      - { type: effort, repetitions: 1, duree_min: 3, cible: 115-125% }
+      - { type: continu, duree_min: 20, cible: 45-55% }
+      - { type: effort, repetitions: 1, duree_min: 12, cible: 100-108% }
+      - { type: retour_calme, duree_min: 35, cible: 50-60% }
+
+  - jour: 18
+    sport: WeightTraining
+    nom: Renfo B4 - Force bas du corps
+    duree_min: 35
+    description: |
+      SEANCE FORCE (jeudi soir, jour du test, 48 h avant la sortie longue) - 35 min
+      RPE 7 (3 reps en reserve), 2 series. Supprimee si les jambes sont vides apres le test.
+
+      1. Echauffement & Activation (6 min) :
+      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
+      - Pont fessier bilateral : 1x 12 reps
+      - Squat poids du corps : 1x 10 reps
+
+      2. Force (22 min) - recup 2' entre series :
+      - Squat 1 jambe assis-debout sur chaise (descente 4s) : 2x 6 reps/jambe
+      - Fentes bulgares (pause 2s en bas) : 2x 8 reps/jambe
+      - Pont ischios 1 jambe, talon sur chaise (maintien 2s en haut) : 2x 8 reps/jambe
+      - Mollets 1 jambe excentriques sur marche (descente 4s) : 2x 12 reps/cote
+
+      3. Gainage (8 min) - 2 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+
+      4. Decompression (4 min) : psoas, ischios, fessiers.
+
+  - jour: 20
+    sport: Ride
+    nom: Sortie longue 5h + sweet spot 3x20'
+    duree_min: 300
+    description: "Z2 pendant 1h30, puis en col 3 x 20 min a 88-92 %, recup 8 min Z1, puis Z2. Cibles a recalculer si Cyril declare un nouveau FTP apres le test. La troisieme saute si la deuxieme finit plus de 5 % sous la cible. 80-90 g de glucides par heure."
+    intervalles:
+      - { type: echauffement, duree_min: 20, cible: 60-70% }
+      - { type: continu, duree_min: 70, cible: 62-73% }
+      - { type: effort, repetitions: 3, duree_min: 20, cible: 88-92%, cadence: 75-90, recup_min: 8, recup_cible: 50-55% }
+      - { type: continu, duree_min: 116, cible: 62-73% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }
+
+  - jour: 21
+    sport: Ride
+    nom: Repos actif Z1-Z2 1h30 (optionnel)
+    duree_min: 90
+    description: "Repos complet ou 1h30 souple, FC <= 150, plat, aucune bosse appuyee, selon la meteo et l'envie. La semaine 4 est la plus chargee en intensite : au moindre doute, repos."
+    intervalles:
+      - { type: continu, duree_min: 90, cible: 55-65% }
+
+  - jour: 22
+    sport: Ride
+    nom: Sweet spot 3x15'
+    duree_min: 120
+    description: "Pause dej, apres le repos du dimanche. Montee reguliere, assis. 3 x 15 min a 90-94 %, recup 5 min Z1. La derniere aussi forte que la premiere."
+    intervalles:
+      - { type: echauffement, duree_min: 25, cible: 60-70% }
+      - { type: effort, repetitions: 3, duree_min: 15, cible: 90-94%, cadence: 80-90, recup_min: 5, recup_cible: 50-55% }
+      - { type: continu, duree_min: 20, cible: 60-70% }
+      - { type: retour_calme, duree_min: 15, cible: 50-60% }
+
+  - jour: 22
+    sport: WeightTraining
+    nom: Renfo B4 - Force bas du corps
+    duree_min: 35
+    description: |
+      SEANCE FORCE (lundi soir, jour dur, 72 h avant la PMA) - 35 min
+      RPE 7 (3 reps en reserve), 2 series.
+
+      1. Echauffement & Activation (6 min) :
+      - Cat-Cow + World's Greatest Stretch : 2x 6 reps/cote
+      - Pont fessier bilateral : 1x 12 reps
+      - Squat poids du corps : 1x 10 reps
+
+      2. Force (22 min) - recup 2' entre series :
+      - Squat 1 jambe assis-debout sur chaise (descente 4s) : 2x 6 reps/jambe
+      - Fentes bulgares (pause 2s en bas) : 2x 8 reps/jambe
+      - Pont ischios 1 jambe, talon sur chaise (maintien 2s en haut) : 2x 8 reps/jambe
+      - Mollets 1 jambe excentriques sur marche (descente 4s) : 2x 12 reps/cote
+
+      3. Gainage (8 min) - 2 tours :
+      - Planche ventrale : 60s
+      - Deadbug lent (3s par extension) : 10 reps/cote
+      - Planche laterale : 45s/cote
+
+      4. Decompression (4 min) : psoas, ischios, fessiers.
+
+  - jour: 23
+    sport: Ride
+    nom: Velotaf A/R Z2
+    duree_min: 130
+    description: "Entre deux seances dures : Z2 souple, FC <= 160, aucune bosse appuyee. Aller du matin : 10 min tres lentes au depart. Supprime si pluie, sans remplacement."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 60-68% }
+
+  - jour: 24
+    sport: Ride
+    nom: Velotaf A/R Z2
+    duree_min: 130
+    description: "Entre deux seances dures : Z2 souple, FC <= 160, aucune bosse appuyee. Aller du matin : 10 min tres lentes au depart. Supprime si pluie, sans remplacement."
+    intervalles:
+      - { type: continu, duree_min: 130, cible: 60-68% }
+
+  - jour: 25
+    sport: Ride
+    nom: PMA entretien 5x3'
+    duree_min: 120
+    description: "Pause dej, montee reguliere. 5 x 3 min a 108-113 %, recup 3 min Z1. Cadence 85-95 rpm. Arret si deux repetitions de suite tombent a plus de 5 % sous la cible basse. Remplacee par le test s'il n'a pas pu se faire en semaine 3."
+    intervalles:
+      - { type: echauffement, duree_min: 25, cible: 60-75% }
+      - { type: effort, repetitions: 5, duree_min: 3, cible: 108-113%, cadence: 85-95, recup_min: 3, recup_cible: 50-55% }
+      - { type: continu, duree_min: 45, cible: 60-68% }
+      - { type: retour_calme, duree_min: 20, cible: 50-60% }
+
+  - jour: 26
+    sport: WeightTraining
+    nom: Renfo B4 - Posture & Haut du corps
+    duree_min: 30
+    description: |
+      SEANCE POSTURE (vendredi, repos velo) - 30 min : pas de jambes
+
+      1. Echauffement express (5 min) :
+      - Rotations thoraciques : 2x 8 reps/cote
+      - Bird-Dog : 2x 8 reps
+
+      2. Circuit Postural (20 min) - 3 tours (recup 1') :
+      - Rowing inverse sous une table solide, jambes tendues : 3x 10 reps
+      - Y-T-W au sol (maintien 3s bras decolles) : 3x 10 reps par lettre
+      - Pompes tempo (descente 3s) : 3x 12 reps
+      - Planche commando : 3x 16 reps
+      - Gainage lateral avec abduction jambe : 3x 40s/cote
+
+      3. Decompression (5 min) : dos, pectoraux, psoas.
+
+  - jour: 27
+    sport: Ride
+    nom: Sortie longue 5h + sweet spot 2x30'
+    duree_min: 300
+    description: "La seance cle du bloc. Z2 pendant 1h30, puis en col 2 x 30 min a 88-92 %, recup 10 min Z1, puis Z2. Si le col est trop court, 3 x 20 min. La seconde saute si la premiere finit plus de 5 % sous la cible. 80-90 g de glucides par heure. Demain repos complet."
+    intervalles:
+      - { type: echauffement, duree_min: 20, cible: 60-70% }
+      - { type: continu, duree_min: 70, cible: 62-73% }
+      - { type: effort, repetitions: 2, duree_min: 30, cible: 88-92%, cadence: 75-90, recup_min: 10, recup_cible: 50-55% }
+      - { type: continu, duree_min: 120, cible: 62-73% }
+      - { type: retour_calme, duree_min: 10, cible: 50-60% }

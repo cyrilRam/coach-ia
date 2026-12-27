@@ -364,35 +364,24 @@ analyse_coach:
     DONNÉES DATÉES. FTP 310 W déclaré le 12/09, plus de trois mois : à
     confirmer par le test.
   decision: >
-    PROPOSITION, À VALIDER : la W53 (28/12-03/01) devient une semaine de
-    reprise en Z1-Z2, et le bloc 4 commence le 04/01. Le critère de sortie
-    n'est pas atteint, et les 11h prévues en S1 dépassent la règle des 30 % :
-    moyenne vélo W50-W52 d'environ 6,9h (home trainers Strava compris), donc
-    9h maximum.
-    1. W53, 8h20 de vélo, aucune intensité. Ton souhait du 25/12 (volume,
-       intensité faible) est suivi, dans la limite des 9h.
-       Lundi 28 : 1h Z1, FC <= 135, sans bosse appuyée.
-       Mardi 29 et mercredi 30 : vélotaf 2h10, Z1-Z2 basse, FC <= 150, bosses
-       comprises ; supprimé s'il pleut.
-       Jeudi 31 et vendredi 01 : repos, réveillon sans arrière-pensée.
-       Samedi 02 : 3h Z2, FC <= 160, sans série.
-       Dimanche 03 : repos.
-       Durée prescrite = durée maximale. Renfo : 2 x 30 min, posture et
-       gainage, sans jambes.
-    2. Condition de chaque matin : aucun symptôme, FC repos < 58, VFC >= 42,
-       sommeil >= 7h, score >= 70. Sinon repos. Un symptôme = 48h sans rien.
-    3. Le test de la semaine, c'est ta réponse au vélo facile. Jeudi 31 au
-       matin : FC repos en baisse et VFC en hausse = c'était l'inactivité, on
-       continue. L'inverse après trois jours faciles = l'infection n'est pas
-       soldée, samedi devient repos.
-    4. Intensité rouverte seulement après trois matins de suite à FC repos
-       <= 55, VFC >= 52 et score >= 75. Le 1er janvier se lira avec réserve.
-    5. Test 3' + 12' : pas les 09-10/01 (leçons les 5, 7 et 8/01, critère non
-       atteint). Proposition : samedi 16/01, après l'examen du 12/01 et le
-       repos du vendredi, si le critère est atteint au plus tard le 09/01.
-    6. Bloc 4 ramené à trois semaines (04-24/01) pour garder le bloc 5 au
-       25/01 et le GFNY au 07/03. Pas de semaine choc les 04-17/01 : leçons
-       puis examen.
+    DÉCISION VALIDÉE PAR CYRIL LE 27/12 : le bloc 4 commence le 28/12 comme
+    prévu, sur quatre semaines, détail dans blocs/bloc-04.yaml. Elle remplace
+    la semaine de reprise de 8h20 proposée d'abord.
+    1. W53 = S1 du bloc 4, 13h de vélo en Z2. Lundi, mardi et mercredi 2h,
+       jeudi repos, vendredi 2h, samedi 5h côté Sanremo avec 3 x 8 min à
+       84-88 %, dimanche repos. Règle des 30 % levée par Cyril (plafond de 9h).
+    2. Lundi à mercredi au réveil : aucun symptôme, FC repos <= 56 et VFC >=
+       45 = 2h. FC repos à 57 ou VFC entre 42 et 44 = 1h en Z1, FC <= 135. FC
+       repos >= 58, VFC < 42 ou un symptôme = repos.
+    3. Jeudi 31 : si la FC repos monte et la VFC baisse après trois jours
+       faciles, la sortie de samedi passe à 3h Z2 sans série.
+    4. Les 3 x 8 min de samedi : aucun symptôme de la semaine, FC repos <= 55,
+       VFC >= 47, score >= 70. Sinon Z2 seule.
+    5. Sweet spot et test à partir de la S2 seulement si le critère de sortie
+       est atteint (FC repos <= 55, VFC >= 52, score >= 75, trois matins de
+       suite). Test 3' + 12' le jeudi 14/01.
+    6. Pas d'assimilation en S4, à la demande de Cyril. Contrôle le dimanche
+       24/01 : un seul signe (FC repos >= 56, VFC < 48, score < 75 en moyenne,
+       ou fatigue ressentie) et la S1 du bloc 5 passe à 10h sans intensité.
     7. Côté Intervals : supprimer la sortie à pied du 26/12 non faite, qui
        fausse la charge, et connecter MyWhoosh en direct.
-    saison-2026-2027.yaml non modifié, rien modifié sur Intervals.
