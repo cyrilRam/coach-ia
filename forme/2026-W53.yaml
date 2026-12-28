@@ -1,0 +1,46 @@
+# Une semaine = un fichier. Nommage en semaines ISO.
+# Section "mesures" : generee par scripts/weekly.py, ne pas editer a la main.
+# Section "ressenti" : saisie manuelle, l'agent n'y ecrit jamais.
+# Section "analyse_coach" : analyse hebdomadaire formulee par l'IA et conservee.
+
+semaine: 2026-W53
+du: 2026-12-28
+au: 2027-01-03
+
+mesures: {}
+
+# saisie manuelle
+ressenti:
+  global:
+  jambes:
+  motivation:
+  sommeil:
+  seances_manquees: []
+  imprevus:
+  notes:
+
+adaptations: []
+
+suivi_quotidien:
+  - date: '2026-12-28'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 45.3, fc_repos: null, fc_repos_moy7: 56.6}
+    charge: {ctl: 60.0, atl: 33.0, tsb: 27.0}
+    seance_prevue: "Bloc 4 jour 1 : Reprise Z2 basse 2h, 180-211 W, FC <= 145, plat ou vallonne doux, aucune serie"
+    verdict: orange
+    consigne: >
+      Nuit non synchronisee a 09h03 (duree, score, VFC et FC repos absents du cache) : verdict
+      conditionnel, orange par defaut car hier (FC repos 57, VFC 44) tombait dans le palier 1h.
+      A lire sur la montre AVANT de partir. Aucun symptome, FC repos <= 56 et VFC >= 45 : 2h
+      comme prevu (180-211 W, FC <= 145). FC repos 57 ou VFC entre 42 et 44 : 1h en Z1,
+      FC <= 135, sous 170 W. FC repos >= 58, VFC < 42 ou un symptome (nez, gorge, toux,
+      courbatures, frissons) : repos. Sans les chiffres : 1h en Z1 au plus. Premiere sortie
+      dehors depuis le 16/12 : le plafond de FC commande, aucune bosse appuyee. La charge
+      affichee inclut deja la seance prevue du jour (estimation sans elle : TSB environ +35).
+      Rien modifie sur Intervals.
+    ressenti_cyril:
+
+analyse_coach:
+  maj: null
+  synthese: null
+  decision: null
