@@ -58,7 +58,17 @@ suivi_quotidien:
       VFC >= 45 = 2h, FC repos 57 ou VFC 42-44 = 1h Z1, sinon repos (renfo saute aussi). La
       sortie de samedi se juge jeudi. Charge = fin de journee du 28/12, sans la seance prevue
       du jour. Rien modifie sur Intervals.
-    ressenti_cyril:
+      Mise a jour apres reponse de Cyril : il roule aujourd'hui. Son explication (stats qui
+      montent au repos) est plausible et deja notee chez lui, mais les 90 derniers jours ne
+      permettent pas de la confirmer (une seule longue coupure, celle-ci). Cadre : Z2 souple
+      2h au plus, bas de la fourchette (186-200 W), FC <= 150, aucune bosse appuyee, aucune
+      serie ; pas de sortie si symptome. Test de l'explication : FC repos <= 56 et VFC >= 45
+      attendues d'ici vendredi 01/01 (lendemain de reveillon a lire avec reserve), sinon
+      samedi 02/01 sans serie et on reparle.
+    ressenti_cyril: >
+      29/12, en conversation : va rouler ; hier aussi les stats n'etaient pas bonnes et la sortie
+      lui a fait beaucoup de bien, bonnes jambes. Pense que son corps reagit fort au repos et
+      que ses stats montent a cause de ca.
 
 analyse_coach:
   maj: null
