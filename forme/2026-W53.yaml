@@ -40,6 +40,26 @@ suivi_quotidien:
       Rien modifie sur Intervals.
     ressenti_cyril:
 
+  - date: '2026-12-29'
+    moment: matin
+    nuit: {sommeil_h: 8.8, score: 84, vfc_ms: 41, vfc_moy7: 44.4, fc_repos: 59, fc_repos_moy7: 57.4}
+    charge: {ctl: 60.5, atl: 35.9, tsb: 24.6}
+    seance_prevue: "Bloc 4 jour 2 : Z2 souple 2h, 186-217 W, FC <= 150, aucune bosse appuyee, aucune serie"
+    verdict: rouge
+    consigne: >
+      Repos aujourd'hui. FC repos 59 apres 58 hier (deux matins >= 58) et VFC 41 ms (< 42,
+      -8 % vs 44,4) : les deux seuils du bloc pour les jours 1 a 3 sont franchis, malgre une
+      bonne nuit (8h47, score 84). La VFC basse a une cause probable (sortie d'hier, premiere
+      dehors depuis le 16/12), pas la FC repos, deja a 58 hier avant de rouler. La nuit du 28,
+      synchronisee depuis (score 55, VFC 44, FC repos 58), relevait deja du repos. Sortie d'hier :
+      2h30 au lieu de 2h, 98 TSS, FC moyenne 153 et max 180 pour un plafond de 145. Pas de velo,
+      marche tranquille au plus, coucher tot, sans alcool ; symptome (nez, gorge, toux,
+      courbatures, frissons) : 48h sans rien. Mercredi se relit au reveil : FC repos <= 56 et
+      VFC >= 45 = 2h, FC repos 57 ou VFC 42-44 = 1h Z1, sinon repos (renfo saute aussi). La
+      sortie de samedi se juge jeudi. Charge = fin de journee du 28/12, sans la seance prevue
+      du jour. Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
