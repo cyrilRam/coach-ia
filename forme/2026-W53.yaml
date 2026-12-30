@@ -76,6 +76,24 @@ suivi_quotidien:
       battement en Z2 environ 8 % sous l'habitude (12 % hier). VO2max sur Intervals : 66 le
       19/12, 65 le 28/12, 64 le 29/12.
 
+  - date: '2026-12-30'
+    moment: matin
+    nuit: {sommeil_h: 9.2, score: 86, vfc_ms: 48, vfc_moy7: 43.6, fc_repos: 56, fc_repos_moy7: 57.7}
+    charge: {ctl: 61.3, atl: 43.3, tsb: 18.0}
+    seance_prevue: "Bloc 4 jour 3 : Z2 souple 2h, 186-217 W, FC <= 150, aucune bosse appuyee, aucune serie + renfo force bas du corps 30 min le soir"
+    verdict: vert
+    consigne: >
+      2h maintenues si aucun symptome : FC repos 56 (limite <= 56, sans marge) et VFC 48
+      (>= 45) apres 9h10 de sommeil, score 86. La FC commande : <= 150 du debut a la fin,
+      parcours peu vallonne, on laisse tomber les watts si elle monte (les deux sorties
+      precedentes ont fini a 153 et 155 de moyenne). Bas de fourchette au mieux (186-200 W) ;
+      jambes lourdes apres 20 min = 1h30. Renfo ce soir sans charge (RPE 6, 2 series), saute
+      si symptome. Les deux chiffres attendus d'ici vendredi sont la des ce matin : un point
+      pour l'explication de Cyril, un seul matin, moyennes 7 jours encore degradees. Samedi
+      se juge jeudi. Charge = fin de journee du 29/12, sans la seance prevue du jour. Rien
+      modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
