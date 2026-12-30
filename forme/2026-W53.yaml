@@ -92,7 +92,11 @@ suivi_quotidien:
       pour l'explication de Cyril, un seul matin, moyennes 7 jours encore degradees. Samedi
       se juge jeudi. Charge = fin de journee du 29/12, sans la seance prevue du jour. Rien
       modifie sur Intervals.
-    ressenti_cyril:
+    ressenti_cyril: >
+      30/12, en conversation (14h) : les sensations commencent a revenir, bonne sortie ce midi.
+      Releve coach : 2h02, 181 W moyens (NP 203), FC moyenne 151, max 178, environ 24 min
+      au-dessus de 164 bpm (45 la veille), decouplage -0,3 %, 86 TSS, 1160 m D+. Watts par
+      battement en Z2 1,34 (1,23 le 28, 1,28 le 29, habituel autour de 1,40).
 
 analyse_coach:
   maj: null
