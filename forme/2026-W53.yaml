@@ -98,6 +98,25 @@ suivi_quotidien:
       au-dessus de 164 bpm (45 la veille), decouplage -0,3 %, 86 TSS, 1160 m D+. Watts par
       battement en Z2 1,34 (1,23 le 28, 1,28 le 29, habituel autour de 1,40).
 
+  - date: '2026-12-31'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 43.4, fc_repos: null, fc_repos_moy7: 57.6}
+    charge: {ctl: 61.8, atl: 48.9, tsb: 12.9}
+    seance_prevue: "Bloc 4 jour 4 : repos (jeudi), aucune seance"
+    verdict: vert
+    consigne: >
+      Repos maintenu, quelle que soit la nuit (non synchronisee a 09h03 : duree, score, VFC et FC
+      repos absents du cache, rien d'invente). Trois sorties de suite (98, 91, 86 TSS) apres la
+      coupure. C'est le jeudi ou le bloc juge la sortie de samedi (reponse au volume) : une fois
+      la montre synchronisee, lecture du coach par rapport a hier (FC 56, VFC 48) : FC repos >= 58
+      et VFC < 45 = samedi 3h Z2 sans serie ; sinon les 5h restent prevues, et les 3x8' se
+      decident samedi matin (aucun symptome de la semaine, FC repos <= 55, VFC >= 47, score >= 70).
+      Symptome (nez, gorge, toux, courbatures, frissons) : 48h sans rien. Ce soir, reveillon :
+      alcool modere. Demain Z2 2h, FC <= 155, sans serie ; 1h Z1 ou repos si la nuit est tres
+      courte. Renfo de mercredi soir sans trace sur Intervals a la synchro. Rien modifie sur
+      Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
