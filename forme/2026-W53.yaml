@@ -100,7 +100,7 @@ suivi_quotidien:
 
   - date: '2026-12-31'
     moment: matin
-    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 43.4, fc_repos: null, fc_repos_moy7: 57.6}
+    nuit: {sommeil_h: 8.6, score: 58, vfc_ms: 53, vfc_moy7: 43.4, fc_repos: 56, fc_repos_moy7: 57.6}
     charge: {ctl: 61.8, atl: 48.9, tsb: 12.9}
     seance_prevue: "Bloc 4 jour 4 : repos (jeudi), aucune seance"
     verdict: vert
@@ -115,7 +115,15 @@ suivi_quotidien:
       alcool modere. Demain Z2 2h, FC <= 155, sans serie ; 1h Z1 ou repos si la nuit est tres
       courte. Renfo de mercredi soir sans trace sur Intervals a la synchro. Rien modifie sur
       Intervals.
-    ressenti_cyril:
+      Mise a jour 09h15, nuit synchronisee : 8h36, score 58, VFC 53, FC repos 56. Score sous 70
+      avec une cause connue, un seul matin : pas de veto. Samedi : les 5h restent prevues (FC < 58,
+      VFC > 45), les 3x8' se decident samedi matin (FC repos <= 55, VFC >= 47, score >= 70, aucun
+      symptome). Attention demain : un deuxieme score < 70 de suite = repos (garde-fou du bloc),
+      reveillon ou pas.
+    ressenti_cyril: >
+      31/12, en conversation : score de sommeil bas a cause d'une inquietude pour sa femme, qui
+      voyageait seule et devait prendre l'avion (peur qu'elle ne se reveille pas) ; pas completement
+      endormi de 2h a 3h30, puis elle l'a appele.
 
 analyse_coach:
   maj: null
