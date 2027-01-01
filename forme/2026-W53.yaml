@@ -125,6 +125,24 @@ suivi_quotidien:
       voyageait seule et devait prendre l'avion (peur qu'elle ne se reveille pas) ; pas completement
       endormi de 2h a 3h30, puis elle l'a appele.
 
+  - date: '2027-01-01'
+    moment: matin
+    nuit: {sommeil_h: 8.8, score: 84, vfc_ms: 55, vfc_moy7: 44.0, fc_repos: 55, fc_repos_moy7: 57.6}
+    charge: {ctl: 61.0, atl: 46.3, tsb: 14.7}
+    seance_prevue: "Bloc 4 jour 5 : Z2 2h, 186-223 W, FC <= 155, sans serie"
+    verdict: vert
+    consigne: >
+      2h maintenues si aucun symptome : 8h50 de sommeil, score 84, VFC 55 (+25 % vs 44,0),
+      FC repos 55 (-2,6 vs 57,6), malgre le reveillon. La FC commande : <= 155 du debut a la
+      fin, bosses comprises ; 186-223 W en repere seulement. 2h et pas plus (2h30 au lieu de
+      2h lundi), la sortie longue est demain. Premier matin a remplir le critere de sortie
+      (FC <= 55, VFC >= 52, score >= 75) : encore 02 et 03/01 pour ouvrir le sweet spot de
+      lundi. Demain 5h Sanremo, les 3x8' se decident au reveil : FC repos <= 55, VFC >= 47,
+      score >= 70 et aucun symptome de la semaine. Hier, jour de repos prevu : 31 min de course
+      a pied (FC moy. 148, 25 TSS) et 13 min de muscu, sans effet visible sur la nuit. Charge =
+      fin de journee du 31/12, sans la seance prevue du jour. Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
