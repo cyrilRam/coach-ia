@@ -143,6 +143,25 @@ suivi_quotidien:
       fin de journee du 31/12, sans la seance prevue du jour. Rien modifie sur Intervals.
     ressenti_cyril:
 
+  - date: '2027-01-02'
+    moment: matin
+    nuit: {sommeil_h: null, score: null, vfc_ms: null, vfc_moy7: 46.1, fc_repos: null, fc_repos_moy7: 56.9}
+    charge: {ctl: 62.2, atl: 55.0, tsb: 7.2}
+    seance_prevue: "Bloc 4 jour 6 : Sortie longue 5h Sanremo, Z2 192-223 W, FC <= 160, + 3x8' a 260-273 W sous conditions"
+    verdict: orange
+    consigne: >
+      Nuit non synchronisee a 09h03 (duree, score, VFC et FC repos absents du cache) : verdict
+      conditionnel. 5h en Z2 sans serie (192-223 W, FC <= 160 qui commande). Les 3x8' ne
+      s'ouvrent que si la montre donne FC repos <= 55, VFC >= 47 et score >= 70, sans aucun
+      symptome dans la semaine et avec des jambes fraiches malgre hier ; alors 260 W, bas de
+      fourchette. FC repos 58-59 ou VFC < 45 : 3h Z2. FC repos >= 60 ou symptome : repos.
+      Hier (prevu Z2 2h sans serie, FC <= 155) : 2h15, NP 220 W, 3x6' a 279 W, FC moyenne 157,
+      max 187, 112 TSS ; decouplage -0,8 %, mais c'est une seance dure de plus la veille de la
+      longue. 60-90 g de glucides par heure, retour avant la nuit. Critere de sortie du sweet
+      spot de lundi : 1 matin sur 3 confirme, celui d'aujourd'hui a lire. Charge = fin de
+      journee du 01/01, sans la seance prevue du jour. Rien modifie sur Intervals.
+    ressenti_cyril:
+
 analyse_coach:
   maj: null
   synthese: null
